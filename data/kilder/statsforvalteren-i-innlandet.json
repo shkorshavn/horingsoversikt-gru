@@ -1,9 +1,9 @@
 {
   "kilde": "Statsforvalteren i Innlandet",
   "status": "ok",
-  "hentet": "2026-11-16T20:15:34+01:00",
+  "hentet": "2026-11-23T21:52:44+01:00",
   "antall": 1,
-  "sekunder": 3.9,
+  "sekunder": 1.7,
   "horinger": [
     {
       "kilde": "Statsforvalteren i Innlandet",
@@ -17,7 +17,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "Statsforvalteren sender forslag om å godkjenne Nord-Sel, Høvringen, Bjølstadmo i Heidal og Otta i Sel kommune som typisk turiststed, ut på offentlig høring.",
-      "hentet": "2026-11-16T20:15:34+01:00",
+      "hentet": "2026-11-23T21:52:44+01:00",
       "niva": "Statsforvalteren",
       "horingsparter": [],
       "horingsparter_merknad": "Åpen for alle",
@@ -28,5 +28,5 @@
       "id": "aae5f5fcb169"
     }
   ],
-  "sist_ok": "2026-11-16T20:15:34+01:00"
+  "sist_ok": "2026-11-23T21:52:44+01:00"
 }

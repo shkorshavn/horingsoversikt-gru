@@ -1,9 +1,9 @@
 {
   "kilde": "NVE",
   "status": "ok",
-  "hentet": "2026-11-16T20:12:06+01:00",
-  "antall": 5,
-  "sekunder": 120.5,
+  "hentet": "2026-11-23T21:49:23+01:00",
+  "antall": 6,
+  "sekunder": 120.2,
   "horinger": [
     {
       "kilde": "NVE",
@@ -17,7 +17,7 @@
       "frist_maned": "2026-12",
       "publisert": "2026-10-05",
       "ingress": "På vegne av Energidepartementet (ED) og Klima- og miljødepartementet (KLD) sender Norges vassdrags- og energidirektorat (NVE) med dette på høring forslag til endringer i forskrift av 23.2.2011 nr. 190 om miljøvennlig utforming av produkter (økodesignforskriften). NVE foreslår også endringer i forskrift av 27. mai 2013 nr. 534 om energimerking av energirelaterte produkter (energimerkeforskriften…",
-      "hentet": "2026-11-16T20:12:06+01:00",
+      "hentet": "2026-11-23T21:49:23+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -39,7 +39,7 @@
       "frist_maned": "",
       "publisert": "2025-12-19",
       "ingress": "Norges vassdrags- og energidirektorat (NVE) har sendt på høring forslag om endring av kraftberedskapsforskriften § 4-1 om reparasjonsberedskap. Formålet med de foreslåtte endringene er å styrke reparasjonsberedskapen i kraftforsyningen. Styrking av reparasjonsberedskapen er nødvendig for å møte dagens sikkerhetspolitiske situasjon og redusere risikoen for langvarige strømbrudd.",
-      "hentet": "2026-11-16T20:12:06+01:00",
+      "hentet": "2026-11-23T21:49:23+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "",
@@ -61,7 +61,7 @@
       "frist_maned": "",
       "publisert": "2025-12-17",
       "ingress": "NVE har sendt på høring et forslag om å gjennomføre to EU-forordninger i norsk rett. Forordningene stiller krav om miljøvennlig utforming av produkter. Forordningene stiller både krav som skal fremme energieffektivitet og krav som skal fremme en mer sirkulær økonomi.",
-      "hentet": "2026-11-16T20:12:06+01:00",
+      "hentet": "2026-11-23T21:49:23+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "",
@@ -76,6 +76,28 @@
       "kategori": "Miljø, klima, energi og beredskap",
       "prioritet": 1,
       "instans": "NVE (konsesjonssak)",
+      "tittel": "Rudshøgda",
+      "lenke": "https://www.nve.no/konsesjon/konsesjonssaker/konsesjonssak?id=5161&type=A-7",
+      "frist": "2027-01-08",
+      "frist_tekst": "Høringsfrist: 08.01.2027",
+      "frist_maned": "",
+      "publisert": "2026-11-18",
+      "ingress": "Konsesjonssøknad i Ringsaker kommune, EIDSIVA BIOENERGI AS.",
+      "hentet": "2026-11-23T21:49:23+01:00",
+      "niva": "Direktorater og etater",
+      "horingsparter": [],
+      "horingsparter_merknad": "Ikke oppgitt",
+      "horingsparter_lenke": "",
+      "saksfelt": [],
+      "detalj_versjon": 4,
+      "detaljtekst": "Rudshøgda Tiltakshaver EIDSIVA BIOENERGI AS Sakstype(r) Fjernvarme Saksnummer 202624711 Status Høring Dato 18.11.2026 Fylke Innlandet Kommune Ringsaker Søkt produksjon 15,84 GWh Søkt effekt 9,90 MW Send høringsuttalelse Høringsfrist: 08.01.2027 Vi foretrekker at du bruker det elektroniske skjemaet, ved å trykke på knappen «send høringsuttalelse». Det er også mulig å sende uttalelsen per epost, til nve@nve.no. Merk emnefeltet med «Høringsuttalelse 202624711» , og oppgi navn og eventuelt organisasjonsnummer innledningsvis. Du kan også sende inn uttalelse per brevpost. Eidsiva Bioenergi AS søker om fjernvarmekonsesjon for Rudshøgda i Ringsaker kommune, Innlandet fylke. Saksbehandler konsesjon Jo Arne Hansen Marvik joam@nve.no Konsesjon Konsesjonsøknad Rudshøgda 10.11.26 1 MB Vedlegg 1 Rudshøgda konsesjon (22-okt-2026) 1 MB Vedlegg 2 Planbeskrivelse Rudshøgda sør 2 MB vedlegg 3 alternativanalyse-fjernvarmekonsesjon 33 KB Vedlegg 4 Situasjonsplan 1_250 A4 137 KB Vedlegg 5 Fasader Øst og Nordvest 106 KB",
+      "id": "23273b49f6e3"
+    },
+    {
+      "kilde": "NVE",
+      "kategori": "Miljø, klima, energi og beredskap",
+      "prioritet": 1,
+      "instans": "NVE (konsesjonssak)",
       "tittel": "132 kV Åbjøra-Bagn- Dokka",
       "lenke": "https://www.nve.no/konsesjon/konsesjonssaker/konsesjonssak?id=26232&type=A-1",
       "frist": "2027-01-11",
@@ -83,7 +105,7 @@
       "frist_maned": "",
       "publisert": "2026-11-06",
       "ingress": "Konsesjonssøknad i Nordre Land, Sør-Aurdal, Etnedal, Nord-Aurdal kommune, ELVIA AS.",
-      "hentet": "2026-11-16T20:12:06+01:00",
+      "hentet": "2026-11-23T21:49:23+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -105,7 +127,7 @@
       "frist_maned": "",
       "publisert": "2026-11-13",
       "ingress": "Konsesjonssøknad i Lurøy kommune, STOKKVÅGEN UTVIKLING AS.",
-      "hentet": "2026-11-16T20:12:06+01:00",
+      "hentet": "2026-11-23T21:49:23+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -116,5 +138,5 @@
       "id": "26201343322c"
     }
   ],
-  "sist_ok": "2026-11-16T20:12:06+01:00"
+  "sist_ok": "2026-11-23T21:49:23+01:00"
 }

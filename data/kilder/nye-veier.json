@@ -1,10 +1,32 @@
 {
   "kilde": "Nye Veier",
   "status": "ok",
-  "hentet": "2026-11-16T20:11:45+01:00",
-  "antall": 1,
-  "sekunder": 3.2,
+  "hentet": "2026-11-23T21:49:02+01:00",
+  "antall": 2,
+  "sekunder": 6.1,
   "horinger": [
+    {
+      "kilde": "Nye Veier",
+      "kategori": "Transport, samferdsel og infrastruktur",
+      "prioritet": 1,
+      "instans": "Nye Veier, E6 Roterud – Storhove",
+      "tittel": "Offentlig ettersyn – Detaljregulering for fv. 2538 gang- og sykkelløsning, Kalrasten-Furuodden",
+      "lenke": "https://www.nyeveier.no/strekninger/innlandet/oppdateringer-fra-innlandet/offentlig-ettersyn-detaljregulering-for-fv-2538-gang-og-sykkelloesning-kalrasten-furuodden/",
+      "frist": "2027-01-20",
+      "frist_tekst": "Høringsfristen er 20. januar 2027",
+      "frist_maned": "",
+      "publisert": "2026-11-23",
+      "ingress": "23.11.2026 | Forslaget til detaljregulering for ny gang- og sykkelløsning langs fv. 2538 mellom Kalrasten og Furuodden er nå lagt ut til offentlig ettersyn. Høringsfristen er 20. januar 2027.",
+      "hentet": "2026-11-23T21:49:02+01:00",
+      "niva": "Direktorater og etater",
+      "horingsparter": [],
+      "horingsparter_merknad": "Ikke oppgitt",
+      "horingsparter_lenke": "",
+      "saksfelt": [],
+      "detalj_versjon": 4,
+      "detaljtekst": "Gå til hovedinnhold Forside ... Oppdateringer fra Innlandet Offentlig ettersyn – Detaljregulering for fv. 2538 gang- og sykkelløsning, Kalrasten-Furuodden Offentlig ettersyn – Detaljregulering for fv. 2538 gang- og sykkelløsning, Kalrasten-Furuodden Forslaget til detaljregulering for ny gang- og sykkelløsning langs fv. 2538 mellom Kalrasten og Furuodden er nå lagt ut til offentlig ettersyn. Høringsfristen er 20. januar 2027. E6 Roterud – Storhove E6 Moelv – Roterud Sist oppdatert: 23. november 2026 kl. 10.32 Reguleringsplanen legger til rette for bygging av en helhetlig løsning for gående og syklende mellom Kalrasten i Biri til Furuodden på Biristrand. Planområdet er delt i to strekninger. Det sørlige området strekker seg ca. 6 km langs fv. 2538 fra Kalrasten til Rogne, her foreslås en gang- og sykkelløsning som gruset turveg. Det nordlige området strekker seg 700 m fra Fegring til Furuodden, her foreslås en standard gang- og sykkelveg. Se mer informasjon i denne 3d-modellen. Inviterer til informasjonsmøte og åpen kontordag Nye Veier, Gjøvik kommune og Innlandet fylkeskommune ønsker god dialog med naboer og andre berørte, og inviterer til følgende i januar: Åpent informasjonsmøte: Tirsdag 5. januar 2027 kl. 18.00–20.00 på Strandheim samfunnshus på Biristrand (Biristrandvegen 634). Ingen påmelding nødvendig. Åpen kontordag: Onsdag 6. januar 2027 kl. 09.00–16.00 på Biri omsorgssenter (Birivegen 53). Påmelding til line.gronlie@ramboll.no eller tlf. 48 21 69 49. Slik gir du innspill Plandokumenter og mer informasjon om saken finner du på Gjøvik kommunes nettsider (planID 0478). Digitalt kart er også tilgjengelig i kommunens kartportal. Har du innspill eller merknader til planforslaget, kan du sende disse til Gjøvik kommune innen 20. januar 2027 : E-post: postmottak@gjovik.kommune.no Post: Gjøvik kommune, sektor samfunnsutvikling – arealplan, Postboks 630, 2810 Gjøvik",
+      "id": "2f097809139b"
+    },
     {
       "kilde": "Nye Veier",
       "kategori": "Transport, samferdsel og infrastruktur",
@@ -17,7 +39,7 @@
       "frist_maned": "",
       "publisert": "2026-10-27",
       "ingress": "27.10.2026 | Nye Veier har utarbeidet forslag til detaljregulering med konsekvensutredning for E6 mellom Sjoa, Bredevangen og Solhjem, samt rundkjøring i krysset mellom E6 og rv.15 på Otta. Planforslaget er nå lagt ut til høring og offentlig ettersyn. Fristen for å komme med innspill er 4. januar 2027.",
-      "hentet": "2026-11-16T20:11:45+01:00",
+      "hentet": "2026-11-23T21:49:02+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -28,5 +50,5 @@
       "id": "9c040c5439f5"
     }
   ],
-  "sist_ok": "2026-11-16T20:11:45+01:00"
+  "sist_ok": "2026-11-23T21:49:02+01:00"
 }

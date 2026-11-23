@@ -1,9 +1,9 @@
 {
   "kilde": "DSB",
   "status": "ok",
-  "hentet": "2026-11-16T20:14:07+01:00",
+  "hentet": "2026-11-23T21:51:23+01:00",
   "antall": 3,
-  "sekunder": 7.7,
+  "sekunder": 6.9,
   "horinger": [
     {
       "kilde": "DSB",
@@ -17,7 +17,7 @@
       "frist_maned": "",
       "publisert": "2026-11-16",
       "ingress": "Direktoratet for samfunnssikkerhet og beredskap (DSB) sender på høring forslag til endringer i forskrift 1. april 2009 nr. 384 om landtransport av farlig gods, heretter landtransportforskriften. Hovedendringen er en ny adgang etter § 18 a andre ledd til å transportere farlig gods i tank med ekstra store kjøretøykombinasjoner som ikke er modulvogntog. For bestemte kjøretøy der risikoen for BLEVE og…",
-      "hentet": "2026-11-16T20:14:07+01:00",
+      "hentet": "2026-11-23T21:51:23+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -39,7 +39,7 @@
       "frist_maned": "",
       "publisert": "2026-11-02",
       "ingress": "Direktoratet for samfunnssikkerhet og beredskap (DSB) sender endringene som skal inngå i 2027-utgavene av ADR og RID, på høring. DSB foreslår samtidig endringer i §§ 2 og 3 i forskrift om landtransport av farlig gods.",
-      "hentet": "2026-11-16T20:14:07+01:00",
+      "hentet": "2026-11-23T21:51:23+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -61,7 +61,7 @@
       "frist_maned": "",
       "publisert": "2026-10-16",
       "ingress": "Direktoratet for samfunnssikkerhet og beredskap (DSB) sender med dette forslag til endringer i forskrift om sivilforsvar på høring. Bakgrunnen for forskriftsendringen er et forslag om endringer i skatteloven som innebærer at ulempetillegg og ledertillegg til tjenestepliktige i Sivilforsvaret blir skattepliktige fra 1. januar 2027.",
-      "hentet": "2026-11-16T20:14:07+01:00",
+      "hentet": "2026-11-23T21:51:23+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -72,5 +72,5 @@
       "id": "c8305ff88bfd"
     }
   ],
-  "sist_ok": "2026-11-16T20:14:07+01:00"
+  "sist_ok": "2026-11-23T21:51:23+01:00"
 }

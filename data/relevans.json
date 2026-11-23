@@ -1,5 +1,5 @@
 {
-  "generert": "2026-11-16T20:17:54+01:00",
+  "generert": "2026-11-23T21:54:32+01:00",
   "modell": "claude-sonnet-5-5",
   "relevans": {
     "006cf69022a8": {
@@ -41,14 +41,6 @@
       "hvorfor": "Gjelder organisering av samiske spesialisthelsetjenester, med vekt på samiske områder i nord og midt i landet.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:27+01:00"
-    },
-    "0da38d05e171": {
-      "versjon": 1,
-      "sjekksum": "02a58c26d7683d5b",
-      "relevant": true,
-      "hvorfor": "Gjelder bussanskaffelser i fylkeskommunal kollektivtransport og et unntak fra nullutslippsforskriften, noe som kan påvirke busstilbudet og anskaffelser i Innlandet.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:05:07+01:00"
     },
     "10f5a678155b": {
       "versjon": 1,
@@ -130,6 +122,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:05:26+01:00"
     },
+    "23273b49f6e3": {
+      "versjon": 1,
+      "sjekksum": "fcf1914606b3d220",
+      "relevant": false,
+      "hvorfor": "Gjelder bare fjernvarmeanlegg på Rudshøgda i Ringsaker, utenfor Gjøvikregionen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-23T21:54:17+01:00"
+    },
     "23eea50c7f1b": {
       "versjon": 1,
       "sjekksum": "bdcb5351190305c2",
@@ -161,6 +161,14 @@
       "hvorfor": "Gjelder tilskudd til sysselsetting av sjøfolk, en maritim næring som knapt finnes i regionen.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:15:46+01:00"
+    },
+    "2f097809139b": {
+      "versjon": 1,
+      "sjekksum": "109ceb1473e90c63",
+      "relevant": true,
+      "hvorfor": "Detaljregulering av gang- og sykkelveg langs fv. 2538 mellom Kalrasten i Biri og Furuodden på Biristrand, i Gjøvik kommune, med innspillsfrist 20. januar 2027.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-23T21:54:12+01:00"
     },
     "2f947152205b": {
       "versjon": 1,
@@ -194,14 +202,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:07:27+01:00"
     },
-    "3943a26ad125": {
-      "versjon": 1,
-      "sjekksum": "f4e19c21869442f2",
-      "relevant": false,
-      "hvorfor": "Gjelder utlendingsmyndighetenes bruk av personopplysninger til utvikling og testing av IT-systemer, ikke kommunenes oppgaver.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:04:25+01:00"
-    },
     "394cdd33ae9e": {
       "versjon": 1,
       "sjekksum": "49043b71c4dcc497",
@@ -225,6 +225,14 @@
       "hvorfor": "Gjelder bare CO2-kompensasjon for fiskeflåten.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:15+01:00"
+    },
+    "44091db4f94f": {
+      "versjon": 1,
+      "sjekksum": "a4b0e0fb4c78f963",
+      "relevant": true,
+      "hvorfor": "Faglige råd om digitalt tilsyn i kommunale helse- og omsorgstjenester, og alle kommuner er direkte invitert som høringsinstans.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-23T21:54:25+01:00"
     },
     "455722b6863b": {
       "versjon": 1,
@@ -282,13 +290,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-09T20:30:26+01:00"
     },
-    "51bf7e74bd34": {
+    "5396399228b1": {
       "versjon": 1,
-      "sjekksum": "b3fbd72f0f9232b8",
-      "relevant": false,
-      "hvorfor": "Gjelder grunnlovsfesting av viltlevende marine ressurser, altså havet og fisket.",
+      "sjekksum": "ddb0dac75262054c",
+      "relevant": true,
+      "hvorfor": "Nasjonale endringer i folketrygdloven om refusjon av forskutterte sykepenger kan gjelde kommunene og bedrifter i regionen som arbeidsgivere.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:02:18+01:00"
+      "laget": "2026-11-23T21:54:07+01:00"
     },
     "53e69422fe56": {
       "versjon": 1,
@@ -306,13 +314,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:04:16+01:00"
     },
-    "591162fc8480": {
+    "59cb986fcb84": {
       "versjon": 1,
-      "sjekksum": "d338711b84fd15d2",
+      "sjekksum": "871bdd31459a27b6",
       "relevant": false,
-      "hvorfor": "Gjelder bare lokal sykkelveg med fortau langs Ringgata i Hamar.",
+      "hvorfor": "Gjelder tekniske EU-regler om plast og gjenvunnet plast i matkontaktmateriale, uten merkbar betydning for kommuner eller innbyggere.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:07:43+01:00"
+      "laget": "2026-11-23T21:54:27+01:00"
     },
     "59ec55d3da63": {
       "versjon": 1,
@@ -378,22 +386,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T22:05:55+01:00"
     },
-    "6a72fcd2b2b8": {
-      "versjon": 1,
-      "sjekksum": "0eafa13a1aa9eea8",
-      "relevant": false,
-      "hvorfor": "Gjelder bare grunnlovsfesting av uavhengig påtalemyndighet, uten merkbar virkning for kommuner eller næringsliv.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:02:30+01:00"
-    },
-    "6bc275fdff17": {
-      "versjon": 1,
-      "sjekksum": "dba4e09b98efcea5",
-      "relevant": false,
-      "hvorfor": "Gjelder uavhengighet for påtalemyndigheten i Grunnloven, uten merkbar virkning for kommuner, innbyggere eller næringsliv.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:02:26+01:00"
-    },
     "6c8f2baaf38c": {
       "versjon": 1,
       "sjekksum": "f291c46e3833d63d",
@@ -417,14 +409,6 @@
       "hvorfor": "Endrer listen over aktive stoffer i plantevernmidler, noe som kan påvirke landbruket i regionen og vannforvaltning, drikkevann og avrenning til vassdrag.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:45+01:00"
-    },
-    "77e746e4c4a7": {
-      "versjon": 1,
-      "sjekksum": "7136a13b048593d9",
-      "relevant": true,
-      "hvorfor": "Endrer nasjonale dyrehelseforskrifter for blåtunge, kverke og ringorm og innfører meldeplikt ved aborter hos sau og geit, noe som berører landbruket i regionen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:06:56+01:00"
     },
     "7936397b92ca": {
       "versjon": 1,
@@ -458,14 +442,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:55+01:00"
     },
-    "82434d4968e1": {
-      "versjon": 1,
-      "sjekksum": "aae818e715646dde",
-      "relevant": false,
-      "hvorfor": "Gjelder bare lønnsvilkår på skip i tråd med landsomfattende tariffavtaler.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:04:00+01:00"
-    },
     "844da0e250f9": {
       "versjon": 1,
       "sjekksum": "08ef4f38db24a4a6",
@@ -481,6 +457,14 @@
       "hvorfor": "Endringen i opplæringsloven § 14-5 gjelder alle skoler, og kommunene som skoleeiere må forholde seg til hva skolene kan tilby elevene av gudstjenester og seremonier.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:04:21+01:00"
+    },
+    "87bc821f40d5": {
+      "versjon": 1,
+      "sjekksum": "396317aeb3aa85f2",
+      "relevant": true,
+      "hvorfor": "Nasjonale endringer i EØS-vareloven og markedstilsyn med produkter gjelder alle, og kan gi nye krav til næringslivet og tilsynsmyndigheter, også i regionens industri- og teknologibedrifter.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-23T21:54:03+01:00"
     },
     "88d94ba45eb6": {
       "versjon": 1,
@@ -522,22 +506,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:04:58+01:00"
     },
-    "958fc8782702": {
-      "versjon": 1,
-      "sjekksum": "71b49e7d1b5b92c1",
-      "relevant": false,
-      "hvorfor": "Teknisk endring i produktforskriften om oppgavefordeling mellom EU-byråer på kjemikalieområdet, uten konsekvenser.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:06:01+01:00"
-    },
-    "95b6fe293927": {
-      "versjon": 1,
-      "sjekksum": "202a6cb34f14cbba",
-      "relevant": true,
-      "hvorfor": "Nye krav til elektronisk sprøytejournal for plantevernmidler gjelder nasjonalt og kan berøre landbruket i regionen, som må føre sprøytejournal digitalt.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:06:59+01:00"
-    },
     "9659d443a8c3": {
       "versjon": 1,
       "sjekksum": "bb681306b323146c",
@@ -546,13 +514,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:15:51+01:00"
     },
-    "9663429b6c14": {
+    "99162e0e1ff3": {
       "versjon": 1,
-      "sjekksum": "a3e8a7198e4b6763",
+      "sjekksum": "c753c798b295b232",
       "relevant": false,
-      "hvorfor": "Gjelder bare at stoffet klorpyrifos føres inn i en liste i produktforskriften, uten vesentlige konsekvenser.",
+      "hvorfor": "Gjelder lokale reguleringsplaner for E16 i Ringerike og Jevnaker, utenfor Innlandet-regionen.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:05:57+01:00"
+      "laget": "2026-11-23T21:54:10+01:00"
     },
     "99988a251675": {
       "versjon": 1,
@@ -610,6 +578,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:06:51+01:00"
     },
+    "a3d2a3efe7bb": {
+      "versjon": 1,
+      "sjekksum": "f6912f4bedfe4cca",
+      "relevant": true,
+      "hvorfor": "Endrer utformingen av kontrollkortet for villreinjakt etter hjorteviltforskrifta § 30, en nasjonal regel som kan berøre jegere og viltforvaltningen i kommunene.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-23T21:54:22+01:00"
+    },
     "a617b9031e22": {
       "versjon": 1,
       "sjekksum": "1044a5964ffee911",
@@ -625,6 +601,14 @@
       "hvorfor": "Nasjonale regler for landtransport av farlig gods gjelder hele landet og kan påvirke transportnæringen og industribedrifter i regionen, samt kommunale brann- og beredskapsoppgaver.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:06:38+01:00"
+    },
+    "aa54e1fd6f5a": {
+      "versjon": 1,
+      "sjekksum": "4cad35c6a7433c83",
+      "relevant": true,
+      "hvorfor": "Fylkeskommunens overordnede strategi for samferdsel og mobilitet i Innlandet gir retning for prioriteringer og interessepolitikk, og interkommunale politiske råd er invitert til å gi innspill.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-23T21:54:31+01:00"
     },
     "aad1320ee7c1": {
       "versjon": 1,
@@ -746,14 +730,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:07:36+01:00"
     },
-    "b6b8c9ed907b": {
-      "versjon": 1,
-      "sjekksum": "dce61b4cfb623489",
-      "relevant": false,
-      "hvorfor": "Gjelder en svensk anleggsplan for kjernekraftverk i Norrsundet, Gävleborg, uten omtalt virkning for Norge.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-16T20:17:26+01:00"
-    },
     "b7139428bdd0": {
       "versjon": 1,
       "sjekksum": "7fdd7a6d74df8687",
@@ -818,14 +794,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:07:02+01:00"
     },
-    "ce28d7268a81": {
-      "versjon": 1,
-      "sjekksum": "62760c0e72d465eb",
-      "relevant": true,
-      "hvorfor": "Nasjonal forskrift om deling av taushetsbelagte opplysninger i arbeidet mot økonomisk kriminalitet; kommunene er høringsinstanser og kan bli berørt av reglene.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:14:25+01:00"
-    },
     "ce8e3ec22955": {
       "versjon": 1,
       "sjekksum": "c424c45f745c07db",
@@ -841,22 +809,6 @@
       "hvorfor": "Nye nasjonale krav til opprinnelsesmerking av honningblandinger kan gjelde birøktere og matprodusenter i regionen.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:07:07+01:00"
-    },
-    "d2d3f10da432": {
-      "versjon": 1,
-      "sjekksum": "578a066f29d2a9c2",
-      "relevant": false,
-      "hvorfor": "Gjelder bare viltlevende marine ressurser og kystsamfunn, ikke kommunene i Gjøvikregionen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:02:21+01:00"
-    },
-    "d4361e9939e9": {
-      "versjon": 1,
-      "sjekksum": "d4ae136da11db3c3",
-      "relevant": true,
-      "hvorfor": "Grunnlovsfesting av norsk som hovedspråk er en nasjonal regel som kan påvirke språkbruk og språkansvar i kommunene og i offentlig forvaltning.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:02:16+01:00"
     },
     "d6878ef0e7f4": {
       "versjon": 1,
@@ -906,14 +858,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:02:58+01:00"
     },
-    "dfe6bb642266": {
-      "versjon": 1,
-      "sjekksum": "6680019eb6c6083b",
-      "relevant": true,
-      "hvorfor": "Endrer avløsningstilskuddet ved sykdom og fødsel for jordbrukere, blant annet egenmelding ved barns sykdom, og kan dermed berøre landbruket i regionen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:03:10+01:00"
-    },
     "e005f25a4377": {
       "versjon": 1,
       "sjekksum": "4883ccefe7198b82",
@@ -921,6 +865,14 @@
       "hvorfor": "Gjelder bare utslipp fra båtvask ved Son Marina til Garderbekken, som renner ut i Oslofjorden.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-09T20:30:21+01:00"
+    },
+    "e0e07178a985": {
+      "versjon": 1,
+      "sjekksum": "fdbd2d3c3381024f",
+      "relevant": false,
+      "hvorfor": "Gjelder utslippstillatelsen for én papirfabrikk i Trøndelag, uten kobling til regionen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-23T21:54:14+01:00"
     },
     "e251041aa021": {
       "versjon": 1,
@@ -946,14 +898,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:52+01:00"
     },
-    "e803a0d2da4f": {
-      "versjon": 1,
-      "sjekksum": "e0bae5c3c94577ff",
-      "relevant": true,
-      "hvorfor": "Nye maskinregler i arbeidsmiljøloven gjelder hele landet og kan påvirke industri- og teknologibedrifter, landbruk og kommuner som arbeidsgivere i regionen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-16T20:17:20+01:00"
-    },
     "e9a14bdd7b62": {
       "versjon": 1,
       "sjekksum": "5fdd83e63f4f387d",
@@ -977,14 +921,6 @@
       "hvorfor": "Gjelder EU-restriksjoner på CMR-stoffer i forbrukerprodukter, uten merkbare konsekvenser for kommunene.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:06:09+01:00"
-    },
-    "f0a7695c12e1": {
-      "versjon": 1,
-      "sjekksum": "5fc267eac2c07e16",
-      "relevant": false,
-      "hvorfor": "Gjelder bare at næringsmiddelforskrifter skal gjelde for Svalbard.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:06:57+01:00"
     },
     "f4d08a80ccc3": {
       "versjon": 1,
@@ -1041,6 +977,14 @@
       "hvorfor": "Tilskuddsordningen for økt produksjonskapasitet i forsvarsindustrien kan gi industri- og teknologibedrifter i regionen støtte til å bygge ut produksjonen og dermed påvirke arbeidsplasser.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:22+01:00"
+    },
+    "fc234aae9df6": {
+      "versjon": 1,
+      "sjekksum": "e4598199c59d9a61",
+      "relevant": true,
+      "hvorfor": "Nasjonal endring i byggteknisk forskrift (TEK17) om utbygging i skredfarlige områder, som påvirker kommunenes byggesaksbehandling, arealplanlegging og beredskapskrav.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-23T21:54:30+01:00"
     },
     "fc3deb246645": {
       "versjon": 1,

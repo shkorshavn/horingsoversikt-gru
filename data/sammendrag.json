@@ -1,5 +1,5 @@
 {
-  "generert": "2026-11-16T20:17:11+01:00",
+  "generert": "2026-11-23T21:54:02+01:00",
   "modell": "claude-sonnet-5-5",
   "sammendrag": {
     "006cf69022a8": {
@@ -23,13 +23,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-02T20:13:25+01:00"
     },
-    "02228a1b3694": {
-      "versjon": 3,
-      "sjekksum": "56c5dc4a91deaece",
-      "tekst": "Tre representantforslag tar for seg stans i datasenterutbygging og kontroll over kraft- og industripolitikken, et konsesjonssystem for etablering av datasentre, og midlertidig stans av økt strømforbruk til datasentre.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-16T20:16:19+01:00"
-    },
     "048a957ae914": {
       "versjon": 3,
       "sjekksum": "460e6053bcebbcae",
@@ -43,13 +36,6 @@
       "tekst": "Rapporten fra ekspertutvalget vurderer om statens forpliktelser overfor den samiske befolkningen blir ivaretatt i spesialisthelsetjenesten. Den anbefaler en nasjonal struktur med nasjonal enhet for samisk helse, samiske helseteam og samiske sykehusprogram.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:27:46+01:00"
-    },
-    "0da38d05e171": {
-      "versjon": 3,
-      "sjekksum": "8b3dea60aaa844d6",
-      "tekst": "Forslag om en veileder som anbefaler at fylkeskommuner og andre oppdragsgivere vurderer sikkerhet og beredskap ved bussanskaffelser, og om et unntak i nullutslippsforskriften for kjøretøy der det er nødvendig av hensyn til sikkerhet og beredskap.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:29:33+01:00"
     },
     "10f5a678155b": {
       "versjon": 3,
@@ -121,6 +107,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:30:09+01:00"
     },
+    "23273b49f6e3": {
+      "versjon": 3,
+      "sjekksum": "70ead23f9797625b",
+      "tekst": "Eidsiva Bioenergi AS søker om fjernvarmekonsesjon for Rudshøgda i Ringsaker kommune. Det er søkt om en produksjon på 15,84 GWh og en effekt på 9,90 MW.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-23T21:53:49+01:00"
+    },
     "23eea50c7f1b": {
       "versjon": 3,
       "sjekksum": "41cef7e81557ade3",
@@ -134,13 +127,6 @@
       "tekst": "Stokkvågen Utvikling AS søker om å bygge Stordalen og Hundåga kraftverk i Lurøy, med regulering av Stordalsvatnet og Hundågsvatnet. Det søkes også om vannuttak til settefiskanlegg og drikkevann, og om tilhørende nett og vannledning.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:16:54+01:00"
-    },
-    "268f6cd2b4ee": {
-      "versjon": 3,
-      "sjekksum": "24321135048e4437",
-      "tekst": "Representantforslag om å flytte Statkraft fra kategori 1 til kategori 2 i statens eierskapsforvaltning.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:09:41+01:00"
     },
     "2914c81e932e": {
       "versjon": 3,
@@ -163,6 +149,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:15:33+01:00"
     },
+    "2f097809139b": {
+      "versjon": 3,
+      "sjekksum": "5e1ca58fef9b8ab2",
+      "tekst": "Forslag til detaljregulering for gang- og sykkelløsning langs fv. 2538 mellom Kalrasten og Furuodden. Sørlige strekning (ca. 6 km, til Rogne) foreslås som gruset turveg, nordlige (700 m, Fegring–Furuodden) som standard gang- og sykkelveg.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-23T21:53:44+01:00"
+    },
     "2f947152205b": {
       "versjon": 3,
       "sjekksum": "e6bf0c8cb96dfa2f",
@@ -177,6 +170,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:04+01:00"
     },
+    "32133b9dfe58": {
+      "versjon": 3,
+      "sjekksum": "240803e92e95f7f2",
+      "tekst": "Forslag om å bruke offentlige anskaffelser til å fremme sosial bærekraft og arbeidsinkludering.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-23T21:53:32+01:00"
+    },
     "387a95279af5": {
       "versjon": 3,
       "sjekksum": "e4255df8cbfdfc78",
@@ -190,13 +190,6 @@
       "tekst": "Avgiftsfritaket for sukker som brukes i ervervsmessig produksjon av andre varer foreslås utvidet noe, slik at små håndverksbakerier og kafeer med produksjon, salg og servering i samme lokale likebehandles med større produsenter. Forslaget innebærer også forenklinger.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:31:25+01:00"
-    },
-    "3943a26ad125": {
-      "versjon": 3,
-      "sjekksum": "491c83d16b8f2ad4",
-      "tekst": "Forslag om å tydeliggjøre utlendingsmyndighetenes adgang til å behandle innhentede personopplysninger til utvikling og testing av IT-systemer, også systemer med kunstig intelligens. Den nye hjemmelen regulerer ikke senere bruk av systemet. Det foreslås også mindre følgeendringer etter Eurodac-forordningen 2024.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:28:41+01:00"
     },
     "394cdd33ae9e": {
       "versjon": 3,
@@ -226,6 +219,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:16:39+01:00"
     },
+    "44091db4f94f": {
+      "versjon": 3,
+      "sjekksum": "f3b59e1763cc1a24",
+      "tekst": "Utkast til nasjonale faglige råd som skal støtte kommunale helse- og omsorgstjenester i å bruke digitalt tilsyn på en forsvarlig måte, med vekt på pasientsikkerhet, etikk, personvern og andre juridiske krav. Rådet er skrevet for ledere, beslutningstakere og ansatte i tjenestene.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-23T21:53:52+01:00"
+    },
     "455722b6863b": {
       "versjon": 3,
       "sjekksum": "e414ec3223d8faa3",
@@ -246,13 +246,6 @@
       "tekst": "Endring i Reach-forskriften som forbyr omsetning og bruk av fiskeutstyr med blyinnhold på 1 % eller mer: søkker under 1 kg, sluker, «drop-in sinkers» og «fishing wire». Bakgrunnen er et tilsvarende forslag fra EU.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-02T20:08:44+01:00"
-    },
-    "47fc5e492a6f": {
-      "versjon": 3,
-      "sjekksum": "5459a239d75ab7a2",
-      "tekst": "Representantforslag om at kommunene skal få reell vetorett når det skal etableres asylmottak.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:09:18+01:00"
     },
     "4b0dae140bf8": {
       "versjon": 3,
@@ -282,12 +275,12 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-09T20:30:15+01:00"
     },
-    "51bf7e74bd34": {
+    "5396399228b1": {
       "versjon": 3,
-      "sjekksum": "5dd4124e385c800a",
-      "tekst": "Grunnlovsforslag om en ny paragraf, § 112 a, som skal handle om viltlevende marine ressurser.",
+      "sjekksum": "6040ae3aa3b0e6ab",
+      "tekst": "",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:26:51+01:00"
+      "laget": "2026-11-23T21:53:33+01:00"
     },
     "53e69422fe56": {
       "versjon": 3,
@@ -303,12 +296,12 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:28:31+01:00"
     },
-    "591162fc8480": {
+    "59cb986fcb84": {
       "versjon": 3,
-      "sjekksum": "ba702627db0e5517",
-      "tekst": "Det varsles oppstart av reguleringsplan for å bygge om eksisterende gang- og sykkelveg langs Ringgata, mellom Solvangvegen og Disenvegen, til sykkelveg med fortau. Planen skal også ta hensyn til utformingen av berørte kryss og krysningspunkter.",
+      "sjekksum": "2325ffc3644125fb",
+      "tekst": "Forslag om å endre matkontaktforskriften for å gjennomføre to EU-forordninger i norsk rett: én om materialer av gjenvunnet plast (register, samsvarserklæring, testmetoder og dokumenter) og én om fire nye stoffer på unionslisten over godkjente stoffer i plastmaterialer.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:31:40+01:00"
+      "laget": "2026-11-23T21:53:54+01:00"
     },
     "59ec55d3da63": {
       "versjon": 3,
@@ -380,20 +373,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:26:38+01:00"
     },
-    "6a72fcd2b2b8": {
-      "versjon": 3,
-      "sjekksum": "57f8d34d8d6628ae",
-      "tekst": "Forslag om endring i Grunnloven § 96, som handler om uavhengig offentlig påtale. Forslaget er behandlet som Dokument 12:36 (2023–2024).",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:27:07+01:00"
-    },
-    "6bc275fdff17": {
-      "versjon": 3,
-      "sjekksum": "edd46dbd3f503376",
-      "tekst": "",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:27:03+01:00"
-    },
     "6c8f2baaf38c": {
       "versjon": 3,
       "sjekksum": "f29c57bd10f53e92",
@@ -401,12 +380,12 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:27:57+01:00"
     },
-    "6edd744fa054": {
+    "6d152c039a9e": {
       "versjon": 3,
-      "sjekksum": "5ff3d9aab399ce58",
-      "tekst": "Representantforslag på Stortinget om å få luftambulansen tilbake i statlig regi.",
+      "sjekksum": "e3017d3479e72bf5",
+      "tekst": "Et representantforslag om å styrke ambulansetjenesten og akuttberedskapen i hele Norge.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:09:28+01:00"
+      "laget": "2026-11-23T21:53:37+01:00"
     },
     "70e0705c9492": {
       "versjon": 3,
@@ -421,13 +400,6 @@
       "tekst": "Forslag om å innlemme tre forordninger i forskrift om plantevernmidler, blant annet ved å oppdatere listen over godkjente aktive stoffer etter avgjørelser om regodkjenning og administrative forlengelser. Høringen gjelder også utvidet bruk av et basisstoff.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:03+01:00"
-    },
-    "77e746e4c4a7": {
-      "versjon": 3,
-      "sjekksum": "eb649517862af6e4",
-      "tekst": "Forslag om endret nasjonal listeføring av blåtunge, kverke og ringorm, meldeplikt ved aborter hos sau og geit, og oppdatert oversikt over sykdomsfri status. Dessuten gjennomføres vedtatte EØS-endringer, blant annet ny kategori for blåtunge og unntak fra helsesertifikat for hestedyr i transitt.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:31:03+01:00"
     },
     "7936397b92ca": {
       "versjon": 3,
@@ -450,19 +422,19 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:02:09+01:00"
     },
+    "7ee5f68198ec": {
+      "versjon": 3,
+      "sjekksum": "da5e378764533735",
+      "tekst": "",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-23T21:53:40+01:00"
+    },
     "81abe04a558c": {
       "versjon": 3,
       "sjekksum": "8fafeb211bf9e95c",
       "tekst": "Lotteri- og stiftelsestilsynet foreslår endringer i pengespillregelverket slik at flere pengespill-lignende elementer i dataspill, som lootbokser, omfattes av pengespilloven. Utredningen beskriver tre alternative modeller og forslag til hva som skal regnes som innsats og premie.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:28:12+01:00"
-    },
-    "82434d4968e1": {
-      "versjon": 3,
-      "sjekksum": "59b43a77525a9983",
-      "tekst": "Revidert forslag til forskrift om at oppdragsgiver skal sørge for lønnsvilkår på skip i tråd med landsomfattende tariffavtaler. Forslaget følger opp en tidligere høring 28. november 2025.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:28:18+01:00"
     },
     "844da0e250f9": {
       "versjon": 3,
@@ -477,6 +449,13 @@
       "tekst": "Endring i opplæringsloven § 14-5 som presiserer at skolene kan tilby elevene å være med på gudstjenester og andre seremonier knyttet til religioner og livssyn.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:28:37+01:00"
+    },
+    "87bc821f40d5": {
+      "versjon": 3,
+      "sjekksum": "0108a23061a8af04",
+      "tekst": "Endringer i EØS-vareloven med flere lover for å gjennomføre markedstilsynsforordningen. Det foreslås også samtykke til godkjenning av EØS-komiteens beslutning nr. 317/2023 om å ta forordning (EU) 2019/1020 om markedstilsyn og produktsamsvar inn i EØS-avtalen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-23T21:53:24+01:00"
     },
     "88d94ba45eb6": {
       "versjon": 3,
@@ -520,20 +499,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:29:22+01:00"
     },
-    "958fc8782702": {
-      "versjon": 3,
-      "sjekksum": "be553b036ed26bf0",
-      "tekst": "Endring av produktforskriften § 4-1 for å gjennomføre forordning (EU) 2025/2457 om omfordeling av vitenskapelige og tekniske oppgaver og bedre samarbeid mellom EU-byråene på kjemikalieområdet i norsk rett.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:30:30+01:00"
-    },
-    "95b6fe293927": {
-      "versjon": 3,
-      "sjekksum": "a4277043056c42ce",
-      "tekst": "Endringer i forskrift om plantevernmidler som innfører krav til elektronisk sprøytejournal, gjennom innlemming av forordning (EU) 2023/564. Forslaget er justert fra høringen i 2024 på grunn av utsatt frist i EU og endret løsning for elektronisk journalføring.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:31:08+01:00"
-    },
     "9659d443a8c3": {
       "versjon": 3,
       "sjekksum": "3a9bbd50a9080a32",
@@ -541,12 +506,12 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:15:35+01:00"
     },
-    "9663429b6c14": {
+    "99162e0e1ff3": {
       "versjon": 3,
-      "sjekksum": "ea32e154f5e9fe93",
-      "tekst": "Endring i produktforskriften for å gjennomføre en EU-endringsforordning til forordning (EU) 2019/1021. Endringen gjelder oppføringen av stoffet klorpyrifos i vedlegg I.",
+      "sjekksum": "d0dd733e59699815",
+      "tekst": "Oppstart av fire reguleringsplaner for E16 Nymoen–Eggemoen: en cirka 5 km lang ny tverrforbindelse for E16 nord for Hønefoss og tre strekninger med gang- og sykkelveg langs eksisterende E16. For to av planene ligger også forslag til planprogram ute.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:30:28+01:00"
+      "laget": "2026-11-23T21:53:42+01:00"
     },
     "99988a251675": {
       "versjon": 3,
@@ -590,19 +555,19 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:28:25+01:00"
     },
-    "9fa4876283fb": {
-      "versjon": 3,
-      "sjekksum": "2ba2bb604c365858",
-      "tekst": "",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:09:34+01:00"
-    },
     "a1a10035e181": {
       "versjon": 3,
       "sjekksum": "0bfc1cb696dec029",
       "tekst": "Forslag til endringer i forskrift om medisinsk utstyr, som skal gjennomføre EU-forordning 2026/977 i norsk rett. Den fastsetter ensartede krav til kvalitetsstyring og prosedyrer for meldte organers samsvarsvurderinger, blant annet pristilbud, tidsfrister, kostnadsovervåking og resertifisering.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:30:56+01:00"
+    },
+    "a3d2a3efe7bb": {
+      "versjon": 3,
+      "sjekksum": "181b429e7f9be8b3",
+      "tekst": "Endring av hvordan kontrollkortet for villreinjakt er utformet. Kontrollkortet følger av hjorteviltforskriften § 30.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-23T21:53:50+01:00"
     },
     "a617b9031e22": {
       "versjon": 3,
@@ -617,6 +582,13 @@
       "tekst": "Endringene som skal inngå i 2027-utgavene av ADR og RID, og endringer i §§ 2 og 3 i landtransportforskriften. Den dynamiske henvisningen til ADR og RID foreslås erstattet med en statisk henvisning til 2027-utgavene, for å gjøre det tydelig hvilken utgave som gjelder.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-02T20:08:47+01:00"
+    },
+    "aa54e1fd6f5a": {
+      "versjon": 3,
+      "sjekksum": "d2ecb9da9a6056ae",
+      "tekst": "Forslag til regional samferdselsstrategi for Innlandet, som skal være fylkeskommunens overordnede strategi for utvikling av samferdsel og mobilitet i fylket. Den skal gi retning for prioriteringer, samarbeid og interessepolitisk arbeid innen samferdsel.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-23T21:54:01+01:00"
     },
     "aad1320ee7c1": {
       "versjon": 3,
@@ -730,13 +702,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:31:29+01:00"
     },
-    "b6b8c9ed907b": {
-      "versjon": 3,
-      "sjekksum": "14c6cef148cc9280",
-      "tekst": "Anleggsplan fra Gävle kommune i Sverige for et nytt kjernekraftverk i Norrsundet, Gävleborg, som skal avklare arealbruken før det kan søkes om tillatelse til kjernekraftanlegg. Planen er sendt til uttalelse etter Espoo-konvensjonen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-16T20:16:48+01:00"
-    },
     "b7139428bdd0": {
       "versjon": 3,
       "sjekksum": "6a5073cc60a8de54",
@@ -757,13 +722,6 @@
       "tekst": "Forslag til ny forskrift som gjennomfører fire EU-forordninger om tekniske krav til infrastruktur for alternativt drivstoff, blant annet datakrav og standarder for lading. Departementet ber særlig om innspill til kravene til private ladere.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-02T20:13:31+01:00"
-    },
-    "bb771f9e94f4": {
-      "versjon": 3,
-      "sjekksum": "265a7a2ed0d82189",
-      "tekst": "Et representantforslag på Stortinget om å gjennomgå og modernisere norsk alkoholpolitikk.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:09:32+01:00"
     },
     "c391122dd550": {
       "versjon": 3,
@@ -800,13 +758,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:31:10+01:00"
     },
-    "ce28d7268a81": {
-      "versjon": 3,
-      "sjekksum": "9b0a42323d222af2",
-      "tekst": "Forslag til forskrift som skal gi hjemmel for deling av taushetsbelagte opplysninger og behandling av personopplysninger mellom organer i arbeidet mot økonomisk kriminalitet. Forslaget kommer fra en arbeidsgruppe nedsatt etter stortingsmeldingen om å forebygge og bekjempe slik kriminalitet.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:29:30+01:00"
-    },
     "ce8e3ec22955": {
       "versjon": 3,
       "sjekksum": "7c92e2261882a41e",
@@ -821,19 +772,12 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:31:12+01:00"
     },
-    "d2d3f10da432": {
+    "d32af825db00": {
       "versjon": 3,
-      "sjekksum": "cc33ad553d6aa770",
-      "tekst": "Forslag om å innføre en ny § 112 a i Grunnloven, som slår fast at de viltlevende marine ressursene tilhører fellesskapet og skal komme kystsamfunnene til gode.",
+      "sjekksum": "11c17212c3bc49ae",
+      "tekst": "Forslag om å midlertidig stanse oppkjøpet av Nussir, kobbergruva i Kvalsund.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:26:55+01:00"
-    },
-    "d4361e9939e9": {
-      "versjon": 3,
-      "sjekksum": "7cc0b0fe43f1f418",
-      "tekst": "Grunnlovsforslag om en ny § 120 b, som gjelder norsk som nasjonalt hovedspråk.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:26:46+01:00"
+      "laget": "2026-11-23T21:53:28+01:00"
     },
     "d6878ef0e7f4": {
       "versjon": 3,
@@ -884,13 +828,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-02T20:13:29+01:00"
     },
-    "dfe6bb642266": {
-      "versjon": 3,
-      "sjekksum": "76372dab5546fdbc",
-      "tekst": "Forslag om å tillate egenmelding ved tilskudd til avløsning ved barns sykdom og å utvide ordningen når jordbrukeren får pleiepenger eller opplæringspenger fra Nav. Departementet foreslår også flere egne endringer i forskriften om avløsning ved sykdom og fødsel mv.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-02T20:13:44+01:00"
-    },
     "e005f25a4377": {
       "versjon": 3,
       "sjekksum": "9ebb11ab1b883824",
@@ -898,26 +835,19 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-09T20:30:13+01:00"
     },
+    "e0e07178a985": {
+      "versjon": 3,
+      "sjekksum": "8f58fa27b2315023",
+      "tekst": "Ranheim Paper & Board søker om å utsette fristen for nye og strengere utslippsgrenser til vann fra 1. april 2027 til 1. april 2031, og om høyere utslippsgrenser for suspendert stoff. Søknaden gjelder også midlertidig unntak fra kravet i forurensingsforskriften kapittel 36 om at grensene skal følge beste tilgjengelige teknikker.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-23T21:53:45+01:00"
+    },
     "e251041aa021": {
       "versjon": 3,
       "sjekksum": "bc6f6ab1fd22dbd5",
       "tekst": "Forslag til forskrift som fastsetter minstekvantum av epleråstoff til bearbeidingsindustrien for 2026.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-09T20:30:20+01:00"
-    },
-    "e2515b5c29a2": {
-      "versjon": 3,
-      "sjekksum": "389c8bdbd35a767a",
-      "tekst": "",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-16T20:16:29+01:00"
-    },
-    "e4c1d2b9f2fa": {
-      "versjon": 3,
-      "sjekksum": "53e46e35472b27d2",
-      "tekst": "Forslag om midlertidig forbud mot KI-briller og andre former for kroppsbåret teknologi som gjør det mulig å overvåke andre skjult.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:09:15+01:00"
     },
     "e4f7f112e5d1": {
       "versjon": 3,
@@ -932,13 +862,6 @@
       "tekst": "Forslag til pilegrimsstrategi for 2027–2031 skal gi langsiktig retning for fylkeskommunens arbeid med pilegrimsledene i Innlandet og klargjøre ansvar og roller. Strategien har åtte strategiske områder, blant annet infrastruktur, kulturhistorie og reiseliv.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:09+01:00"
-    },
-    "e803a0d2da4f": {
-      "versjon": 3,
-      "sjekksum": "3a3b46ae3e1e4b17",
-      "tekst": "Arbeidsmiljøloven foreslås endret slik at den gir forskriftshjemmel om maskiner og annet arbeidsutstyr. Stortinget skal også samtykke til godkjenning av EØS-komiteens beslutning nr. 171/2025, som tar EUs maskinforordning (2023/1230) inn i EØS-avtalen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-16T20:16:43+01:00"
     },
     "e9a14bdd7b62": {
       "versjon": 3,
@@ -967,20 +890,6 @@
       "tekst": "Forslaget er å utvide restriksjonene i Reach-forskriften for stoffer som kan forårsake kreft, endre arvestoffet eller skade forplantningsevnen (CMR-stoffer), slik at stoffene som hovedregel ikke kan omsettes til forbrukere over fastsatte konsentrasjonsgrenser. Det gjelder stoffer som nylig er klassifisert i EU.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:30:34+01:00"
-    },
-    "f0a7695c12e1": {
-      "versjon": 3,
-      "sjekksum": "f68d060bcdb503e2",
-      "tekst": "Forslag til ny svalbardmatforskrift som gjør matlovsforskriften, næringsmiddelhygieneforskriften, animaliehygieneforskriften, internkontrollforskriften, smilefjesforskriften, matinformasjonsforskriften og drikkevannsforskriften helt eller delvis gjeldende for Svalbard.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:31:06+01:00"
-    },
-    "f18cff8350a6": {
-      "versjon": 3,
-      "sjekksum": "ec5db41b01d921fe",
-      "tekst": "",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:09:37+01:00"
     },
     "f4d08a80ccc3": {
       "versjon": 3,
@@ -1037,6 +946,13 @@
       "tekst": "Forslag til ny forskrift som oppretter en tilskuddsordning for å øke produksjonskapasiteten i norsk forsvarsindustri. Ordningen skal forvalte midlene regjeringen har satt av til formålet.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:27:40+01:00"
+    },
+    "fc234aae9df6": {
+      "versjon": 3,
+      "sjekksum": "4b5807964037d488",
+      "tekst": "Forslag til endringer i TEK17 § 7-4 om utbygging i områder med fare fra overvåkede fjellpartier: kravet om ny arealplan fjernes, beredskapskravet om varslings- og evakueringstider forenkles, og bestemmelsen utvides til områder utsatt for andre sekundærvirkninger enn flodbølger.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-23T21:53:59+01:00"
     },
     "fc3deb246645": {
       "versjon": 3,

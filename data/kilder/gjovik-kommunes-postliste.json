@@ -1,10 +1,73 @@
 {
   "kilde": "Gjøvik kommunes postliste",
   "status": "ok",
-  "hentet": "2026-11-23T21:52:45+01:00",
-  "antall": 15,
-  "sekunder": 12.2,
+  "hentet": "2026-11-30T22:58:06+01:00",
+  "antall": 8,
+  "sekunder": 12.3,
   "journalposter": [
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021597715!bLT5So",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/97194",
+      "dato": "2026-11-25",
+      "tittel": "Høring fra Nærings- og fiskeridepartementet - Korrigert notat",
+      "avsender": "Nærings- Og Fiskeridepartementet",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021077781!3DzRHY/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021597715!bLT5So"
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021597680!WHejQK",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/97159",
+      "dato": "2026-11-25",
+      "tittel": "Høring - Forslag til endringer i vinmonopolloven - Innføring av generalforsamling, opphevelse av bedriftsforsamling mv.",
+      "avsender": "Helse- Og Omsorgsdepartementet",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021078439!pHmrnV/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021597680!WHejQK"
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021597292!j6eazi",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/96771",
+      "dato": "2026-11-24",
+      "tittel": "Høring - Forslag til endringer i folketrygdloven mv.",
+      "avsender": "Arbeids- Og Inkluderingsdepartementet",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021031892!mQTmhN/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021597292!j6eazi"
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021596488!8tWFVf",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/95967",
+      "dato": "2026-11-20",
+      "tittel": "Orienteringsbrev til høringsparter 132 kV Dokka-Gjøvik",
+      "avsender": "Norges Vassdrags- Og Energidirektorat (nve)",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021069053!VSEgv7/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021596488!8tWFVf"
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021596478!Mfxobc",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/95957",
+      "dato": "2026-11-20",
+      "tittel": "Høring om endringer i TEK17 § 7-4 Unntaksbestemmelse for utbygging i områder med skredfare fra overvåkede fjellpartier",
+      "avsender": "Direktoratet For Byggkvalitet",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021018604!BBxAqJ/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021596478!Mfxobc"
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021596035!yDNNAw",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/95514",
+      "dato": "2026-11-19",
+      "tittel": "Høring på Nasjonalt faglig råd for digitalt tilsyn",
+      "avsender": "Helsedirektoratet",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2020004714!6yrmUX/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021596035!yDNNAw"
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021595899!JRPVhL",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/95378",
+      "dato": "2026-11-19",
+      "tittel": "Regional samferdselsstrategi for Innlandet - høringsfrist 01.03.2027",
+      "avsender": "Innlandet Fylkeskommune",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021069419!eI6aKC/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021595899!JRPVhL"
+    },
     {
       "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021595420!21Bp01",
       "kommune": "Gjøvik",
@@ -13,133 +76,7 @@
       "tittel": "Høring - Endringer i reguleringen av Norsk pasientregister (NPR) og Kommunalt pasient- og brukerregister (KPR)",
       "avsender": "Helse- Og Omsorgsdepartementet",
       "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2020004714!6yrmUX/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021595420!21Bp01"
-    },
-    {
-      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021594622!sicgQs",
-      "kommune": "Gjøvik",
-      "dokument_id": "2026/94101",
-      "dato": "2026-11-13",
-      "tittel": "Forvaltningsrevisjonsrapport om Gjøvik kommunes arbeid med naturmangfold til høring",
-      "avsender": "Innlandet Revisjon Iks",
-      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021069304!h5Gn25/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021594622!sicgQs"
-    },
-    {
-      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021592640!LtCYoW",
-      "kommune": "Gjøvik",
-      "dokument_id": "2026/92119",
-      "dato": "2026-11-13",
-      "tittel": "Tilbakemelding på innkomne høringsuttalelser - Endring av reguleringsplan for Vikenstranda",
-      "avsender": "Feste Kapp Landskap Arkitektur AS",
-      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2018009119!2CprPC/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021592640!LtCYoW"
-    },
-    {
-      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021592637!kiH1JS",
-      "kommune": "Gjøvik",
-      "dokument_id": "2026/92116",
-      "dato": "2026-11-13",
-      "tittel": "Tilbakemelding på innkomne høringsuttalelser - Endring av reguleringsplan for Vikenstranda",
-      "avsender": "Gobb Prosjekt as",
-      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2018009119!2CprPC/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021592637!kiH1JS"
-    },
-    {
-      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021593821!k4Cq8n",
-      "kommune": "Gjøvik",
-      "dokument_id": "2026/93300",
-      "dato": "2026-11-11",
-      "tittel": "Høring - Pilegrimsstrategi - Strategi for Innlandet fylkeskommunes arbeid med pilegrimsleden 2027-2031",
-      "avsender": "Innlandet Fylkeskommune",
-      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021078005!60QU6y/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021593821!k4Cq8n"
-    },
-    {
-      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021593566!vTcQwC",
-      "kommune": "Gjøvik",
-      "dokument_id": "2026/93045",
-      "dato": "2026-11-11",
-      "tittel": "Høring av forslag om opprettelse av dronerestriksjoner rundt landingsplasser ved norske sykehus",
-      "avsender": "Luftfartstilsynet",
-      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021077992!rFgLN5/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021593566!vTcQwC"
-    },
-    {
-      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021590527!jBQiJB",
-      "kommune": "Gjøvik",
-      "dokument_id": "2026/90006",
-      "dato": "2026-11-11",
-      "tittel": "Påmelding og innspill til åpent høringsmøte 04.11.2026 - FAU Kopperud skole",
-      "avsender": "",
-      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021069898!O6moGr/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021590527!jBQiJB"
-    },
-    {
-      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021590408!noN2HX",
-      "kommune": "Gjøvik",
-      "dokument_id": "2026/89887",
-      "dato": "2026-11-11",
-      "tittel": "Påmelding til åpent høringsmøte 04.11.2026 - Sportsklubben Gjøvik Lyn",
-      "avsender": "",
-      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021069898!O6moGr/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021590408!noN2HX"
-    },
-    {
-      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021590369!XZhr9x",
-      "kommune": "Gjøvik",
-      "dokument_id": "2026/89848",
-      "dato": "2026-11-11",
-      "tittel": "Påmelding og innspill til åpent høringsmøte 04.11.2026 - NF Gjøvik demensforening",
-      "avsender": "Nasjonalforeningen For Folkehelsen Gjøvik Demensforening",
-      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021069898!O6moGr/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021590369!XZhr9x"
-    },
-    {
-      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021590351!Sjtvd5",
-      "kommune": "Gjøvik",
-      "dokument_id": "2026/89830",
-      "dato": "2026-11-11",
-      "tittel": "Påmelding og innspill til åpent høringsmøte 04.11.2026 - NTNUi Gjøvik hovedstyret",
-      "avsender": "",
-      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021069898!O6moGr/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021590351!Sjtvd5"
-    },
-    {
-      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021588795!1LJLKb",
-      "kommune": "Gjøvik",
-      "dokument_id": "2026/88274",
-      "dato": "2026-11-11",
-      "tittel": "Påmelding og innspill til åpent høringsmøte 04.11.2026 - FAU Lundstein skole",
-      "avsender": "",
-      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021069898!O6moGr/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021588795!1LJLKb"
-    },
-    {
-      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021588325!z00yIK",
-      "kommune": "Gjøvik",
-      "dokument_id": "2026/87804",
-      "dato": "2026-11-11",
-      "tittel": "Påmelding og innspill til åpent høringsmøte 04.11.2026 - FAU Bjørnsveen/FAU Fredheim",
-      "avsender": "",
-      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021069898!O6moGr/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021588325!z00yIK"
-    },
-    {
-      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021588321!38bqlN",
-      "kommune": "Gjøvik",
-      "dokument_id": "2026/87800",
-      "dato": "2026-11-11",
-      "tittel": "Påmelding og innspill til åpent høringsmøte 04.11.2026 - Hverdag - Mat & Mening",
-      "avsender": "As Hverdag M M",
-      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021069898!O6moGr/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021588321!38bqlN"
-    },
-    {
-      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021592674!cGzncj",
-      "kommune": "Gjøvik",
-      "dokument_id": "2026/92153",
-      "dato": "2026-11-09",
-      "tittel": "Høring - Utkast til norsk standard om varmebehandling av jord",
-      "avsender": "",
-      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021077889!LFmq6F/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021592674!cGzncj"
-    },
-    {
-      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021592641!3nx2ih",
-      "kommune": "Gjøvik",
-      "dokument_id": "2026/92120",
-      "dato": "2026-11-09",
-      "tittel": "Høring av forslag til lovendringer om planlegging av vindkraft på land og behandling av batterier i kraftsystemet, innsigelsesordningen i energi- og vassdragssaker",
-      "avsender": "Energidepartementet",
-      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021077887!RsVPLd/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021592641!3nx2ih"
     }
   ],
-  "sist_ok": "2026-11-23T21:52:45+01:00"
+  "sist_ok": "2026-11-30T22:58:06+01:00"
 }

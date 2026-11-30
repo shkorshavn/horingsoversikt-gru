@@ -1,9 +1,9 @@
 {
   "kilde": "NVE",
   "status": "ok",
-  "hentet": "2026-11-23T21:49:23+01:00",
+  "hentet": "2026-11-30T22:55:13+01:00",
   "antall": 6,
-  "sekunder": 120.2,
+  "sekunder": 100.3,
   "horinger": [
     {
       "kilde": "NVE",
@@ -17,7 +17,7 @@
       "frist_maned": "2026-12",
       "publisert": "2026-10-05",
       "ingress": "På vegne av Energidepartementet (ED) og Klima- og miljødepartementet (KLD) sender Norges vassdrags- og energidirektorat (NVE) med dette på høring forslag til endringer i forskrift av 23.2.2011 nr. 190 om miljøvennlig utforming av produkter (økodesignforskriften). NVE foreslår også endringer i forskrift av 27. mai 2013 nr. 534 om energimerking av energirelaterte produkter (energimerkeforskriften…",
-      "hentet": "2026-11-23T21:49:23+01:00",
+      "hentet": "2026-11-30T22:55:13+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -39,7 +39,7 @@
       "frist_maned": "",
       "publisert": "2025-12-19",
       "ingress": "Norges vassdrags- og energidirektorat (NVE) har sendt på høring forslag om endring av kraftberedskapsforskriften § 4-1 om reparasjonsberedskap. Formålet med de foreslåtte endringene er å styrke reparasjonsberedskapen i kraftforsyningen. Styrking av reparasjonsberedskapen er nødvendig for å møte dagens sikkerhetspolitiske situasjon og redusere risikoen for langvarige strømbrudd.",
-      "hentet": "2026-11-23T21:49:23+01:00",
+      "hentet": "2026-11-30T22:55:13+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "",
@@ -61,7 +61,7 @@
       "frist_maned": "",
       "publisert": "2025-12-17",
       "ingress": "NVE har sendt på høring et forslag om å gjennomføre to EU-forordninger i norsk rett. Forordningene stiller krav om miljøvennlig utforming av produkter. Forordningene stiller både krav som skal fremme energieffektivitet og krav som skal fremme en mer sirkulær økonomi.",
-      "hentet": "2026-11-23T21:49:23+01:00",
+      "hentet": "2026-11-30T22:55:13+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "",
@@ -83,7 +83,7 @@
       "frist_maned": "",
       "publisert": "2026-11-18",
       "ingress": "Konsesjonssøknad i Ringsaker kommune, EIDSIVA BIOENERGI AS.",
-      "hentet": "2026-11-23T21:49:23+01:00",
+      "hentet": "2026-11-30T22:55:13+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -105,7 +105,7 @@
       "frist_maned": "",
       "publisert": "2026-11-06",
       "ingress": "Konsesjonssøknad i Nordre Land, Sør-Aurdal, Etnedal, Nord-Aurdal kommune, ELVIA AS.",
-      "hentet": "2026-11-23T21:49:23+01:00",
+      "hentet": "2026-11-30T22:55:13+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -127,7 +127,7 @@
       "frist_maned": "",
       "publisert": "2026-11-13",
       "ingress": "Konsesjonssøknad i Lurøy kommune, STOKKVÅGEN UTVIKLING AS.",
-      "hentet": "2026-11-23T21:49:23+01:00",
+      "hentet": "2026-11-30T22:55:13+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -138,5 +138,5 @@
       "id": "26201343322c"
     }
   ],
-  "sist_ok": "2026-11-23T21:49:23+01:00"
+  "sist_ok": "2026-11-30T22:55:13+01:00"
 }

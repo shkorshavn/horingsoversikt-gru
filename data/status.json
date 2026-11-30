@@ -1,5 +1,5 @@
 {
-  "generert": "2026-11-23T21:54:32+01:00",
+  "generert": "2026-11-30T21:35:32+01:00",
   "kjoretid_sekunder": 249.8,
   "kilder": [
     {
@@ -8,7 +8,7 @@
       "status": "ok",
       "hentet": "2026-11-23T21:48:47+01:00",
       "sist_ok": "2026-11-23T21:48:47+01:00",
-      "antall": 11,
+      "antall": 4,
       "sekunder": 7.9
     },
     {
@@ -17,7 +17,7 @@
       "status": "feil",
       "hentet": "2026-11-11T19:27:12+01:00",
       "sist_ok": "2026-11-08T22:13:59+01:00",
-      "antall": 52,
+      "antall": 50,
       "feil": "SimulertFeil: Simulert feil for Regjeringen.no (HORINGER_SIMULER_FEIL)",
       "sekunder": 0.0
     },
@@ -72,7 +72,7 @@
       "status": "ok",
       "hentet": "2026-11-23T21:49:19+01:00",
       "sist_ok": "2026-11-23T21:49:19+01:00",
-      "antall": 14,
+      "antall": 12,
       "sekunder": 3.7
     },
     {
@@ -90,7 +90,7 @@
       "status": "ok",
       "hentet": "2026-11-23T21:51:23+01:00",
       "sist_ok": "2026-11-23T21:51:23+01:00",
-      "antall": 3,
+      "antall": 2,
       "sekunder": 6.9
     },
     {
@@ -99,7 +99,7 @@
       "status": "ok",
       "hentet": "2026-11-23T21:51:30+01:00",
       "sist_ok": "2026-11-23T21:51:30+01:00",
-      "antall": 3,
+      "antall": 2,
       "sekunder": 8.2
     },
     {
@@ -189,7 +189,7 @@
       "status": "ok",
       "hentet": "2026-11-23T21:51:59+01:00",
       "sist_ok": "2026-11-23T21:51:59+01:00",
-      "antall": 11,
+      "antall": 5,
       "sekunder": 5.3
     },
     {
@@ -342,7 +342,7 @@
       "status": "ok",
       "hentet": "2026-11-23T21:52:44+01:00",
       "sist_ok": "2026-11-23T21:52:44+01:00",
-      "antall": 1,
+      "antall": 0,
       "sekunder": 1.7
     },
     {

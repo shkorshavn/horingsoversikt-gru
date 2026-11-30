@@ -1,5 +1,5 @@
 {
-  "generert": "2026-11-23T21:54:32+01:00",
+  "generert": "2026-11-30T21:35:32+01:00",
   "modell": "claude-sonnet-5-5",
   "relevans": {
     "006cf69022a8": {
@@ -9,14 +9,6 @@
       "hvorfor": "Gjelder bare valutasikring i verdipapirfond, en teknisk finansregulering uten merkbar betydning for kommuner, innbyggere eller næringsliv.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:53+01:00"
-    },
-    "00d72e53715a": {
-      "versjon": 1,
-      "sjekksum": "1983d8a37fb03c9b",
-      "relevant": false,
-      "hvorfor": "Gjelder teknisk produktregel og merking for kondensert melk og melkepulver, uten merkbar virkning for kommuner eller innbyggere.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:07:12+01:00"
     },
     "00fe173a1b01": {
       "versjon": 1,
@@ -65,14 +57,6 @@
       "hvorfor": "Forslaget endrer nasjonalt helsekrav for alle som utfører bergarbeid, og kan derfor berøre arbeidsgivere og arbeidstakere i bergarbeid og anlegg i regionen.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:07:22+01:00"
-    },
-    "165c112f3a1b": {
-      "versjon": 1,
-      "sjekksum": "f92d41bc82582b6c",
-      "relevant": false,
-      "hvorfor": "Gjelder bare produktkrav til fruktinnhold og betegnelser i syltetøy, uten merkbar betydning for kommuner eller innbyggere.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:07:15+01:00"
     },
     "187fb3b88761": {
       "versjon": 1,
@@ -242,14 +226,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:06:16+01:00"
     },
-    "457f1ecd097a": {
-      "versjon": 1,
-      "sjekksum": "9241a322d255d90f",
-      "relevant": true,
-      "hvorfor": "Nasjonale endringer i reglene for tilbakebetaling av studielån og godkjenning av utdanninger, som gjelder alle landets studenter, lånetakere og lærestader, også NTNU i Gjøvik og Fagskolen Innlandet.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:03:57+01:00"
-    },
     "47ba366df44c": {
       "versjon": 1,
       "sjekksum": "8aa83c33df1f8ff3",
@@ -257,22 +233,6 @@
       "hvorfor": "Forbud mot bly i søkker, sluker og annet fiskeutstyr gjelder hele landet og kan redusere blyutslipp til innsjøer og vassdrag.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:06:24+01:00"
-    },
-    "4b0dae140bf8": {
-      "versjon": 1,
-      "sjekksum": "acd9f58d07e01410",
-      "relevant": true,
-      "hvorfor": "Nasjonale endringer i pengespillforskriften, blant annet nye regler for utbetaling av Belago-midler fra bingo, kan berøre lag og foreninger i alle kommuner.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:04:23+01:00"
-    },
-    "4de54c79db37": {
-      "versjon": 1,
-      "sjekksum": "4c7ce0bcb8303f56",
-      "relevant": false,
-      "hvorfor": "Gjelder bare produktdefinisjoner og merking av fruktjuice og fruktnektar, uten merkbar betydning for kommunene eller regionen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:07:08+01:00"
     },
     "4eeabc29922d": {
       "versjon": 1,
@@ -289,14 +249,6 @@
       "hvorfor": "Tekniske rettelser i produktkrav til mobiltelefoner og nettbrett, rettet mot produsenter og importører.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-09T20:30:26+01:00"
-    },
-    "5396399228b1": {
-      "versjon": 1,
-      "sjekksum": "ddb0dac75262054c",
-      "relevant": true,
-      "hvorfor": "Nasjonale endringer i folketrygdloven om refusjon av forskutterte sykepenger kan gjelde kommunene og bedrifter i regionen som arbeidsgivere.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-23T21:54:07+01:00"
     },
     "53e69422fe56": {
       "versjon": 1,
@@ -618,14 +570,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-09T20:30:28+01:00"
     },
-    "aae5f5fcb169": {
-      "versjon": 1,
-      "sjekksum": "0b17014e5af62c57",
-      "relevant": false,
-      "hvorfor": "Gjelder søndagsåpne butikker på turiststeder i Sel kommune, som ligger utenfor regionen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-16T20:17:53+01:00"
-    },
     "ab01fdcf2eec": {
       "versjon": 1,
       "sjekksum": "8b9a7c755ea54c89",
@@ -633,14 +577,6 @@
       "hvorfor": "Utvalgets forslag om fellesskolen kan påvirke kommunenes ansvar for grunnskolen, skoletjenestene og økonomien, og kommunene kan sende felles høringsuttalelse.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:04:45+01:00"
-    },
-    "ab6741542403": {
-      "versjon": 1,
-      "sjekksum": "378a57f4e364b829",
-      "relevant": false,
-      "hvorfor": "Gjelder teknisk avtale om felles IT-plattform for EUs karbongrensejustering, uten merkbar virkning for kommuner eller innbyggere.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-16T20:17:18+01:00"
     },
     "ab8848957a28": {
       "versjon": 1,
@@ -657,14 +593,6 @@
       "hvorfor": "Gjelder det etiske rammeverket for Statens pensjonsfond utland, ikke kommunene eller regionen.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:43+01:00"
-    },
-    "ae67dee84f55": {
-      "versjon": 1,
-      "sjekksum": "50818e426218159a",
-      "relevant": true,
-      "hvorfor": "Gjelder risikovurdering av fiskemel i kraftfôr til drøvtyggere, som kan påvirke fôrregler og drift for husdyrbønder i regionen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-08T22:18:32+01:00"
     },
     "af99c30570fd": {
       "versjon": 1,
@@ -714,14 +642,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:04:35+01:00"
     },
-    "b49bc7affad8": {
-      "versjon": 1,
-      "sjekksum": "9492156f767b3330",
-      "relevant": true,
-      "hvorfor": "Karbonfangstanlegg ved et bioenergianlegg i Innlandet, med utslipp av tungmetaller og nitrogenforbindelser til vann og aminer til luft.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:06:07+01:00"
-    },
     "b5d10c057333": {
       "versjon": 1,
       "sjekksum": "d2f28066558b4a2b",
@@ -762,14 +682,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:15:44+01:00"
     },
-    "c8305ff88bfd": {
-      "versjon": 1,
-      "sjekksum": "577c162f179222df",
-      "relevant": false,
-      "hvorfor": "Gjelder bare satser for skattepliktige tillegg til tjenestepliktige i Sivilforsvaret, uten merkbar virkning for kommunene.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:06:40+01:00"
-    },
     "ca983dee207f": {
       "versjon": 1,
       "sjekksum": "6e81596ef2194cb2",
@@ -786,14 +698,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:02:43+01:00"
     },
-    "cb9a1cb566ff": {
-      "versjon": 1,
-      "sjekksum": "b52d9121633e7de7",
-      "relevant": false,
-      "hvorfor": "Gjelder Romania på liste for åtselfuglfôring og tekniske regler for enkelte biodieselmetoder.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:07:02+01:00"
-    },
     "ce8e3ec22955": {
       "versjon": 1,
       "sjekksum": "c424c45f745c07db",
@@ -801,14 +705,6 @@
       "hvorfor": "Gjelder bare ny omregningstabell for IB-karakterer ved opptak til høyere utdanning, en smal teknisk endring.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:02+01:00"
-    },
-    "d0438f3adce5": {
-      "versjon": 1,
-      "sjekksum": "7ff9c95cf4ba8e79",
-      "relevant": true,
-      "hvorfor": "Nye nasjonale krav til opprinnelsesmerking av honningblandinger kan gjelde birøktere og matprodusenter i regionen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:07:07+01:00"
     },
     "d6878ef0e7f4": {
       "versjon": 1,
@@ -874,14 +770,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-23T21:54:14+01:00"
     },
-    "e251041aa021": {
-      "versjon": 1,
-      "sjekksum": "0d259be889409d9c",
-      "relevant": true,
-      "hvorfor": "Nasjonal forskrift om minstekvantum av epleråstoff kan påvirke eplebønder og bearbeidingsindustri i landbruket, også i Innlandet.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-09T20:30:33+01:00"
-    },
     "e4f7f112e5d1": {
       "versjon": 1,
       "sjekksum": "17566cc2f67a4a6c",
@@ -913,14 +801,6 @@
       "hvorfor": "",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:05:30+01:00"
-    },
-    "ef6918aedd9c": {
-      "versjon": 1,
-      "sjekksum": "b3b770847f72c5ee",
-      "relevant": false,
-      "hvorfor": "Gjelder EU-restriksjoner på CMR-stoffer i forbrukerprodukter, uten merkbare konsekvenser for kommunene.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:06:09+01:00"
     },
     "f4d08a80ccc3": {
       "versjon": 1,

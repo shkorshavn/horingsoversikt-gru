@@ -1,5 +1,5 @@
 {
-  "generert": "2026-11-30T21:35:31+01:00",
+  "generert": "2026-11-30T22:59:10+01:00",
   "modell": "claude-sonnet-5-5",
   "sammendrag": {
     "006cf69022a8": {
@@ -79,6 +79,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:30:40+01:00"
     },
+    "1f0be0a9f9d0": {
+      "versjon": 3,
+      "sjekksum": "9840b006f22f3f70",
+      "tekst": "Gebyret for behandling av begjæringer om tvangssalg etter tvangsfullbyrdelsesloven foreslås nedjustert, gjennom endringer i rettsgebyrloven.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-30T22:58:59+01:00"
+    },
     "1fbbcb07b6cd": {
       "versjon": 3,
       "sjekksum": "c4652fc6463eea44",
@@ -135,6 +142,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:15:33+01:00"
     },
+    "2c7946d2ac46": {
+      "versjon": 3,
+      "sjekksum": "3bdce2001e9a40ec",
+      "tekst": "Svenske myndigheter foreslår vannforvaltningsplan for Västerhavets vanndistrikt for 2028–2033, med tilhørende tiltaksplan og konsekvensutredning. Distriktet ligger langs store deler av Sveriges sørvestlige kyst og innover i landet.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-30T22:59:08+01:00"
+    },
     "2f097809139b": {
       "versjon": 3,
       "sjekksum": "5e1ca58fef9b8ab2",
@@ -183,6 +197,13 @@
       "tekst": "Endring i Reach-forskriften som forbyr omsetning og bruk av hagleammunisjon med blyinnhold på 1 % eller mer, i tråd med et EU-forslag om å endre Reach.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:16:49+01:00"
+    },
+    "3a40e08c1ed4": {
+      "versjon": 3,
+      "sjekksum": "71424c45aef8e924",
+      "tekst": "Et representantforslag tar til orde for bedre offentlige anbudskonkurranser med lett tilgjengelig konkurransegrunnlag.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-30T22:58:47+01:00"
     },
     "3d1c8b72b3cb": {
       "versjon": 3,
@@ -317,6 +338,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:26:38+01:00"
     },
+    "6887cf1614fb": {
+      "versjon": 3,
+      "sjekksum": "703a5ffe08c881cb",
+      "tekst": "Revidert nasjonal faglig retningslinje for mat og måltider i barnehagen foreslås, og den erstatter retningslinjen fra 2018. Anbefalingene er oppdatert etter nye kostråd, blant annet frukt, bær og grønnsaker «hvert måltid» i stedet for «hver dag».",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-30T22:59:10+01:00"
+    },
     "6c8f2baaf38c": {
       "versjon": 3,
       "sjekksum": "f29c57bd10f53e92",
@@ -359,6 +387,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-02T20:08:24+01:00"
     },
+    "7c3eba06217e": {
+      "versjon": 3,
+      "sjekksum": "3df7d48e9ea07139",
+      "tekst": "",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-30T22:58:51+01:00"
+    },
     "7c7e234fbd4e": {
       "versjon": 3,
       "sjekksum": "f308693b9105ca0f",
@@ -394,6 +429,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:28:37+01:00"
     },
+    "87388e7010cf": {
+      "versjon": 3,
+      "sjekksum": "c3cc00bc10e45d25",
+      "tekst": "Endringer i forurensningsforskriften kapittel 10 om utslipp fra krematorier foreslås for å tydeliggjøre reglene og gi mer representative målinger. Nye krematorier må ha rensing tilsvarende kategori I, temperaturkravene senkes, og det kommer nye krav til prøvetaking.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-30T22:59:06+01:00"
+    },
     "87bc821f40d5": {
       "versjon": 3,
       "sjekksum": "0108a23061a8af04",
@@ -407,13 +449,6 @@
       "tekst": "Forslag om endringer i utlendingsforskriften kapittel 6 for å motvirke misbruk av arbeidsinnvandringsregelverket og gi raskere saksbehandling. Blant annet skal oppholdstillatelse som faglært og som selvstendig næringsdrivende bli «kan-bestemmelser», og tilbud om arbeid skal bekreftes digitalt.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-02T20:13:37+01:00"
-    },
-    "8a36813bcbc4": {
-      "versjon": 3,
-      "sjekksum": "554252ddc66e4ddc",
-      "tekst": "3B-Fibreglass søker om endret tillatelse etter forurensningsloven: økt produksjon fra 67 000 til 76 000 tonn smeltet glass per år, høyere SO2-utslippsgrense for ovn 66-01 og 66-03 (0,9 til 1,6 kg/TMG) og lavere for ovn 66-02 (0,4 kg/TMG).",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-02T20:08:42+01:00"
     },
     "8d5dcd0258a5": {
       "versjon": 3,
@@ -464,13 +499,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:29:56+01:00"
     },
-    "99d3cae515d7": {
-      "versjon": 3,
-      "sjekksum": "8c0b705416161877",
-      "tekst": "Endringer i forurensningsforskriften kapittel 10 om utslipp fra krematorier: Reglene gjøres tydeligere, og nye krematorier må bygges med rensekrav tilsvarende kategori I. Forslaget gir lavere temperaturkrav i etterbrennkammer og røykgass og nye krav til prøvetaking.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:30:43+01:00"
-    },
     "9c040c5439f5": {
       "versjon": 3,
       "sjekksum": "87a16da94fdcde64",
@@ -505,6 +533,13 @@
       "tekst": "Forslag til endringer i forskrift om medisinsk utstyr, som skal gjennomføre EU-forordning 2026/977 i norsk rett. Den fastsetter ensartede krav til kvalitetsstyring og prosedyrer for meldte organers samsvarsvurderinger, blant annet pristilbud, tidsfrister, kostnadsovervåking og resertifisering.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:30:56+01:00"
+    },
+    "a359572c3cea": {
+      "versjon": 3,
+      "sjekksum": "731910ce7be51e95",
+      "tekst": "To representantforslag om at staten skal bidra i et spleiselag med kommunene. Det første skal sikre nitrogenrensing av norsk avløpsvann, det andre skal redusere husholdningenes gebyrer ved investeringer i nye renseanlegg.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-30T22:58:56+01:00"
     },
     "a3d2a3efe7bb": {
       "versjon": 3,
@@ -554,6 +589,13 @@
       "tekst": "Endringer i energiloven, plan- og bygningsloven, vannressursloven, vassdragsreguleringsloven og havenergilova foreslås. De gjelder vindkraft på land, innsigelsesordningen for energi- og vassdragstiltak, batterier i kraftsystemet og hjemmel til forskrift om frister for søknadsbehandling.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:15:25+01:00"
+    },
+    "ac49b28ccafa": {
+      "versjon": 3,
+      "sjekksum": "dda6831115bd78bb",
+      "tekst": "",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-30T22:58:53+01:00"
     },
     "adee425af343": {
       "versjon": 3,
@@ -799,6 +841,13 @@
       "tekst": "Forslag om å fjerne kravet om full førerett i trafikklærerforskriften § 4 andre ledd, slik at førerett begrenset til kjøretøy med automatgir (kode 78) ikke hindrer godkjenning som trafikklærer.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:16:45+01:00"
+    },
+    "f8ff1de72ff0": {
+      "versjon": 3,
+      "sjekksum": "6e4c9527a7594d82",
+      "tekst": "Oppstart av arbeid med detaljreguleringsplan for rv. 22 på Ise, med tiltak for bedre kollektivtrafikk, gang- og sykkelforbindelser og trafikksikkerhet. Planlagt er blant annet oppgraderte bussholdeplasser, ny gangkryssing, innfartsparkering og venstresvingefelt i krysset med fv. 1206.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-30T22:59:04+01:00"
     },
     "fa996d9148ed": {
       "versjon": 3,

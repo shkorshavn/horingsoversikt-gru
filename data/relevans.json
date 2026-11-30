@@ -1,5 +1,5 @@
 {
-  "generert": "2026-11-30T21:35:32+01:00",
+  "generert": "2026-11-30T22:59:28+01:00",
   "modell": "claude-sonnet-5-5",
   "relevans": {
     "006cf69022a8": {
@@ -90,6 +90,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:06:18+01:00"
     },
+    "1f0be0a9f9d0": {
+      "versjon": 1,
+      "sjekksum": "04314192b78f7dcc",
+      "relevant": true,
+      "hvorfor": "Lavere rettsgebyr for begjæringer om tvangssalg er en nasjonal regel som kan gi kommuner som kreditorer og innbyggere som er involvert i slike saker lavere kostnader.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-30T22:59:14+01:00"
+    },
     "1fbbcb07b6cd": {
       "versjon": 1,
       "sjekksum": "fc0df05734de297b",
@@ -145,6 +153,14 @@
       "hvorfor": "Gjelder tilskudd til sysselsetting av sjøfolk, en maritim næring som knapt finnes i regionen.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:15:46+01:00"
+    },
+    "2c7946d2ac46": {
+      "versjon": 1,
+      "sjekksum": "7b98cf0455bcc2f7",
+      "relevant": false,
+      "hvorfor": "Gjelder svensk vannforvaltningsplan for Västerhavets vanndistrikt langs Sveriges sørvestkyst.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-30T22:59:26+01:00"
     },
     "2f097809139b": {
       "versjon": 1,
@@ -338,6 +354,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T22:05:55+01:00"
     },
+    "6887cf1614fb": {
+      "versjon": 1,
+      "sjekksum": "9e12ea1420b8ddfa",
+      "relevant": true,
+      "hvorfor": "Nasjonal retningslinje for mat og måltider i barnehagen gjelder alle landets kommuner og kan påvirke barnehagedrift, kosthold, tilpasninger og mattrygghet i regionens barnehager.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-30T22:59:28+01:00"
+    },
     "6c8f2baaf38c": {
       "versjon": 1,
       "sjekksum": "f291c46e3833d63d",
@@ -410,6 +434,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:04:21+01:00"
     },
+    "87388e7010cf": {
+      "versjon": 1,
+      "sjekksum": "f3b5bd6e62a60733",
+      "relevant": true,
+      "hvorfor": "Nasjonale endringer i utslippskrav, rensekrav og prøvetaking for krematorier gjelder over hele landet, og kan gi nye krav til eventuelle nye anlegg.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-30T22:59:21+01:00"
+    },
     "87bc821f40d5": {
       "versjon": 1,
       "sjekksum": "396317aeb3aa85f2",
@@ -425,14 +457,6 @@
       "hvorfor": "Endrede regler for arbeidsinnvandring og oppholdstillatelse for faglærte og selvstendig næringsdrivende kan påvirke bedrifter i regionen som rekrutterer utenlandsk arbeidskraft, og NTNU i Gjøvik gjennom doktorgradsstipendiater og nyutdannede.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:07+01:00"
-    },
-    "8a36813bcbc4": {
-      "versjon": 1,
-      "sjekksum": "5a82a2709dbfa850",
-      "relevant": false,
-      "hvorfor": "Gjelder én bedrifts utslipp til luft og til Tovdalselva i Agder.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:06:12+01:00"
     },
     "8d5dcd0258a5": {
       "versjon": 1,
@@ -481,14 +505,6 @@
       "hvorfor": "Nasjonale førerkortregler som ledsaget kjøring fra 17 år og høyere vektgrense for alternativt drivstoff gjelder alle kommuner, innbyggere og transportnæring.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:05:14+01:00"
-    },
-    "99d3cae515d7": {
-      "versjon": 1,
-      "sjekksum": "88bfde5fe6f46029",
-      "relevant": true,
-      "hvorfor": "Nasjonale endringer i utslipps- og rensekrav for krematorier, med krav til nye anlegg og mindre dispensasjonsbehov, kan gjelde krematorier og forurensningsmyndighet også i regionen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:06:29+01:00"
     },
     "9c040c5439f5": {
       "versjon": 1,
@@ -849,6 +865,14 @@
       "hvorfor": "Gjelder bare vilkår for godkjenning av trafikklærere, ikke kommunene eller regionen.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:24+01:00"
+    },
+    "f8ff1de72ff0": {
+      "versjon": 1,
+      "sjekksum": "764c8a56ff4a9669",
+      "relevant": false,
+      "hvorfor": "Gjelder lokal reguleringsplan for rv. 22 på Ise i Sarpsborg, Østfold.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-11-30T22:59:17+01:00"
     },
     "fa996d9148ed": {
       "versjon": 1,

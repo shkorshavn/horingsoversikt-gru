@@ -1,5 +1,5 @@
 {
-  "generert": "2026-11-30T22:59:10+01:00",
+  "generert": "2026-12-07T00:14:41+01:00",
   "modell": "claude-sonnet-5-5",
   "sammendrag": {
     "006cf69022a8": {
@@ -23,6 +23,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:18:18+01:00"
     },
+    "0b3daa3c732e": {
+      "versjon": 3,
+      "sjekksum": "7b223ad216aa75b6",
+      "tekst": "Forslag om ny § 14a i pasientjournalloven og endringer i forskriftene, slik at opplysninger i Norsk pasientregister og Kommunalt pasient- og brukerregister kan brukes til helsehjelp for enkeltpersoner. Helseregisterloven § 11 endres for å kunne slå registrene sammen, og forskriftene harmoniseres.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:14:31+01:00"
+    },
     "0bc5a4b145ee": {
       "versjon": 3,
       "sjekksum": "1cef1f76d73823fc",
@@ -30,12 +37,12 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:27:46+01:00"
     },
-    "10f5a678155b": {
+    "1201a6580a53": {
       "versjon": 3,
-      "sjekksum": "0d1e91b710537200",
-      "tekst": "Forslag om å justere kontrollsatsene (kontrollsanksjonene) i parkeringsforskriften med konsumprisindeksen. Dette er en ren indeksregulering, slik forskriften § 36 femte ledd krever hvert femte år.",
+      "sjekksum": "fa15e3f381c40cd6",
+      "tekst": "Forslag om å fullføre tilpasningene i samordningsregelverket etter etterlattereformen i folketrygden. Det gjelder samordning av offentlig tjenestepensjon med alderspensjon med gjenlevendefordel eller -tillegg, og med omstillingsstønad, og endringer i lovene for enkelte pensjonsordninger.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:30:13+01:00"
+      "laget": "2026-12-07T00:14:11+01:00"
     },
     "146a716873d9": {
       "versjon": 3,
@@ -65,26 +72,12 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:07+01:00"
     },
-    "1cd059791b68": {
-      "versjon": 3,
-      "sjekksum": "20494de624be9e19",
-      "tekst": "Forslaget samler og tydeliggjør kravene til metodene som skal brukes for å dokumentere at bærekrafts- og utslippsreduksjonskriterier er oppfylt i klimakvoteregelverket. Det kommer detaljerte krav til innhold og revisor for dokumentasjonsmetoden «annen dokumentasjon», og kravene knyttes til en ny forskrift.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:30:37+01:00"
-    },
     "1effec0591d7": {
       "versjon": 3,
       "sjekksum": "e38b8c0c22c0fc5b",
       "tekst": "Søknad om tillatelse etter forurensningsloven til et karbonfangstanlegg ved avfallsforbrenningsanlegget på Trehørningen i Hamar. Anlegget skal rense røykgassen og fange rundt 70 000 tonn karbondioksid i året, og det vil gi nye utslipp av amin og nedbrytningsprodukter.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:30:40+01:00"
-    },
-    "1f0be0a9f9d0": {
-      "versjon": 3,
-      "sjekksum": "9840b006f22f3f70",
-      "tekst": "Gebyret for behandling av begjæringer om tvangssalg etter tvangsfullbyrdelsesloven foreslås nedjustert, gjennom endringer i rettsgebyrloven.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-30T22:58:59+01:00"
     },
     "1fbbcb07b6cd": {
       "versjon": 3,
@@ -106,13 +99,6 @@
       "tekst": "Eidsiva Bioenergi AS søker om fjernvarmekonsesjon for Rudshøgda i Ringsaker kommune. Det er søkt om en produksjon på 15,84 GWh og en effekt på 9,90 MW.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-23T21:53:49+01:00"
-    },
-    "23eea50c7f1b": {
-      "versjon": 3,
-      "sjekksum": "41cef7e81557ade3",
-      "tekst": "Endringer i økodesignforskriften og energimerkeforskriften for produkter som skal innføre tre EU-forordninger i norsk rett. De gjelder eksterne strømkilder, trådløse ladere, batteriladere, USB-C-kabler, hviletilstand for husholdnings- og kontorutstyr og husholdningstørketromler.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:30:47+01:00"
     },
     "26201343322c": {
       "versjon": 3,
@@ -170,26 +156,12 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:04+01:00"
     },
-    "32133b9dfe58": {
-      "versjon": 3,
-      "sjekksum": "240803e92e95f7f2",
-      "tekst": "Forslag om å bruke offentlige anskaffelser til å fremme sosial bærekraft og arbeidsinkludering.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-23T21:53:32+01:00"
-    },
     "387a95279af5": {
       "versjon": 3,
       "sjekksum": "e4255df8cbfdfc78",
       "tekst": "Forslag om endringer i sykepleieres og farmasøyters rett til å rekvirere vaksiner, gjennom endringer i forskrift om rekvirering og utlevering av legemidler m.m. og forskrift om legemiddelhåndtering for virksomheter og helsepersonell som yter helsehjelp.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:28:47+01:00"
-    },
-    "38d410f34588": {
-      "versjon": 3,
-      "sjekksum": "0abd23195f3b6c5b",
-      "tekst": "Avgiftsfritaket for sukker som brukes i ervervsmessig produksjon av andre varer foreslås utvidet noe, slik at små håndverksbakerier og kafeer med produksjon, salg og servering i samme lokale likebehandles med større produsenter. Forslaget innebærer også forenklinger.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:31:25+01:00"
     },
     "394cdd33ae9e": {
       "versjon": 3,
@@ -205,19 +177,12 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-30T22:58:47+01:00"
     },
-    "3d1c8b72b3cb": {
+    "3eb64f285a16": {
       "versjon": 3,
-      "sjekksum": "2382e361891d0741",
-      "tekst": "Nettselskapene foreslås å kunne sette tak på kraftprisen som brukes til å beregne energileddet i nettleien også i 2027, med en kraftpris på minimum 45 øre per kWh. Kravet om at energileddet skal dekke marginale tapskostnader i distribusjonsnettet foreslås ikke å gjelde ut 2027.",
+      "sjekksum": "f8864bc584dc0a68",
+      "tekst": "Endringer i byggteknisk forskrift (TEK17) kapittel 5 og 6: omskrivning av § 5-6 om minste uteoppholdsareal, klargjøring av «tomt» og «tomteareal», og beregning av BYA og BRA etter NS 3940:2023+AC:2024 i nye planer. Reglene foreslås å gjelde for planer vedtatt fra 1. april 2027.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:02:05+01:00"
-    },
-    "3fd5999d299f": {
-      "versjon": 3,
-      "sjekksum": "11290df694b1ae98",
-      "tekst": "Endringer i forskriften om midlertidig tilskudd som kompensasjon for CO2-avgift på drivstoff for fiske og fangst. Endringene foreslås å tre i kraft 1. januar 2027 og gjelde kompensasjon som utbetales i 2027. Rammen avhenger av Stortingets budsjettvedtak.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:27:36+01:00"
+      "laget": "2026-12-07T00:14:26+01:00"
     },
     "44091db4f94f": {
       "versjon": 3,
@@ -233,6 +198,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:30:38+01:00"
     },
+    "461006233d62": {
+      "versjon": 3,
+      "sjekksum": "dc5c730fa59f6ef6",
+      "tekst": "Endringer i forskriften om tilskudd til forebygging av kriminalitet. Forslaget tydeliggjør at frivillige organisasjoner med avhopperrettede tiltak kan søke tilskudd, og endrer forskriftens formål, rapporteringskrav og omtalen av hvordan søknader vurderes.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:14:20+01:00"
+    },
     "47ba366df44c": {
       "versjon": 3,
       "sjekksum": "c6d06b114f5be7da",
@@ -240,12 +212,12 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-02T20:08:44+01:00"
     },
-    "4eeabc29922d": {
+    "4c64dc523918": {
       "versjon": 3,
-      "sjekksum": "1a7133e430b7d1e4",
-      "tekst": "Forslag til ny lov om digitale marknader som gjennomfører EUs forordning 2022/1925 om opne og rettferdige marknader i den digitale sektoren i norsk rett.",
+      "sjekksum": "3f9796222a112841",
+      "tekst": "Forslag til områdetildelingsforskrift for tre utlysningsområder for havbruk til havs (Trænabanken I, Frøyabanken Nord I og Norskerenna Sør), med rammer for konkurransen om områdetilsagn. Endringer i laksetildelingsforskriften klargjør vedtakstrinnene, og et utkast til veileder for områdeplan er med.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:27:31+01:00"
+      "laget": "2026-12-07T00:14:34+01:00"
     },
     "5088a78cf15d": {
       "versjon": 3,
@@ -261,12 +233,33 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:16:52+01:00"
     },
+    "54abb171e5c1": {
+      "versjon": 3,
+      "sjekksum": "586faf524d71a589",
+      "tekst": "Forslag om endringer i folketrygdloven mv. som skal regulere at Arbeids- og velferdsetaten stiller en digital løsning til rådighet for utstedelse av legeerklæring, og at opplysninger kan deles med helsepersonell. Rettsgrunnlaget for etatens behandling av personopplysninger før et sykepengekrav kommer, skal tydeliggjøres.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:14:18+01:00"
+    },
+    "56df4011b49a": {
+      "versjon": 3,
+      "sjekksum": "aa73e255ec6575c9",
+      "tekst": "Utredningen NOU 2026: 14 analyserer muligheter og utfordringer ved kunstig intelligens i norsk høyere utdanning og gir kunnskapsbaserte råd om hvordan teknologiene kan håndteres. Det skal vurderes utvalgets analyser, og om noen anbefalinger haster å følge opp.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:14:41+01:00"
+    },
     "56e529a56a31": {
       "versjon": 3,
       "sjekksum": "67e3075756baa764",
       "tekst": "Utvidet virkeområde for §10-forskriften, slik at reglene erstatter individuell saksbehandling for flere typer transaksjoner. Det foreslås også endringer i reglene om vilkårsbundet betaling, effektiv dato og samtykkeår, og klarere plikter til å gi opplysninger og sende inn dokumentasjon ved overdragelser.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:28:31+01:00"
+    },
+    "56eee0abfa19": {
+      "versjon": 3,
+      "sjekksum": "b11874ba957b6e2f",
+      "tekst": "Forslag til endringer i forskriften om råvareprisutjevning for bearbeidede jordbruksvarer: nye tilskuddssatser for alle råvarer i RÅK-ordningen fra 1. januar 2027, og at tre ferdigvarer tas ut av ordningens vareomfang fra 1. juli 2027.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:14:15+01:00"
     },
     "59cb986fcb84": {
       "versjon": 3,
@@ -275,19 +268,19 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-23T21:53:54+01:00"
     },
-    "59ec55d3da63": {
+    "5a32bcd156de": {
       "versjon": 3,
-      "sjekksum": "3bad14c74ed331a3",
-      "tekst": "Reguleringsplan for utbedring av fv. 33 ved Bilitt: bedre kurver, bakker og grøfter, bredere veg (7,5 meter), omlegging mellom Vennevoldkrysset og Bernsgutua, endrede private avkjørsler og ombygde kryssingspunkter for gående og syklende.",
+      "sjekksum": "176fd8189736b074",
+      "tekst": "Forslag om å skjerpe og tydeliggjøre forbudet mot å bruke opplysninger fra gjeldsinformasjonsforetakene til markedsføring, og å lovfeste hva som regnes som markedsføring. Formålsbestemmelsen justeres, og det vurderes om låneagenter og økonomiske rådgivere skal få tilgang til gjeldsinformasjon.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:31:38+01:00"
+      "laget": "2026-12-07T00:13:50+01:00"
     },
-    "5a4d402d9439": {
+    "5bb301a142e9": {
       "versjon": 3,
-      "sjekksum": "c61fff5f19e5828c",
-      "tekst": "Europakommisjonens forslag til ny forordning om offentlige anskaffelser og konsesjoner er sendt på høring. Innspillene skal inngå i grunnlaget for å vurdere hva som bør være norsk posisjon til forslaget.",
+      "sjekksum": "91ec836b1b772736",
+      "tekst": "Bøtesatsene i forskriften om forenklet forelegg i vegtrafikksaker foreslås oppjustert etter konsumprisindeksen fra 2026 til 2027. Mindreårige får halverte satser, og subsidiær fengselsstraff ved manglende betaling oppheves. «Politimann» foreslås erstattet med «polititjenesteperson».",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:27:44+01:00"
+      "laget": "2026-12-07T00:13:48+01:00"
     },
     "5cc6f5d64fc6": {
       "versjon": 3,
@@ -345,19 +338,19 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-30T22:59:10+01:00"
     },
+    "6b6af8c378af": {
+      "versjon": 3,
+      "sjekksum": "870ac7fa6a6a4d81",
+      "tekst": "Forslag til nærmere forskriftsregler i utlendingsforskriften om gjennomføring av visitasjon og framgangsmåten for undersøkelse av elektroniske enheter ved registrering av asylsøknad. Reglene utfyller lovendringer fra 2022 som ennå ikke er satt i kraft.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:13:56+01:00"
+    },
     "6c8f2baaf38c": {
       "versjon": 3,
       "sjekksum": "f29c57bd10f53e92",
       "tekst": "Forslag om å oppheve plikten til å gi timepristilbud, begrense regningsplikten til oppdrag med timebasert vederlag, endre reglene om etterutdanning, lempe kravene til ansvarlig megler ved utleiemegling og redusere rapporteringen til Finanstilsynet. Forbudet mot vederlag for boligselgerforsikring foreslås opphevet.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:27:57+01:00"
-    },
-    "6d152c039a9e": {
-      "versjon": 3,
-      "sjekksum": "e3017d3479e72bf5",
-      "tekst": "Et representantforslag om å styrke ambulansetjenesten og akuttberedskapen i hele Norge.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-23T21:53:37+01:00"
     },
     "70e0705c9492": {
       "versjon": 3,
@@ -401,13 +394,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:02:09+01:00"
     },
-    "7ee5f68198ec": {
-      "versjon": 3,
-      "sjekksum": "da5e378764533735",
-      "tekst": "",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-23T21:53:40+01:00"
-    },
     "81abe04a558c": {
       "versjon": 3,
       "sjekksum": "8fafeb211bf9e95c",
@@ -422,6 +408,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:18:11+01:00"
     },
+    "862c6abcda1e": {
+      "versjon": 3,
+      "sjekksum": "214471b6434b4ba9",
+      "tekst": "Endringer i gjødselbrukforskriften om fosforbalanse: i stedet for balanse mellom fosfor inn til og ut av gårdsdriften, foreslås krav om balanse mellom fosfor tilført arealene som gjødselvarer og fosfor fjernet gjennom avling. Det foreslås også egne dokumentasjonskrav.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:13:54+01:00"
+    },
     "868dbad65877": {
       "versjon": 3,
       "sjekksum": "f66e4a4971c69854",
@@ -435,13 +428,6 @@
       "tekst": "Endringer i forurensningsforskriften kapittel 10 om utslipp fra krematorier foreslås for å tydeliggjøre reglene og gi mer representative målinger. Nye krematorier må ha rensing tilsvarende kategori I, temperaturkravene senkes, og det kommer nye krav til prøvetaking.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-30T22:59:06+01:00"
-    },
-    "87bc821f40d5": {
-      "versjon": 3,
-      "sjekksum": "0108a23061a8af04",
-      "tekst": "Endringer i EØS-vareloven med flere lover for å gjennomføre markedstilsynsforordningen. Det foreslås også samtykke til godkjenning av EØS-komiteens beslutning nr. 317/2023 om å ta forordning (EU) 2019/1020 om markedstilsyn og produktsamsvar inn i EØS-avtalen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-23T21:53:24+01:00"
     },
     "88d94ba45eb6": {
       "versjon": 3,
@@ -471,13 +457,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:26:31+01:00"
     },
-    "929e7e070e99": {
-      "versjon": 3,
-      "sjekksum": "0352b55afb890425",
-      "tekst": "Forslag om endringer i lov og forskrifter om nasjonale e-helseløsninger, behandling av helseopplysninger og smittevern, blant annet betaling for e-helseløsningene i 2027, helsekort for gravide i kjernejournalen og CPO og C. auris som allmennfarlige smittsomme sykdommer.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:29:22+01:00"
-    },
     "9659d443a8c3": {
       "versjon": 3,
       "sjekksum": "3a9bbd50a9080a32",
@@ -506,13 +485,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:30:15+01:00"
     },
-    "9c349cfc8058": {
-      "versjon": 3,
-      "sjekksum": "7e71fec9c364246b",
-      "tekst": "",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:29:28+01:00"
-    },
     "9cf0a0c2008e": {
       "versjon": 3,
       "sjekksum": "ad201057fe3420e3",
@@ -526,6 +498,13 @@
       "tekst": "Forslag om å lovfeste en plikt for offentlige og private skoler til å organisere deler av opplæringen i lesing, skriving og regning på 1.–2. trinn som smågruppeundervisning. Samtidig foreslås det å oppheve plikten til å tilby leksehjelp.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:28:25+01:00"
+    },
+    "9f029544fcc8": {
+      "versjon": 3,
+      "sjekksum": "beffd160500cd3a5",
+      "tekst": "Forslag til nasjonalt program for offisiell statistikk 2028–2031 fra Statistisk sentralbyrå, som setter rammene for den offisielle statistikken og angir hvilke økonomiske, demografiske, sosiale og miljørelaterte områder det skal lages statistikk om.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:14:03+01:00"
     },
     "a1a10035e181": {
       "versjon": 3,
@@ -597,6 +576,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-30T22:58:53+01:00"
     },
+    "adcd2ffade61": {
+      "versjon": 3,
+      "sjekksum": "157f2f5e0cb87b3d",
+      "tekst": "Aldersgrensene i pensjonssystemet foreslås økt i takt med levealderen for personer født i 1967 og senere, med en normert pensjonsalder i stedet for 67 år. Det foreslås også et slitertillegg, bedre alderspensjon for uføre og gunstigere regulering av minsteytelser.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:14:36+01:00"
+    },
     "adee425af343": {
       "versjon": 3,
       "sjekksum": "32c5be3af2927db4",
@@ -611,19 +597,19 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:26:41+01:00"
     },
-    "af99c30570fd": {
-      "versjon": 3,
-      "sjekksum": "06aee324175de390",
-      "tekst": "Forslag om å oppheve forskriften om rammeplan for ingeniørutdanning, og om å endre universitets- og høyskoleforskriften slik at det kan gis fireårig bachelor i militære ingeniørfag og ledelse. Forsvarets høgskole foreslås å få rett til å tildele graden.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:27:48+01:00"
-    },
     "afa07904cb23": {
       "versjon": 3,
       "sjekksum": "6b60fcc06202800d",
       "tekst": "Ny forskrift om opprinnelsesgarantier skal erstatte dagens forskrift og utvide ordningen, slik at det også kan utstedes garantier for biogass, fornybar gass av ikke-biologisk opprinnelse, og fornybar varme og kjøling, i tillegg til elektrisitet.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:01:59+01:00"
+    },
+    "b0a4420c3c1f": {
+      "versjon": 3,
+      "sjekksum": "b65501befea9630d",
+      "tekst": "Forslag om at departementet, etter forespørsel fra en kommune, kan forby eller begrense korttidsutleie av boliger i hele eller deler av kommunen. Kommuner foreslås også å kunne kreve opplysninger om boligleie fra digitale utleieplattformer, og arealformålet boligbebyggelse presiseres i kart- og planforskriften.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:14:09+01:00"
     },
     "b2b1f962e64b": {
       "versjon": 3,
@@ -660,6 +646,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:31:29+01:00"
     },
+    "b704867ccc24": {
+      "versjon": 3,
+      "sjekksum": "11a438564a17218a",
+      "tekst": "Forslag til ny forskrift om beredskapslagring av petroleumsprodukter, som skal erstatte forskriften fra 2006. Hovedformålet er å øke nivået på beredskapslagringen av drivstoff i Norge for å styrke den sivile drivstoffberedskapen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:14:01+01:00"
+    },
     "b7139428bdd0": {
       "versjon": 3,
       "sjekksum": "6a5073cc60a8de54",
@@ -688,6 +681,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:15:30+01:00"
     },
+    "c4bc4711ae2f": {
+      "versjon": 3,
+      "sjekksum": "f674d2052cc73d80",
+      "tekst": "Forslag om en ny bestemmelse i energiloven § 4-12 som gir hjemmel for en sektoravgift til Reguleringsmyndigheten for energi. Avgiften skal dekke kostnader til digital infrastruktur, digitalisering av rapporteringsløsninger og deling av data, og foreslås lagt på omsetningskonsesjonærer.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:14:29+01:00"
+    },
     "ca983dee207f": {
       "versjon": 3,
       "sjekksum": "e1de34431dcc1b44",
@@ -708,6 +708,20 @@
       "tekst": "Ny omrekningstabell for International Baccalaureate i vedlegg II i opptaksforskrifta, som skal gjelde fra og med opptak til studieåret 2030–2031. Tabellen er utarbeidd av HK-dir.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-02T20:13:33+01:00"
+    },
+    "d330731bf81b": {
+      "versjon": 3,
+      "sjekksum": "6c2a63d0ac00e49d",
+      "tekst": "Forslag om å innføre generalforsamling i AS Vinmonopolet og avvikle bedriftsforsamlingen og kontrollkomiteen. Pensjonsbestemmelsen for de ansatte endres, og utdaterte bestemmelser og henvisninger i vinmonopolloven oppdateres fordi staten er eneeier.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:14:13+01:00"
+    },
+    "d65eb5a42ca5": {
+      "versjon": 3,
+      "sjekksum": "ff058944fa0e51b7",
+      "tekst": "Endringer i jernbaneloven som skal tilrettelegge for innføring av en ny forordning om fordeling av kapasitet på jernbanen, og som skal gi hjemmel for å etablere en jernbaneklagenemnd.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:13:52+01:00"
     },
     "d6878ef0e7f4": {
       "versjon": 3,
@@ -736,20 +750,6 @@
       "tekst": "Forslag til endringer i helseregisterloven § 11 og Dødsårsaksregisterforskriften, slik at kartleggingssystemet for selvmord i psykisk helsevern og tverrfaglig spesialisert rusbehandling kan bli et varig kvalitetsregister under Dødsårsaksregisteret. Det foreslås også at registeret på sikt kan utvides til å omfatte flere pasientgrupper.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:29:25+01:00"
-    },
-    "dba2d12b23c6": {
-      "versjon": 3,
-      "sjekksum": "1980499610e363a9",
-      "tekst": "Forslag om mindre justeringer i tre forskrifter: krav til internasjonal melding om utbrudd av blåtunge og EHD, dyrehelsekrav ved import av blant annet hest og animalske produkter, og sykdomsspesifikke vilkår for vaksinering mot kategori A- og B-sykdommer.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-16T20:17:00+01:00"
-    },
-    "ddf56ca9d760": {
-      "versjon": 3,
-      "sjekksum": "ffc3589c48d4b746",
-      "tekst": "",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:28:22+01:00"
     },
     "de1f796bb02e": {
       "versjon": 3,
@@ -786,6 +786,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:09+01:00"
     },
+    "e79c78b126fb": {
+      "versjon": 3,
+      "sjekksum": "18a96beebd5e2d7d",
+      "tekst": "Endring i sentralbankloven § 5-1 slik at arkivlova gjelder i sin helhet for flere deler av Norges Banks virksomhet, ikke bare når banken treffer enkeltvedtak eller lager forskrift. Forslaget er utarbeidet av Norges Bank.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:14:28+01:00"
+    },
     "e9a14bdd7b62": {
       "versjon": 3,
       "sjekksum": "1819ab0ddcf5be68",
@@ -814,19 +821,19 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-02T20:08:53+01:00"
     },
+    "f66d93413b01": {
+      "versjon": 3,
+      "sjekksum": "5b27aa9786b77ea4",
+      "tekst": "Forslag til endringer i jernbaneloven, jernbaneundersøkelsesloven og COTIF-loven for å styrke det forebyggende sikkerhetsarbeidet på jernbanen. Det gjelder blant annet oppdatert begrepsbruk, nye forskriftshjemler, regler om tilsyn og sanksjoner, og tydeligere uavhengighet for Statens havarikommisjon.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:13:58+01:00"
+    },
     "f80136314e9f": {
       "versjon": 3,
       "sjekksum": "d2910f4474a7bed1",
       "tekst": "Forslag om to nye forskrifter, én rammeplan for lærerutdanningene og én for de samiske lærerutdanningene, som skal erstatte dagens elleve rammeplaner for lærerutdanning.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:28:57+01:00"
-    },
-    "f84de76c0415": {
-      "versjon": 3,
-      "sjekksum": "adc74fb9db2eafeb",
-      "tekst": "Utkast til ny nasjonal faglig retningslinje for mat, måltider og ernæring i helse- og omsorgstjenesten, som erstatter Kosthåndboken. Det ønskes innspill på bakgrunn og metode, om anbefalingene er klare, tiltak for implementering og retningslinjen som helhet.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:30:51+01:00"
     },
     "f87e7abc6d10": {
       "versjon": 3,
@@ -849,13 +856,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-30T22:59:04+01:00"
     },
-    "fa996d9148ed": {
-      "versjon": 3,
-      "sjekksum": "b51cb04962441328",
-      "tekst": "Forslag til ny forskrift som oppretter en tilskuddsordning for å øke produksjonskapasiteten i norsk forsvarsindustri. Ordningen skal forvalte midlene regjeringen har satt av til formålet.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:27:40+01:00"
-    },
     "fc234aae9df6": {
       "versjon": 3,
       "sjekksum": "4b5807964037d488",
@@ -876,13 +876,6 @@
       "tekst": "Utredning av en pilotordning for beboerrabatt på FOT-ruter i Lofoten og Vesterålen, som kan innføres fra 1. november 2028. Det skal vurderes om ordningen er et egnet tiltak og hvordan den best kan innrettes for å bedre tilgjengeligheten for lokalbefolkningen.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:15:28+01:00"
-    },
-    "ff02aceeac6b": {
-      "versjon": 3,
-      "sjekksum": "e3d68b185e10d6c7",
-      "tekst": "Føresegnene i forskriftene til petroleumsskattelova foreslås flytta til Finansdepartementets forskrift til skatteloven (FSFIN), mens én forskrift fortsatt skal fastsettes av Energidepartementet. Forslaget er rent teknisk og antas ikke å ha provenyvirkning.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:27:55+01:00"
     }
   }
 }

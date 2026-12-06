@@ -1,5 +1,5 @@
 {
-  "generert": "2026-11-30T22:59:28+01:00",
+  "generert": "2026-12-07T00:15:40+01:00",
   "modell": "claude-sonnet-5-5",
   "relevans": {
     "006cf69022a8": {
@@ -26,6 +26,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:18:36+01:00"
     },
+    "0b3daa3c732e": {
+      "versjon": 1,
+      "sjekksum": "2fe74ade3b05ca4b",
+      "relevant": true,
+      "hvorfor": "Endringer i Kommunalt pasient- og brukerregister (KPR) berører kommunenes helse- og omsorgstjenester, rapportering, personvern og bruk av helsedata på tvers av kommune og sykehus.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:15:32+01:00"
+    },
     "0bc5a4b145ee": {
       "versjon": 1,
       "sjekksum": "651ab860ea3602dc",
@@ -34,13 +42,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:27+01:00"
     },
-    "10f5a678155b": {
+    "1201a6580a53": {
       "versjon": 1,
-      "sjekksum": "99b0104d3dad61da",
+      "sjekksum": "209e9787d59a1e74",
       "relevant": true,
-      "hvorfor": "Indeksregulering av kontrollsatser (gebyrer) i parkeringsforskriften gjelder hele landet og kan påvirke kommunale parkeringsordninger, private parkeringsselskaper og bilister i regionen.",
+      "hvorfor": "Nasjonale regler for samordning av offentlig tjenestepensjon med folketrygdens etterlatteytelser kan berøre offentlig ansatte og pensjonister, også i kommunene.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:05:37+01:00"
+      "laget": "2026-12-07T00:15:07+01:00"
     },
     "146a716873d9": {
       "versjon": 1,
@@ -74,14 +82,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:50+01:00"
     },
-    "1cd059791b68": {
-      "versjon": 1,
-      "sjekksum": "006549ddfe98333a",
-      "relevant": false,
-      "hvorfor": "Gjelder dokumentasjonskrav for operatører i EUs klimakvotesystem, ikke kommunene eller regionen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:06:14+01:00"
-    },
     "1effec0591d7": {
       "versjon": 1,
       "sjekksum": "a55bf877d969753a",
@@ -89,14 +89,6 @@
       "hvorfor": "Kondensat fra karbonfangstanlegget i Hamar renses og slippes ut til Mjøsa via HIAS sitt renseanlegg, og det oppstår nye utslipp som amin.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:06:18+01:00"
-    },
-    "1f0be0a9f9d0": {
-      "versjon": 1,
-      "sjekksum": "04314192b78f7dcc",
-      "relevant": true,
-      "hvorfor": "Lavere rettsgebyr for begjæringer om tvangssalg er en nasjonal regel som kan gi kommuner som kreditorer og innbyggere som er involvert i slike saker lavere kostnader.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-30T22:59:14+01:00"
     },
     "1fbbcb07b6cd": {
       "versjon": 1,
@@ -121,14 +113,6 @@
       "hvorfor": "Gjelder bare fjernvarmeanlegg på Rudshøgda i Ringsaker, utenfor Gjøvikregionen.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-23T21:54:17+01:00"
-    },
-    "23eea50c7f1b": {
-      "versjon": 1,
-      "sjekksum": "bdcb5351190305c2",
-      "relevant": false,
-      "hvorfor": "Gjelder tekniske produktkrav til ladere, strømkilder og tørketromler, rettet mot produsenter og importører.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:06:36+01:00"
     },
     "26201343322c": {
       "versjon": 1,
@@ -194,14 +178,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:04:32+01:00"
     },
-    "38d410f34588": {
-      "versjon": 1,
-      "sjekksum": "93746029b0fa1cea",
-      "relevant": true,
-      "hvorfor": "Nasjonal endring i sukkeravgiften som utvider fritaket for mindre håndverksbakerier og kafeer, noe som kan berøre slike virksomheter i regionens næringsliv.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:07:27+01:00"
-    },
     "394cdd33ae9e": {
       "versjon": 1,
       "sjekksum": "49043b71c4dcc497",
@@ -210,21 +186,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:31+01:00"
     },
-    "3d1c8b72b3cb": {
+    "3eb64f285a16": {
       "versjon": 1,
-      "sjekksum": "7b75c897332a984c",
+      "sjekksum": "e71ea083fde19bb8",
       "relevant": true,
-      "hvorfor": "Forslaget om tak på kraftprisen i energileddet i 2027 kan påvirke nettleien for innbyggere og næringsliv, og inntektene til nettselskapene i regionen.",
+      "hvorfor": "Nasjonale endringer i byggteknisk forskrift om beregning av grad av utnytting og minste uteoppholdsareal påvirker hvordan kommunene lager og vedtar nye reguleringsplaner.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:03:50+01:00"
-    },
-    "3fd5999d299f": {
-      "versjon": 1,
-      "sjekksum": "0c5110055ab53116",
-      "relevant": false,
-      "hvorfor": "Gjelder bare CO2-kompensasjon for fiskeflåten.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:03:15+01:00"
+      "laget": "2026-12-07T00:15:22+01:00"
     },
     "44091db4f94f": {
       "versjon": 1,
@@ -242,6 +210,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:06:16+01:00"
     },
+    "461006233d62": {
+      "versjon": 1,
+      "sjekksum": "535224b179178a66",
+      "relevant": true,
+      "hvorfor": "Endrer formål, rapportering og søknadsvurdering i en nasjonal tilskuddsordning for kriminalitetsforebygging, og klargjør at frivillige organisasjoner med avhopperrettede tiltak kan søke.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:15:20+01:00"
+    },
     "47ba366df44c": {
       "versjon": 1,
       "sjekksum": "8aa83c33df1f8ff3",
@@ -250,13 +226,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:06:24+01:00"
     },
-    "4eeabc29922d": {
+    "4c64dc523918": {
       "versjon": 1,
-      "sjekksum": "0308831db6ee0ca6",
+      "sjekksum": "43951582a11fd3ee",
       "relevant": false,
-      "hvorfor": "Gjelder konkurranseregler for store digitale plattformer, uten merkbar virkning for kommunene eller regionen.",
+      "hvorfor": "Gjelder havbruk til havs i tre utlysningsområder i havet, en næring som knapt finnes i regionen.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:03:13+01:00"
+      "laget": "2026-12-07T00:15:35+01:00"
     },
     "5088a78cf15d": {
       "versjon": 1,
@@ -274,6 +250,22 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:33+01:00"
     },
+    "54abb171e5c1": {
+      "versjon": 1,
+      "sjekksum": "aceeca8b7141747b",
+      "relevant": true,
+      "hvorfor": "Nasjonale endringer i folketrygdloven om digital sykmelding berører fastleger og annet helsepersonell, og kommunene er høringsinstans som arbeidsgivere og helsetjenesteeiere.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:15:13+01:00"
+    },
+    "56df4011b49a": {
+      "versjon": 1,
+      "sjekksum": "5438637719858df4",
+      "relevant": true,
+      "hvorfor": "Gjelder nasjonale råd om kunstig intelligens i høyere utdanning, som berører NTNU i Gjøvik og kompetansemiljøene og kompetansebehovene i regionen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:15:39+01:00"
+    },
     "56e529a56a31": {
       "versjon": 1,
       "sjekksum": "59a0de2b4bf973fb",
@@ -281,6 +273,14 @@
       "hvorfor": "Gjelder bare petroleumsskatt og overdragelse av utvinningstillatelser på sokkelen.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:04:16+01:00"
+    },
+    "56eee0abfa19": {
+      "versjon": 1,
+      "sjekksum": "999ec54ef7325f0f",
+      "relevant": true,
+      "hvorfor": "Nye RÅK-tilskuddssatser og endret vareomfang kan påvirke næringsmiddelindustrien som bruker norske jordbruksråvarer, og dermed landbruket og arbeidsplasser i regionen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:15:11+01:00"
     },
     "59cb986fcb84": {
       "versjon": 1,
@@ -290,21 +290,21 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-23T21:54:27+01:00"
     },
-    "59ec55d3da63": {
+    "5a32bcd156de": {
       "versjon": 1,
-      "sjekksum": "0a8ad5f3178e5e79",
-      "relevant": true,
-      "hvorfor": "Reguleringsplan for utbedring av fv. 33 i Østre Toten gjelder kommunens planlegging, trafikksikkerhet, private avkjørsler og gang- og sykkelveg, og kommunestyret sluttbehandler planen.",
+      "sjekksum": "4a64a0d843b3cf64",
+      "relevant": false,
+      "hvorfor": "Gjelder bruk av gjeldsinformasjon til markedsføring og tilgang for finansaktører, uten merkbar virkning for kommunene.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:07:40+01:00"
+      "laget": "2026-12-07T00:14:45+01:00"
     },
-    "5a4d402d9439": {
+    "5bb301a142e9": {
       "versjon": 1,
-      "sjekksum": "5e3c9343529eaaac",
-      "relevant": true,
-      "hvorfor": "Nye EU-regler for offentlige anskaffelser og konsesjoner kan endre hvordan kommunene kjøper inn varer og tjenester, og hvordan lokalt næringsliv konkurrerer om kommunale kontrakter.",
+      "sjekksum": "608b7461cc02abf2",
+      "relevant": false,
+      "hvorfor": "Gjelder bare bøtesatser og praktiske endringer i forskrift om forenklet forelegg i vegtrafikksaker, uten merkbar virkning for kommunene.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:03:24+01:00"
+      "laget": "2026-12-07T00:14:42+01:00"
     },
     "5cc6f5d64fc6": {
       "versjon": 1,
@@ -361,6 +361,14 @@
       "hvorfor": "Nasjonal retningslinje for mat og måltider i barnehagen gjelder alle landets kommuner og kan påvirke barnehagedrift, kosthold, tilpasninger og mattrygghet i regionens barnehager.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-30T22:59:28+01:00"
+    },
+    "6b6af8c378af": {
+      "versjon": 1,
+      "sjekksum": "2a5bfa5378b2be6a",
+      "relevant": false,
+      "hvorfor": "Gjelder bare politiets visitasjon og undersøking av elektroniske einingar ved registrering av asylsøknader.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:14:51+01:00"
     },
     "6c8f2baaf38c": {
       "versjon": 1,
@@ -426,6 +434,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:18:24+01:00"
     },
+    "862c6abcda1e": {
+      "versjon": 1,
+      "sjekksum": "1d3ae257b4902076",
+      "relevant": true,
+      "hvorfor": "Endrer nasjonale gjødselregler om fosforbalanse som gjelder alle landbruksforetak, og kan berøre landbruket og avrenning av fosfor til vassdrag og innsjøer i Innlandet.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:14:49+01:00"
+    },
     "868dbad65877": {
       "versjon": 1,
       "sjekksum": "99ec62da956d776d",
@@ -441,14 +457,6 @@
       "hvorfor": "Nasjonale endringer i utslippskrav, rensekrav og prøvetaking for krematorier gjelder over hele landet, og kan gi nye krav til eventuelle nye anlegg.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-30T22:59:21+01:00"
-    },
-    "87bc821f40d5": {
-      "versjon": 1,
-      "sjekksum": "396317aeb3aa85f2",
-      "relevant": true,
-      "hvorfor": "Nasjonale endringer i EØS-vareloven og markedstilsyn med produkter gjelder alle, og kan gi nye krav til næringslivet og tilsynsmyndigheter, også i regionens industri- og teknologibedrifter.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-23T21:54:03+01:00"
     },
     "88d94ba45eb6": {
       "versjon": 1,
@@ -473,14 +481,6 @@
       "hvorfor": "Nasjonal strategi for pensjonsinformasjon gjelder alle innbyggere, også brukere med svake digitale eller norskspråklige ferdigheter, og kan berøre kommunene som arbeidsgivere og tjenesteytere.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:05+01:00"
-    },
-    "929e7e070e99": {
-      "versjon": 1,
-      "sjekksum": "729d5e58121dd8fa",
-      "relevant": true,
-      "hvorfor": "Nasjonale e-helseløsninger, kjernejournal, smittevern og opplysninger om asylsøkere gir kommunene nye plikter og endrede betalingskrav for helse- og omsorgstjenestene.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:04:58+01:00"
     },
     "9659d443a8c3": {
       "versjon": 1,
@@ -514,14 +514,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:05:42+01:00"
     },
-    "9c349cfc8058": {
-      "versjon": 1,
-      "sjekksum": "6df2d44a093ab115",
-      "relevant": true,
-      "hvorfor": "Endringer i markedsreguleringen for jordbruksråvarer kan påvirke bønder og landbruksbasert næringsliv i regionen, som har landbruk som en viktig næring.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:05:02+01:00"
-    },
     "9cf0a0c2008e": {
       "versjon": 1,
       "sjekksum": "08c408ba4a7a78ca",
@@ -537,6 +529,14 @@
       "hvorfor": "Kommunene og de offentlige skolene får plikt til smågruppeundervisning på 1.–2. trinn og mister plikten til å tilby leksehjelp, noe som påvirker tjenester, organisering og økonomi.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:04:06+01:00"
+    },
+    "9f029544fcc8": {
+      "versjon": 1,
+      "sjekksum": "7abb3e4a67c38b46",
+      "relevant": true,
+      "hvorfor": "Nasjonalt statistikkprogram avgjør hvilken offisiell statistikk om økonomi, demografi, sosiale forhold og miljø som produseres, og kommunene bruker slik statistikk i planlegging og analyse.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:14:58+01:00"
     },
     "a1a10035e181": {
       "versjon": 1,
@@ -602,6 +602,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:15:40+01:00"
     },
+    "adcd2ffade61": {
+      "versjon": 1,
+      "sjekksum": "441d55078e4781be",
+      "relevant": true,
+      "hvorfor": "Nasjonale pensjonsregler om normert pensjonsalder, slitertillegg og endringer i sosialtjenesteloven gjelder alle innbyggere og kommunene som arbeidsgivere og sosialtjenesteleverandører.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:15:37+01:00"
+    },
     "adee425af343": {
       "versjon": 1,
       "sjekksum": "3331925d37f2624a",
@@ -610,14 +618,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:43+01:00"
     },
-    "af99c30570fd": {
-      "versjon": 1,
-      "sjekksum": "0d431daa39bd0cd1",
-      "relevant": true,
-      "hvorfor": "Oppheving av rammeplanen for ingeniørutdanning gir NTNU i Gjøvik og andre ingeniørutdanninger mer frihet over faglig innhold, og berører kompetansemiljøet og teknologibedriftene i regionen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:03:29+01:00"
-    },
     "afa07904cb23": {
       "versjon": 1,
       "sjekksum": "4d3c39b968ebbbea",
@@ -625,6 +625,14 @@
       "hvorfor": "Nasjonal forskrift utvider opprinnelsesgarantier til biogass og fornybar varme og kjøling, som kan angå energiprodusenter, fjernvarme og bioenergi i regionen.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:16:13+01:00"
+    },
+    "b0a4420c3c1f": {
+      "versjon": 1,
+      "sjekksum": "ec82faa8b251d586",
+      "relevant": true,
+      "hvorfor": "Forslaget gir kommunene nye verktøy mot korttidsutleie: forskrift om forbud eller begrensninger, krav om opplysninger fra utleieplattformer og presisering av arealformålet boligbebyggelse.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:15:00+01:00"
     },
     "b2b1f962e64b": {
       "versjon": 1,
@@ -666,6 +674,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:07:36+01:00"
     },
+    "b704867ccc24": {
+      "versjon": 1,
+      "sjekksum": "86eb1b3096258efd",
+      "relevant": true,
+      "hvorfor": "Nasjonal forskrift som øker beredskapslagringen av drivstoff og gjelder hele landet, med betydning for sivil drivstoffberedskap, transport og næringsliv i regionen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:14:56+01:00"
+    },
     "b7139428bdd0": {
       "versjon": 1,
       "sjekksum": "7fdd7a6d74df8687",
@@ -698,6 +714,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:15:44+01:00"
     },
+    "c4bc4711ae2f": {
+      "versjon": 1,
+      "sjekksum": "43c90439efff55aa",
+      "relevant": true,
+      "hvorfor": "Ny sektoravgift til RME for omsetningskonsesjonærer kan gi kostnader for kraftselskaper over hele landet; detaljene kommer først i forskrift.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:15:30+01:00"
+    },
     "ca983dee207f": {
       "versjon": 1,
       "sjekksum": "6e81596ef2194cb2",
@@ -722,6 +746,22 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:02+01:00"
     },
+    "d330731bf81b": {
+      "versjon": 1,
+      "sjekksum": "3e34da3e100837a8",
+      "relevant": false,
+      "hvorfor": "Gjelder selskapsstyring i AS Vinmonopolet, som generalforsamling og avvikling av bedriftsforsamling, uten merkbar virkning for kommunene.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:15:09+01:00"
+    },
+    "d65eb5a42ca5": {
+      "versjon": 1,
+      "sjekksum": "b2f61054cd3d2af5",
+      "relevant": true,
+      "hvorfor": "Nye regler om fordeling av jernbanekapasitet og en jernbaneklagenemnd kan påvirke togtilbudet og godstrafikken, blant annet på Gjøvikbanen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:14:47+01:00"
+    },
     "d6878ef0e7f4": {
       "versjon": 1,
       "sjekksum": "8187ef7ec8bd8523",
@@ -745,22 +785,6 @@
       "hvorfor": "Nasjonal lov- og forskriftsendring om selvmordskartlegging kan på sikt utvides til kommunal helse- og omsorgstjeneste, og kommunene står på høringslisten.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:05:00+01:00"
-    },
-    "dba2d12b23c6": {
-      "versjon": 1,
-      "sjekksum": "e30c2802f53c5423",
-      "relevant": true,
-      "hvorfor": "Nasjonale dyrehelseregler om melding av sykdomsutbrudd som blåtunge, vaksinering ved sykdomsbekjempelse og import kan berøre husdyrnæringen og landbruket i regionen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-16T20:17:43+01:00"
-    },
-    "ddf56ca9d760": {
-      "versjon": 1,
-      "sjekksum": "f8281a6b8d831548",
-      "relevant": false,
-      "hvorfor": "Gjelder tilskuddsordningen Arktis 2030, som forvaltes av fylkeskommunene i Nord-Norge.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:04:04+01:00"
     },
     "de1f796bb02e": {
       "versjon": 1,
@@ -802,6 +826,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:52+01:00"
     },
+    "e79c78b126fb": {
+      "versjon": 1,
+      "sjekksum": "0fb5c2f69266eab0",
+      "relevant": false,
+      "hvorfor": "Gjelder bare arkivplikt for Norges Bank, og påvirker ikke kommunenes oppgaver eller regelverk.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:15:24+01:00"
+    },
     "e9a14bdd7b62": {
       "versjon": 1,
       "sjekksum": "5fdd83e63f4f387d",
@@ -834,6 +866,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:07:17+01:00"
     },
+    "f66d93413b01": {
+      "versjon": 1,
+      "sjekksum": "b3548a6440a07870",
+      "relevant": true,
+      "hvorfor": "Nasjonale endringer i jernbaneloven om planoverganger, vegetasjonsrydding og sikkerhetskrav kan berøre kommunene og Gjøvikbanen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T00:14:53+01:00"
+    },
     "f80136314e9f": {
       "versjon": 1,
       "sjekksum": "6d8bd9d6326f593f",
@@ -841,14 +881,6 @@
       "hvorfor": "Nye nasjonale rammeplaner for alle lærerutdanninger kan påvirke lærerutdanningen ved NTNU i Gjøvik og kommunenes tilgang på kvalifiserte lærere i skoler og barnehager.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:04:40+01:00"
-    },
-    "f84de76c0415": {
-      "versjon": 1,
-      "sjekksum": "f39d9b81502df4f8",
-      "relevant": true,
-      "hvorfor": "Nasjonal retningslinje for mat og ernæring i helse- og omsorgstjenesten kan gi kommunene nye faglige krav til sykehjem og hjemmetjenester, med personellmessige og organisatoriske konsekvenser.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:06:44+01:00"
     },
     "f87e7abc6d10": {
       "versjon": 1,
@@ -874,14 +906,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-30T22:59:17+01:00"
     },
-    "fa996d9148ed": {
-      "versjon": 1,
-      "sjekksum": "c2f7814fcd9dc684",
-      "relevant": true,
-      "hvorfor": "Tilskuddsordningen for økt produksjonskapasitet i forsvarsindustrien kan gi industri- og teknologibedrifter i regionen støtte til å bygge ut produksjonen og dermed påvirke arbeidsplasser.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:03:22+01:00"
-    },
     "fc234aae9df6": {
       "versjon": 1,
       "sjekksum": "e4598199c59d9a61",
@@ -905,14 +929,6 @@
       "hvorfor": "Gjelder bare beboerrabatt på flyruter i Lofoten og Vesterålen.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:15:42+01:00"
-    },
-    "ff02aceeac6b": {
-      "versjon": 1,
-      "sjekksum": "7d135788b30123eb",
-      "relevant": false,
-      "hvorfor": "Gjelder bare teknisk flytting av petroleumsskatteforskrifter, uten proveny- eller andre virkninger for kommuner.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:03:38+01:00"
     }
   }
 }

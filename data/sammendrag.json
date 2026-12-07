@@ -1,5 +1,5 @@
 {
-  "generert": "2026-12-07T00:16:22+01:00",
+  "generert": "2026-12-07T23:30:14+01:00",
   "modell": "claude-sonnet-5-5",
   "sammendrag": {
     "006cf69022a8": {
@@ -23,6 +23,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:18:18+01:00"
     },
+    "065cebabc1f5": {
+      "versjon": 3,
+      "sjekksum": "205919fcfd25b0c5",
+      "tekst": "Forslag om endringer i reglene om regionale verneombud i utvalgte bransjer, i forskriften om organisering, ledelse og medvirkning og forskriften om administrative ordninger. Ordningen gjelder i dag bygg og anlegg samt overnatting, servering og renhold.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:30:14+01:00"
+    },
     "0b3daa3c732e": {
       "versjon": 3,
       "sjekksum": "7b223ad216aa75b6",
@@ -36,6 +43,13 @@
       "tekst": "Rapporten fra ekspertutvalget vurderer om statens forpliktelser overfor den samiske befolkningen blir ivaretatt i spesialisthelsetjenesten. Den anbefaler en nasjonal struktur med nasjonal enhet for samisk helse, samiske helseteam og samiske sykehusprogram.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:27:46+01:00"
+    },
+    "10f5a678155b": {
+      "versjon": 3,
+      "sjekksum": "0d1e91b710537200",
+      "tekst": "Forslag om indeksregulering av kontrollsatsene (kontrollsanksjonene) i parkeringsforskriften i takt med konsumprisindeksen. Forskriften krever justering hvert femte år, og endringen følger samme opplegg som forrige regulering for fem år siden.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:29:53+01:00"
     },
     "1201a6580a53": {
       "versjon": 3,
@@ -72,12 +86,26 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:07+01:00"
     },
+    "1dc97a2c20ed": {
+      "versjon": 3,
+      "sjekksum": "c8717441bf39341d",
+      "tekst": "Forslag om at Norge skal bli det sjette landet i Europas nye retursamarbeid.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:29:35+01:00"
+    },
     "1effec0591d7": {
       "versjon": 3,
       "sjekksum": "e38b8c0c22c0fc5b",
       "tekst": "Søknad om tillatelse etter forurensningsloven til et karbonfangstanlegg ved avfallsforbrenningsanlegget på Trehørningen i Hamar. Anlegget skal rense røykgassen og fange rundt 70 000 tonn karbondioksid i året, og det vil gi nye utslipp av amin og nedbrytningsprodukter.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:30:40+01:00"
+    },
+    "1fadc79e7d84": {
+      "versjon": 3,
+      "sjekksum": "3e77b18e15adf0db",
+      "tekst": "",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:29:26+01:00"
     },
     "1fbbcb07b6cd": {
       "versjon": 3,
@@ -156,12 +184,26 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:04+01:00"
     },
+    "32119efa860b": {
+      "versjon": 3,
+      "sjekksum": "a7b16dc06c568570",
+      "tekst": "Representantforslag om å bygge 30 000 boliger for førstegangsetablerere.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:29:30+01:00"
+    },
     "387a95279af5": {
       "versjon": 3,
       "sjekksum": "e4255df8cbfdfc78",
       "tekst": "Forslag om endringer i sykepleieres og farmasøyters rett til å rekvirere vaksiner, gjennom endringer i forskrift om rekvirering og utlevering av legemidler m.m. og forskrift om legemiddelhåndtering for virksomheter og helsepersonell som yter helsehjelp.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:28:47+01:00"
+    },
+    "388369777aaf": {
+      "versjon": 3,
+      "sjekksum": "628f558036afc456",
+      "tekst": "Det foreslås endringer i energilovgivningen og plan- og bygningsloven: ikke lenger områderegulering for vindkraftanlegg, endret saksbehandling for konsesjonssøknader og utvidet rolle for NVE. Statlige og regionale organer og kommuner skal ikke kunne reise innsigelse mot energikonsesjoner, bare Sametinget. Klageadgangen begrenses likt.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:30:05+01:00"
     },
     "394cdd33ae9e": {
       "versjon": 3,
@@ -183,6 +225,13 @@
       "tekst": "Endringer i byggteknisk forskrift (TEK17) kapittel 5 og 6: omskrivning av § 5-6 om minste uteoppholdsareal, klargjøring av «tomt» og «tomteareal», og beregning av BYA og BRA etter NS 3940:2023+AC:2024 i nye planer. Reglene foreslås å gjelde for planer vedtatt fra 1. april 2027.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:14:26+01:00"
+    },
+    "43e4fbe8f74a": {
+      "versjon": 3,
+      "sjekksum": "a570fac5b7d62a6d",
+      "tekst": "Svenske myndigheter har sendt på høring forslag til vannforvaltningsplan, tiltaksprogram og miljøkonsekvensbeskrivelse for Bottenhavets vanndistrikt for 2028–2033. Det kan gis innspill til planen, tiltaksprogrammet og konsekvensutredningen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:30:00+01:00"
     },
     "44091db4f94f": {
       "versjon": 3,
@@ -260,6 +309,13 @@
       "tekst": "Forslag til endringer i forskriften om råvareprisutjevning for bearbeidede jordbruksvarer: nye tilskuddssatser for alle råvarer i RÅK-ordningen fra 1. januar 2027, og at tre ferdigvarer tas ut av ordningens vareomfang fra 1. juli 2027.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:14:15+01:00"
+    },
+    "588965601ea6": {
+      "versjon": 3,
+      "sjekksum": "8192ecb770c2732e",
+      "tekst": "",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:29:51+01:00"
     },
     "59cb986fcb84": {
       "versjon": 3,
@@ -345,6 +401,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:13:56+01:00"
     },
+    "6c1755983b2a": {
+      "versjon": 3,
+      "sjekksum": "25e241b6066c27e7",
+      "tekst": "Det foreslås nasjonale bestemmelser som gir unntak fra kravet om helsesertifikat når registrerte hestedyr flyttes i transitt gjennom Sverige mellom to anlegg i Norge, og når norske sledehunder midlertidig flyttes mellom definerte grensenære områder i Norge og Finland.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:30:10+01:00"
+    },
     "6c8f2baaf38c": {
       "versjon": 3,
       "sjekksum": "f29c57bd10f53e92",
@@ -407,6 +470,13 @@
       "tekst": "Forslag om å heve aldersgrensen for elsparkesykkel og andre små elektriske motorvogner fra 12 til 16 år, for å redusere ulykker og skader blant barn og unge. Kravet om sykkelhjelm for førere under 15 år foreslås opphevet.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:18:11+01:00"
+    },
+    "852abe9e32fc": {
+      "versjon": 3,
+      "sjekksum": "12d4e0c718c3c047",
+      "tekst": "Miljødirektoratet foreslås å kunne ilegge overtredelsesgebyr etter faste satser for brudd på flere bestemmelser i motorferdselloven som regnes som mindre alvorlige. Det foreslås tre gebyrsatser.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:29:56+01:00"
     },
     "862c6abcda1e": {
       "versjon": 3,
@@ -478,6 +548,20 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:29:56+01:00"
     },
+    "9a943b850df9": {
+      "versjon": 3,
+      "sjekksum": "03d787c1e5ae3bd4",
+      "tekst": "",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:29:39+01:00"
+    },
+    "9af8b4616600": {
+      "versjon": 3,
+      "sjekksum": "3336afa061ffa724",
+      "tekst": "Et representantforslag foreslår å la kommunene selv regulere konsum av alkohol på offentlig sted.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:29:47+01:00"
+    },
     "9c040c5439f5": {
       "versjon": 3,
       "sjekksum": "87a16da94fdcde64",
@@ -505,6 +589,13 @@
       "tekst": "Forslag til nasjonalt program for offisiell statistikk 2028–2031 fra Statistisk sentralbyrå, som setter rammene for den offisielle statistikken og angir hvilke økonomiske, demografiske, sosiale og miljørelaterte områder det skal lages statistikk om.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:14:03+01:00"
+    },
+    "a0af7ed64aab": {
+      "versjon": 3,
+      "sjekksum": "08b9c4cb6095943e",
+      "tekst": "Representantforslag om å styrke den nasjonale kapasiteten til å oppdage og stanse uautorisert droneaktivitet.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:29:22+01:00"
     },
     "a1a10035e181": {
       "versjon": 3,
@@ -632,6 +723,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:27:26+01:00"
     },
+    "b44c5a4ca278": {
+      "versjon": 3,
+      "sjekksum": "6c1f16de36131ffc",
+      "tekst": "To representantforslag tar til orde for strengere regulering av kosmetiske inngrep og injeksjoner, og for bedre kontroll og regulering av kosmetiske klinikker.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:29:43+01:00"
+    },
     "b49b5c684460": {
       "versjon": 3,
       "sjekksum": "4a812efdf2e3af47",
@@ -709,6 +807,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-02T20:13:33+01:00"
     },
+    "d0e47ac26539": {
+      "versjon": 3,
+      "sjekksum": "e5826cd34fdb62a1",
+      "tekst": "Worley Rosenberg har søkt om tillatelse etter forurensningsloven til å demolere og gjenvinne skip og marine konstruksjoner, hovedsakelig i tørrdokk og innendørs i verkstedhall. Aktiviteten vil gi endrede utslipp til sjø av blant annet tungmetaller og støy.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:29:58+01:00"
+    },
     "d330731bf81b": {
       "versjon": 3,
       "sjekksum": "6c2a63d0ac00e49d",
@@ -729,13 +834,6 @@
       "tekst": "Forslag om å oppheve retten til å klage på standpunktvurderinger i grunnskolen, videregående opplæring og opplæring for voksne. Det foreslås også endringer i reglene om permisjon fra grunnskoleopplæringen og regulering av automatiserte vedtak om inntak til videregående opplæring.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:27:38+01:00"
-    },
-    "da5c3c327785": {
-      "versjon": 3,
-      "sjekksum": "660beed54238db6c",
-      "tekst": "Forslag om å fjerne områdereguleringen for vindkraftanlegg, endre saksbehandlingen for konsesjonssøknader og utvide NVEs rolle. Bare Sametinget skal kunne reise innsigelse til energikonsesjoner, og klageadgangen begrenses på samme måte.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-16T20:16:58+01:00"
     },
     "da794dfc23c7": {
       "versjon": 3,
@@ -806,6 +904,20 @@
       "tekst": "Det foreslås endringer i bilforskriften med flere nye tekniske krav til typegodkjenning av bil.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-02T20:08:28+01:00"
+    },
+    "ec537fe501b2": {
+      "versjon": 3,
+      "sjekksum": "ccd1ade21917697a",
+      "tekst": "",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:29:32+01:00"
+    },
+    "f10c43ef3fc5": {
+      "versjon": 3,
+      "sjekksum": "0c462ae9f1dbe258",
+      "tekst": "Oppdaterte planer for Avundsåsen vindkraftpark i Torsby kommune i Sverige: etablering, drift og avvikling av parken, med inntil 14 turbiner på opptil 290 meter, samt eventuelle arbeider i vannområder. Planområdet er ca. 900 hektar.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:29:55+01:00"
     },
     "f4d08a80ccc3": {
       "versjon": 3,

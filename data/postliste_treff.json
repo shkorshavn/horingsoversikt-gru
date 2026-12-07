@@ -1,6 +1,90 @@
 {
-  "generert": "2026-12-07T00:16:23+01:00",
+  "generert": "2026-12-07T23:30:45+01:00",
   "journalposter": [
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021599775!E1K0e6",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/99254",
+      "dato": "2026-12-02",
+      "tittel": "Endring i offentlig høring – indeksregulering av kontrollsanksjoner, parkeringsforskriften § 36",
+      "avsender": "Statens vegvesen",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2017009930!canK4i/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021599775!E1K0e6",
+      "hoering_id": "10f5a678155b",
+      "poeng": 95.0,
+      "niva": "sikker"
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021599011!ZkzU1m",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/98490",
+      "dato": "2026-11-30",
+      "tittel": "Høring - mål for hjorteviltforvaltningen i Søndre Land kommune 2027 – 2031",
+      "avsender": "Søndre Land kommune",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021016918!UkNbT4/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021599011!ZkzU1m",
+      "hoering_id": "",
+      "poeng": 41.9,
+      "niva": ""
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021599003!9JIC5p",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/98482",
+      "dato": "2026-11-30",
+      "tittel": "Tilleggsnotat til høringen om endringer på skatteregnskapsområdet",
+      "avsender": "Skatteetaten",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021076671!SS7pC1/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021599003!9JIC5p",
+      "hoering_id": "b5d10c057333",
+      "poeng": 86.6,
+      "niva": "sikker"
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021598998!yIr7KL",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/98477",
+      "dato": "2026-11-30",
+      "tittel": "Regional vannforvaltningsplan 2028–2033 Glomma vannregion – høring og høringsmøter",
+      "avsender": "Statsforvalteren I Innlandet",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2018009866!yaoF8K/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021598998!yIr7KL",
+      "hoering_id": "",
+      "poeng": 42.8,
+      "niva": ""
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021598950!HxQIdi",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/98429",
+      "dato": "2026-11-30",
+      "tittel": "Mattilsynets svar til høring av endringer i detaljreguleringsplan for Skumsjøen hyttegrend",
+      "avsender": "Mattilsynet",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2020000842!9y04OF/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021598950!HxQIdi",
+      "hoering_id": "",
+      "poeng": 52.6,
+      "niva": ""
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021598599!nQifzU",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/98078",
+      "dato": "2026-11-27",
+      "tittel": "Ekstern høring - Utkast til revidert Nasjonal faglig retningslinje for mat og måltider i barnehagen",
+      "avsender": "Helsedirektoratet",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2017008394!LG6rhE/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021598599!nQifzU",
+      "hoering_id": "6887cf1614fb",
+      "poeng": 95.0,
+      "niva": "sikker"
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021598340!8KQ9q7",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/97819",
+      "dato": "2026-11-26",
+      "tittel": "Høringsbrev - Forslag til endringer i plan- og bygningsloven og kart- og planforskriften om korttidsutleie",
+      "avsender": "Kommunal- og Moderniserings- Departementet",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2017004846!QbjrXB/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021598340!8KQ9q7",
+      "hoering_id": "",
+      "poeng": 63.2,
+      "niva": ""
+    },
     {
       "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021597715!bLT5So",
       "kommune": "Gjøvik",
@@ -430,7 +514,7 @@
       "avsender": "",
       "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021071135!YI5Aao/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021587340!1Wds5A",
       "hoering_id": "",
-      "poeng": 46.2,
+      "poeng": 49.2,
       "niva": ""
     },
     {

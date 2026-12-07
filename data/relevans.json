@@ -1,5 +1,5 @@
 {
-  "generert": "2026-12-07T00:16:22+01:00",
+  "generert": "2026-12-07T23:30:44+01:00",
   "modell": "claude-sonnet-5-5",
   "relevans": {
     "006cf69022a8": {
@@ -26,6 +26,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:18:36+01:00"
     },
+    "065cebabc1f5": {
+      "versjon": 1,
+      "sjekksum": "e5ea61839525643d",
+      "relevant": true,
+      "hvorfor": "Endrer reglene for regionale verneombud i bygg- og anlegg og i hotell-, restaurant- og renholdsbransjen, som berører arbeidsmiljøet og virksomheter i regionens næringsliv.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:30:44+01:00"
+    },
     "0b3daa3c732e": {
       "versjon": 1,
       "sjekksum": "2fe74ade3b05ca4b",
@@ -41,6 +49,14 @@
       "hvorfor": "Gjelder organisering av samiske spesialisthelsetjenester, med vekt på samiske områder i nord og midt i landet.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:27+01:00"
+    },
+    "10f5a678155b": {
+      "versjon": 1,
+      "sjekksum": "99b0104d3dad61da",
+      "relevant": true,
+      "hvorfor": "Indeksregulering av kontrollsatser i parkeringsforskriften gjelder hele landet og kan berøre kommunal parkeringsforvaltning, private parkeringsselskaper og innbyggere som får kontrollavgift.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:30:23+01:00"
     },
     "1201a6580a53": {
       "versjon": 1,
@@ -89,6 +105,14 @@
       "hvorfor": "Kondensat fra karbonfangstanlegget i Hamar renses og slippes ut til Mjøsa via HIAS sitt renseanlegg, og det oppstår nye utslipp som amin.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:06:18+01:00"
+    },
+    "1fadc79e7d84": {
+      "versjon": 1,
+      "sjekksum": "e087a29e9f75ec93",
+      "relevant": true,
+      "hvorfor": "Stortingsmelding om likestillingspolitikk gjelder hele landet og kan påvirke kommunenes tjenester som skole, barnehage og arbeidsgiverrolle.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:30:16+01:00"
     },
     "1fbbcb07b6cd": {
       "versjon": 1,
@@ -178,6 +202,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:04:32+01:00"
     },
+    "388369777aaf": {
+      "versjon": 1,
+      "sjekksum": "feaa74baa5c6ebab",
+      "relevant": true,
+      "hvorfor": "Forslaget fjerner områderegulering for vindkraft og begrenser kommuners og fylkeskommuners innsigelsesrett og klageadgang i energikonsesjonssaker (vind, vann, sol og nett).",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:30:37+01:00"
+    },
     "394cdd33ae9e": {
       "versjon": 1,
       "sjekksum": "49043b71c4dcc497",
@@ -193,6 +225,14 @@
       "hvorfor": "Nasjonale endringer i byggteknisk forskrift om beregning av grad av utnytting og minste uteoppholdsareal påvirker hvordan kommunene lager og vedtar nye reguleringsplaner.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:15:22+01:00"
+    },
+    "43e4fbe8f74a": {
+      "versjon": 1,
+      "sjekksum": "9c7ab9b230a60d2a",
+      "relevant": false,
+      "hvorfor": "Gjelder svensk vannforvaltningsplan for Bottenhavets vanndistrikt i Sverige, uten omtalt virkning i Innlandet.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:30:36+01:00"
     },
     "44091db4f94f": {
       "versjon": 1,
@@ -370,6 +410,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:14:51+01:00"
     },
+    "6c1755983b2a": {
+      "versjon": 1,
+      "sjekksum": "8a08c4d11a2ae409",
+      "relevant": false,
+      "hvorfor": "Gjelder smale unntak fra helsesertifikat for hest i transitt gjennom Sverige og sledehunder til Finland.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:30:42+01:00"
+    },
     "6c8f2baaf38c": {
       "versjon": 1,
       "sjekksum": "f291c46e3833d63d",
@@ -433,6 +481,14 @@
       "hvorfor": "Nasjonal regel som gjelder alle kommuner: høyere aldersgrense for elsparkesykkel (12 til 16 år) berører barn og unge, trafikksikkerhet og skoleveier i regionen.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:18:24+01:00"
+    },
+    "852abe9e32fc": {
+      "versjon": 1,
+      "sjekksum": "07b1a0208564b2d4",
+      "relevant": true,
+      "hvorfor": "Nasjonale gebyrsatser for mindre brudd på ny motorferdsellov gjelder alle kommuner og kan ramme innbyggere og virksomheter i regionen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:30:30+01:00"
     },
     "862c6abcda1e": {
       "versjon": 1,
@@ -505,6 +561,14 @@
       "hvorfor": "Nasjonale førerkortregler som ledsaget kjøring fra 17 år og høyere vektgrense for alternativt drivstoff gjelder alle kommuner, innbyggere og transportnæring.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:05:14+01:00"
+    },
+    "9a943b850df9": {
+      "versjon": 1,
+      "sjekksum": "f84f175cec5ca308",
+      "relevant": true,
+      "hvorfor": "Endrer behandlingsansvaret i arbeids- og velferdsforvaltningen, noe som kan påvirke kommunenes ansvar og oppgaver knyttet til de lokale NAV-kontorene.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:30:21+01:00"
     },
     "9c040c5439f5": {
       "versjon": 1,
@@ -746,6 +810,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:02+01:00"
     },
+    "d0e47ac26539": {
+      "versjon": 1,
+      "sjekksum": "8e33492b3175eed0",
+      "relevant": false,
+      "hvorfor": "Gjelder én søknad om skipsgjenvinning ved et anlegg i Rogaland, med utslipp til sjø.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:30:32+01:00"
+    },
     "d330731bf81b": {
       "versjon": 1,
       "sjekksum": "3e34da3e100837a8",
@@ -769,14 +841,6 @@
       "hvorfor": "Nasjonale endringer i opplæringsloven om klagerett på standpunktkarakterer, permisjon og automatiserte inntaksvedtak berører kommuner som skoleeiere og fylkeskommunen som ansvarlig for videregående opplæring.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:18+01:00"
-    },
-    "da5c3c327785": {
-      "versjon": 1,
-      "sjekksum": "a459d2bfefb6f0dd",
-      "relevant": true,
-      "hvorfor": "Forslaget fjerner kommunenes innsigelsesrett og områdereguleringen for vindkraft, og endrer saksbehandlingen for vind-, vann-, sol- og nettkonsesjoner, noe som berører kommunenes planmyndighet og energiutbygging i Innlandet.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-16T20:17:39+01:00"
     },
     "db984834479b": {
       "versjon": 1,
@@ -849,6 +913,14 @@
       "hvorfor": "",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:05:30+01:00"
+    },
+    "f10c43ef3fc5": {
+      "versjon": 1,
+      "sjekksum": "9adb902dca725c7f",
+      "relevant": false,
+      "hvorfor": "Gjelder en vindkraftpark i Torsby kommune i Sverige, nær Åsnes, langt fra Gjøvikregionen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-07T23:30:24+01:00"
     },
     "f4d08a80ccc3": {
       "versjon": 1,

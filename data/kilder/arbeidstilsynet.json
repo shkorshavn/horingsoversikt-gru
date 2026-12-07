@@ -1,10 +1,32 @@
 {
   "kilde": "Arbeidstilsynet",
   "status": "ok",
-  "hentet": "2026-11-30T22:57:30+01:00",
-  "antall": 1,
-  "sekunder": 2.8,
+  "hentet": "2026-12-07T23:28:00+01:00",
+  "antall": 2,
+  "sekunder": 3.5,
   "horinger": [
+    {
+      "kilde": "Arbeidstilsynet",
+      "kategori": "Helse, omsorg og velferd",
+      "prioritet": 2,
+      "instans": "Arbeidstilsynet",
+      "tittel": "Høring - forslag til endring i reglene om regionale verneombud",
+      "lenke": "https://www.arbeidstilsynet.no/regelverk/horinger/horing/?hearingId=3613",
+      "frist": "2027-04-01",
+      "frist_tekst": "Høringsfrist 01. april 2027",
+      "frist_maned": "",
+      "publisert": null,
+      "ingress": "",
+      "hentet": "2026-12-07T23:28:00+01:00",
+      "niva": "Direktorater og etater",
+      "horingsparter": [],
+      "horingsparter_merknad": "Åpen for alle",
+      "horingsparter_lenke": "",
+      "saksfelt": [],
+      "detalj_versjon": 4,
+      "detaljtekst": "Høring - forslag til endring i reglene om regionale verneombud Høring åpnet 07. desember 2026 Høringen gjelder forslag til endringer i forskrift om organisering, ledelse og medvirkning og forskrift om administrative ordninger , som omhandler reglene om regionale verneombud i utvalgte bransjer (RVO). Ordningen med regionale verneombud er opprettet av myndighetene i samarbeid med partene i arbeidslivet. Formålet er å bidra til et bedre arbeidsmiljø i spesielt utsatte bransjer. Ordningen finansieres av en årlig avgift som innbetales av virksomhetene i bransjene. Ordningene er regulert i forskrift om organisering ledelse og medvirkning kapittel 5 og 6, og forskrift om administrative ordninger kapittel 3, 4 og 14, med hjemmel i arbeidsmiljøloven § 6-4. Ifølge forarbeidene er det overordnede målet å sikre et godt HMS-arbeid i « virksomheter hvor det enten er særlige problemer forbundet med det å drive et effektivt vernearbeid, eller hvor lovens vanlige bestemmelser om arbeidsmiljøutvalg og verneombud ikke gir tilfredsstillende resultater», jf. aml (1977) § 28 , Ot.prp. nr. 3 (1975–1976) s. 85 . RVO-ordningene gjelder i dag for bygg- og anleggsvirksomheter (heretter BA ), og for overnattings-, serverings- og rengjøringsvirksomheter mfl. (heretter HRR ( hotell, restauranter og renhold)). RVO-ordningen i bygge- og anleggsvirksomheter ble opprettet i 1981 og er et trepartssamarbeid mellom Arbeidstilsynet, arbeidsgiverorganisasjonene Byggenæringens Landsforening og Maskinentreprenørenes Forbund, og arbeidstakerorganisasjonene Fellesforbundet og Norsk Arbeidsmandsforbund. RVO-ordningen for overnatting-, servering- og renholdsvirksomheter trådte i kraft i 2011. 1 Ordningen er et trepartssamarbeid med oppnevnte styremedlemmer fra Arbeidstilsynet, arbeidsgiverorganisasjonene NHO Reiseliv og NHO Service og Handel og arbeidstakerorganisasjonene Fellesforbundet og Norsk Arbeidsmandsforbund. Ordningene er lagt til to stiftelser, Fondet for regionale verneombud i bygge- og anleggsbransjen STI, og Stiftelsen fondet for regionale verneombud i visse bransjer (gjelder HRR-ordningen). Stiftelsene ledes av hvert sitt fondsstyre. De regionale verneombudene skal være pådrivere for et godt og sikkert arbeidsmiljø, særlig i små og mellomstore virksomheter, og skal bidra i arbeidet mot sosial dumping i utsatte bransjer. De skal særlig virke på arbeidsplasser som ikke har valgt verneombud. Videre har de i oppgave å informere om regelverk og gi råd og veiledning om hvordan sikre et forsvarlig arbeidsmiljø. Den primære oppgaven til de regionale verneombudene skal være å bidra til at arbeidsmiljølovens regler om lokale verneombud og arbeidsmiljøutvalg overholdes ved å medvirke til at slike blir opprettet, og eventuelt virke som verneombud på arbeidsplasser som ikke har dette. Les høringsdokumentene og svar på høringen Høringsfrist 01. april 2027 Denne høringen har foreløpig ingen registrerte uttalelser.",
+      "id": "065cebabc1f5"
+    },
     {
       "kilde": "Arbeidstilsynet",
       "kategori": "Helse, omsorg og velferd",
@@ -17,7 +39,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "",
-      "hentet": "2026-11-30T22:57:30+01:00",
+      "hentet": "2026-12-07T23:28:00+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Åpen for alle",
@@ -28,5 +50,5 @@
       "id": "16001cccdbe5"
     }
   ],
-  "sist_ok": "2026-11-30T22:57:30+01:00"
+  "sist_ok": "2026-12-07T23:28:00+01:00"
 }

@@ -1,9 +1,9 @@
 {
   "kilde": "Innlandet fylkeskommune",
   "status": "ok",
-  "hentet": "2026-11-30T22:58:02+01:00",
-  "antall": 6,
-  "sekunder": 2.0,
+  "hentet": "2026-12-07T23:28:33+01:00",
+  "antall": 5,
+  "sekunder": 1.9,
   "horinger": [
     {
       "kilde": "Innlandet fylkeskommune",
@@ -17,7 +17,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "Samferdselsstrategien skal være fylkeskommunens overordnede strategi for utvikling av samferdsel og mobilitet i fylket. Høringsfristen er 1. mars 2027.",
-      "hentet": "2026-11-30T22:58:02+01:00",
+      "hentet": "2026-12-07T23:28:33+01:00",
       "niva": "Fylkeskommunen",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -39,7 +39,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "Høringsfristen er 18. desember 2026.",
-      "hentet": "2026-11-30T22:58:02+01:00",
+      "hentet": "2026-12-07T23:28:33+01:00",
       "niva": "Fylkeskommunen",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -61,7 +61,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "Tilstanden i vassdrag berører oss alle. De regionale vannforvaltningsplanene er på høring til 30. april 2027.",
-      "hentet": "2026-11-30T22:58:02+01:00",
+      "hentet": "2026-12-07T23:28:33+01:00",
       "niva": "Fylkeskommunen",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -83,7 +83,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "Pilegrimsstrategien er Innlandet fylkeskommunes arbeid med pilegrimsleden. Frist for innspill er 22. januar 2027.",
-      "hentet": "2026-11-30T22:58:02+01:00",
+      "hentet": "2026-12-07T23:28:33+01:00",
       "niva": "Fylkeskommunen",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -105,7 +105,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "Varsel om oppstart for fredning av Oddentunet. Frist for å komme med innspill er 11. desember 2026.",
-      "hentet": "2026-11-30T22:58:02+01:00",
+      "hentet": "2026-12-07T23:28:33+01:00",
       "niva": "Fylkeskommunen",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -114,29 +114,7 @@
       "detalj_versjon": 4,
       "detaljtekst": "Varsel om oppstart for fredning av Oddentunet. Frist for å komme med innspill er 11. desember 2026. Oddentunet i Narjordet i Os i Østerdalen Frøydis Haug / Innlandet fylkeskommune Innlandet fylkeskommune har igangsatt fredningssak for Oddentunet i Narjordet 97/60 og 97/1 i Tolga kommune med hjemmel i lov om kulturminner av 9. juni 1978 nr. 50 (kulturminneloven) §§ 15 og 19, jf. § 22. Omfang av fredningen Fredningen vil omfatte gardstunet med tilhørende bygninger, hagen bak hovedhuset og deler av dyrkamarka rundt gårdstunet. Bygningene som fredes er sommerstua, kjøkken og uthus, stallen, stabburene og smia. I tillegg til bygningenes eksteriør, fredes fast inventar i stallen, smia og sommerstua. Hovedbygningen ble fredet i 1924 i henhold til bygningsfredningsloven av 3. desember 1920. Formål med fredningen Kart over fredningsforslag Oddentunet i Os Innlandet fylkeskommune Fredningen av Oddentunet har som formål å bevare gårdsanlegget som et kultur- og bygningshistorisk viktig vitnesbyrd om kullbøndenes virksomhet under Røros Kobberverk. Narjordet utgjorde et sentralt utgangspunkt for verkets stadig ekspanderende trekullproduksjon, etter hvert som skogene nær Røros ble uthogd og kullbrenningen måtte flyttes lenger øst og sør. Oddentunet er en av de rikeste og best bevarte gårdene i Narjordet, og vitner om både økonomisk betydning og lokal tilpasning. I tillegg til inntektene fra kullproduksjonen, ble gården drevet som ferdasgård for kullkjørere og annen varetransport. Den tilbød også posttjenester og handel. Med sin bevarte struktur og dokumenterte brukshistorie representerer anlegget en helhetlig kilde til kunnskap og opplevelse. Den er en god representant for hvordan folk i området tilpasset seg Anlegget er også definert som oppsluttende verdi til verdensarven i Forvaltningsplan for Verdensarven Røros Bergstad og Circumferensen fra 2019. Frist for merknad 11. desember 2026 Frist for merknader til fredningsvarselet er 11. desember 2026. Send dine merknader til post@innlandetfylke.no . Det vil deretter bli utarbeidet fredningsforslag som vil bli sendt på høring til berørte parter og lagt ut til offentlig ettersyn. Sist endret 27.10.2026 13.11",
       "id": "66471a7d439a"
-    },
-    {
-      "kilde": "Innlandet fylkeskommune",
-      "kategori": "Regionale ledd",
-      "prioritet": 1,
-      "instans": "Innlandet fylkeskommune",
-      "tittel": "Høring fv. 33 Skreia-Bilitt i Østre Toten kommune",
-      "lenke": "https://innlandetfylke.no/politikk/horinger/horing-fv-33-skreia-bilitt-i-ostre-toten-kommune.82893.aspx",
-      "frist": "2026-12-04",
-      "frist_tekst": "Hensikten med planforslaget er å legge til rette for en fremtidig utbedring av fv. 33. Frist for innspill er 4. desember 2026.",
-      "frist_maned": "",
-      "publisert": null,
-      "ingress": "Hensikten med planforslaget er å legge til rette for en fremtidig utbedring av fv. 33. Frist for innspill er 4. desember 2026.",
-      "hentet": "2026-11-30T22:58:02+01:00",
-      "niva": "Fylkeskommunen",
-      "horingsparter": [],
-      "horingsparter_merknad": "Ikke oppgitt",
-      "horingsparter_lenke": "",
-      "saksfelt": [],
-      "detalj_versjon": 4,
-      "detaljtekst": "Hensikten med planforslaget er å legge til rette for en fremtidig utbedring av fv. 33. Frist for innspill er 4. desember 2026. Fylkeskommunen legger i samarbeid med Østre Toten kommune ut planforslaget på høring og offentlig ettersyn i henhold til plan- og bygningslovens §§3-7 og 12-10. Frist for innspill er 4. desember 2026 Frist for å komme med innspill og merknader til planforslaget er 4. desember 2026. Innspill og merknader merkes med «2025/7314» og sendes skriftlig på e-post post@innlandetfylke.no eller per brev: Innlandet fylkeskommune Postboks 4404, Bedriftssenteret 2325 Hamar Åpent møte Innlandet fylkeskommune inviterer til åpent møte på Østre Toten kulturhus på Skreia tirsdag 17.november 2026 klokken 18.00. På det åpne møtet vil Innlandet fylkeskommune presentere planforslaget og deretter blir det muligheter til å stille spørsmål til representanter fra Østre Toten kommune og Innlandet fylkeskommune. Samtale med representanter fra Innlandet fylkeskommune Grunneiere som er berørt av reguleringsplanen kan også reservere tidspunkt for egen samtale med representanter fra Innlandet fylkeskommune. Reservasjon av tidspunkt kan gjøres på to måter: Digitalt i denne linken . Kontakt prosjektleder for plan (kontaktinformasjon nederst i saken) Hensikten med planen Fv. 33 ved Bilitt vil bli utbedret. Vegkart.no Reguleringsplanen skal legge til rette for en fremtidig utbedring av fylkesveg 33 for å bedre fremkommeligheten og trafikksikkerheten for alle trafikantgrupper. Hovedtiltak er å: utbedre kurvaturen som vil si svinger og bakker. øke vegbredden til 7,5 meter. utbedre grøfter og vegens sideterreng. Innlandet fylkeskommune foreslår også å legge om vegen mellom Vennevoldkrysset og Bernsgutua. Videre foreslås det også flere oppgraderinger, sammenslåinger og endringer for private avkjørsler. Krysningspunktene for gående og syklende ved Vennevold, Hjemli og Skolevegen er også foreslått bygget om. Det er også foreslått tiltak på gang- og sykkelvegen ved den tidligere Skreiabanen. Prosessen videre Innlandet fylkeskommune vil etter høringsfristen har gått ut sammenstille merknadene og vurdere eventuelle endringer. Endelig planforslag vil sendes til Østre Toten kommune hvor kommunestyret sluttbehandler saken. I handlingsprogram for fylkesveger for perioden 2026 til 2029 er det satt av midler til utbedring av fylkesveg 33 i 2028. Det er forventet at utbedringen gjennomføres i 2028 og 2029. Eiendomsgrenser og grunnerverv Eiere av eiendommer som blir berørt av byggingen blir kontaktet etter at reguleringsplanen er vedtatt. I god tid før anleggsstart vil det bli forhandlinger om erstatning for eiendom og rettigheter. Innlandet fylkeskommune vil ikke kunne besvare spørsmål om erstatningsnivå i høringsperioden. Utgangspunktet er at grunneier har krav på å få erstattet sitt økonomiske tap ved å avstå grunn. Plandokumenter Planbeskrivelse (PDF, 5 MB) Reguleringsbestemmelser (PDF, 163 kB) Reguleringsplankart (PDF, 3 MB) Teknisk plan (PDF, 9 MB) Fagrapport flom og overvannshåndtering (PDF, 5 MB) Fagrapport geotekniske vurderinger (PDF, 8 MB) Fagrapport konsekvensutredning (PDF, 8 MB) Fagrapport naturkartlegging (PDF, 3 MB) Sist endret 23.10.2026 15.58 Kontakt Arild Sundt Prosjektleder E-post Send e-post til Arild Sundt Mobil 92 44 23 83",
-      "id": "59ec55d3da63"
     }
   ],
-  "sist_ok": "2026-11-30T22:58:02+01:00"
+  "sist_ok": "2026-12-07T23:28:33+01:00"
 }

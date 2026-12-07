@@ -1,9 +1,9 @@
 {
   "kilde": "Direktoratet for medisinske produkter",
   "status": "ok",
-  "hentet": "2026-11-30T22:57:20+01:00",
+  "hentet": "2026-12-07T23:27:49+01:00",
   "antall": 3,
-  "sekunder": 6.4,
+  "sekunder": 6.3,
   "horinger": [
     {
       "kilde": "Direktoratet for medisinske produkter",
@@ -17,7 +17,7 @@
       "frist_maned": "",
       "publisert": "2026-09-23",
       "ingress": "På vegne av Helse- og omsorgsdepartementet sender DMP på høring forslag til forskriftsendringer som innebærer at legemiddelgrossister som leverer legemidler til apotek, får ansvar for å beredskapslagre bestemte vaksiner og immunglobuliner.",
-      "hentet": "2026-11-30T22:57:20+01:00",
+      "hentet": "2026-12-07T23:27:49+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [
         "Arbeids- og sosialdepartementet",
@@ -86,7 +86,7 @@
       "frist_maned": "",
       "publisert": "2026-10-13",
       "ingress": "På vegne av Helse- og omsorgsdepartementet sender Direktoratet for medisinske produkter (DMP) på høring utkast til endringer i forskrift 9. mai 2021 nr. 1476 om medisinsk utstyr.",
-      "hentet": "2026-11-30T22:57:20+01:00",
+      "hentet": "2026-12-07T23:27:49+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [
         "Apotekforeningen",
@@ -195,7 +195,7 @@
       "frist_maned": "",
       "publisert": "2026-08-17",
       "ingress": "På vegne av Helse- og omsorgsdepartementet sender Direktoratet for medisinske produkter (DMP) på høring utkast til endringer i forskrift 9. mai 2021 nr. 1476 om medisinsk utstyr.",
-      "hentet": "2026-11-30T22:57:20+01:00",
+      "hentet": "2026-12-07T23:27:49+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "",
@@ -206,5 +206,5 @@
       "id": "caaa6b5c59e1"
     }
   ],
-  "sist_ok": "2026-11-30T22:57:20+01:00"
+  "sist_ok": "2026-12-07T23:27:49+01:00"
 }

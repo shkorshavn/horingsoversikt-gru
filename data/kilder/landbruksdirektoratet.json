@@ -1,7 +1,7 @@
 {
   "kilde": "Landbruksdirektoratet",
   "status": "ok",
-  "hentet": "2026-11-30T22:57:00+01:00",
+  "hentet": "2026-12-07T23:27:28+01:00",
   "antall": 3,
   "sekunder": 6.5,
   "horinger": [
@@ -17,7 +17,7 @@
       "frist_maned": "",
       "publisert": "2026-11-09",
       "ingress": "Landbruksdirektoratet sender med dette forslag til forskrift om minstekvantum av epleråstoff til bearbeidingsindustrien på høring.",
-      "hentet": "2026-11-30T22:57:00+01:00",
+      "hentet": "2026-12-07T23:27:28+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [
         "Konkurransetilsynet",
@@ -84,7 +84,7 @@
       "frist_maned": "",
       "publisert": "2026-10-29",
       "ingress": "Landbruksdirektoratet sender med dette forslag til ny forskrift om satser for frakttilskudd til transport av kraftfôr, gjeldende fra 1. januar 2017, på høring. Det vil bli justeringer i satsene fra 2027 som følge av Jordbruksavtalen 2027",
-      "hentet": "2026-11-30T22:57:00+01:00",
+      "hentet": "2026-12-07T23:27:28+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [
         "Landbruksdirektoratet",
@@ -138,7 +138,7 @@
       "frist_maned": "",
       "publisert": "2026-11-19",
       "ingress": "Landbruksdirektoratet føreslår å endre utforminga av kontrollkortet for villreinjakt, som følgjer av hjorteviltforskrifta § 30.",
-      "hentet": "2026-11-30T22:57:00+01:00",
+      "hentet": "2026-12-07T23:27:28+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -149,5 +149,5 @@
       "id": "a3d2a3efe7bb"
     }
   ],
-  "sist_ok": "2026-11-30T22:57:00+01:00"
+  "sist_ok": "2026-12-07T23:27:28+01:00"
 }

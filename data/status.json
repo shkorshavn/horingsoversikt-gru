@@ -1,6 +1,6 @@
 {
-  "generert": "2026-12-07T23:30:45+01:00",
-  "kjoretid_sekunder": 255.8,
+  "generert": "2026-12-14T16:57:27+01:00",
+  "kjoretid_sekunder": 243.1,
   "kilder": [
     {
       "kilde": "Stortinget",
@@ -8,17 +8,17 @@
       "status": "ok",
       "hentet": "2026-12-07T23:25:05+01:00",
       "sist_ok": "2026-12-07T23:25:05+01:00",
-      "antall": 13,
+      "antall": 9,
       "sekunder": 7.6
     },
     {
       "kilde": "Regjeringen.no",
       "kjoring": "pc",
       "status": "ok",
-      "hentet": "2026-12-07T00:13:52+01:00",
-      "sist_ok": "2026-12-07T00:13:52+01:00",
-      "antall": 61,
-      "sekunder": 30.9
+      "hentet": "2026-12-14T16:56:05+01:00",
+      "sist_ok": "2026-12-14T16:56:05+01:00",
+      "antall": 58,
+      "sekunder": 18.2
     },
     {
       "kilde": "Statens vegvesen",
@@ -26,7 +26,7 @@
       "status": "ok",
       "hentet": "2026-12-07T23:25:12+01:00",
       "sist_ok": "2026-12-07T23:25:12+01:00",
-      "antall": 13,
+      "antall": 10,
       "sekunder": 6.2
     },
     {
@@ -71,7 +71,7 @@
       "status": "ok",
       "hentet": "2026-12-07T23:25:33+01:00",
       "sist_ok": "2026-12-07T23:25:33+01:00",
-      "antall": 15,
+      "antall": 12,
       "sekunder": 8.5
     },
     {
@@ -98,7 +98,7 @@
       "status": "ok",
       "hentet": "2026-12-07T23:27:28+01:00",
       "sist_ok": "2026-12-07T23:27:28+01:00",
-      "antall": 2,
+      "antall": 1,
       "sekunder": 6.5
     },
     {
@@ -173,7 +173,7 @@
       "status": "ok",
       "hentet": "2026-12-07T23:27:49+01:00",
       "sist_ok": "2026-12-07T23:27:49+01:00",
-      "antall": 1,
+      "antall": 0,
       "sekunder": 6.3
     },
     {
@@ -332,7 +332,7 @@
       "status": "ok",
       "hentet": "2026-12-07T23:28:33+01:00",
       "sist_ok": "2026-12-07T23:28:33+01:00",
-      "antall": 5,
+      "antall": 4,
       "sekunder": 1.9
     },
     {

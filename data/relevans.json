@@ -1,15 +1,7 @@
 {
-  "generert": "2026-12-07T23:30:44+01:00",
+  "generert": "2026-12-14T16:57:27+01:00",
   "modell": "claude-sonnet-5-5",
   "relevans": {
-    "006cf69022a8": {
-      "versjon": 1,
-      "sjekksum": "7f0595da1cfb09d9",
-      "relevant": false,
-      "hvorfor": "Gjelder bare valutasikring i verdipapirfond, en teknisk finansregulering uten merkbar betydning for kommuner, innbyggere eller næringsliv.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:03:53+01:00"
-    },
     "00fe173a1b01": {
       "versjon": 1,
       "sjekksum": "87cdc5fa18773e10",
@@ -50,14 +42,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:27+01:00"
     },
-    "10f5a678155b": {
-      "versjon": 1,
-      "sjekksum": "99b0104d3dad61da",
-      "relevant": true,
-      "hvorfor": "Indeksregulering av kontrollsatser i parkeringsforskriften gjelder hele landet og kan berøre kommunal parkeringsforvaltning, private parkeringsselskaper og innbyggere som får kontrollavgift.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-12-07T23:30:23+01:00"
-    },
     "1201a6580a53": {
       "versjon": 1,
       "sjekksum": "209e9787d59a1e74",
@@ -97,14 +81,6 @@
       "hvorfor": "Vannforvaltningsplaner for vassdrag i Innlandet gir tiltak og krav som berører kommunene, og fylket ber særlig om innspill fra kommuner om kostnader og gjennomførbarhet.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:50+01:00"
-    },
-    "1effec0591d7": {
-      "versjon": 1,
-      "sjekksum": "a55bf877d969753a",
-      "relevant": true,
-      "hvorfor": "Kondensat fra karbonfangstanlegget i Hamar renses og slippes ut til Mjøsa via HIAS sitt renseanlegg, og det oppstår nye utslipp som amin.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:06:18+01:00"
     },
     "1fadc79e7d84": {
       "versjon": 1,
@@ -242,14 +218,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-23T21:54:25+01:00"
     },
-    "455722b6863b": {
-      "versjon": 1,
-      "sjekksum": "c27c49b034c01f57",
-      "relevant": true,
-      "hvorfor": "Nasjonalt forbud mot bruk og gjenbruk av kreosotbehandlet trevirke gjelder alle kommuner, profesjonelle og forbrukere, og kan berøre kommunal bygge- og anleggsvirksomhet og avfallshåndtering.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:06:16+01:00"
-    },
     "461006233d62": {
       "versjon": 1,
       "sjekksum": "535224b179178a66",
@@ -346,14 +314,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:14:42+01:00"
     },
-    "5cc6f5d64fc6": {
-      "versjon": 1,
-      "sjekksum": "c9aed7cd0b05a480",
-      "relevant": true,
-      "hvorfor": "Forlenger ordningen som omfordeler flaskehalsinntekter til regionale og lokale nettselskaper for å dempe nettleia, noe som kan påvirke innbyggere og næringsliv i regionen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:02:55+01:00"
-    },
     "5d1498fe43bd": {
       "versjon": 1,
       "sjekksum": "ee6d0b0543bbf2ac",
@@ -362,6 +322,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:45+01:00"
     },
+    "5f0d1b70b593": {
+      "versjon": 1,
+      "sjekksum": "33f2ef95ffd1f252",
+      "relevant": true,
+      "hvorfor": "Nasjonale endringer i straffeprosessloven og straffeloven gjelder hele landet og kan berøre kommunenes barnevern og helsetjenester som melder og følger opp barnedødsfall.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-14T16:57:21+01:00"
+    },
     "657d50d25f90": {
       "versjon": 1,
       "sjekksum": "1809baab7329fb02",
@@ -369,14 +337,6 @@
       "hvorfor": "Nasjonale faglige råd om fysisk aktivitet ved osteoporose er rettet mot helsepersonell, og alle kommuner og kommunale frisklivssentraler er invitert til å gi innspill.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:10:00+01:00"
-    },
-    "66471a7d439a": {
-      "versjon": 1,
-      "sjekksum": "1f592dc3d848795a",
-      "relevant": false,
-      "hvorfor": "Gjelder fredning av et enkelt gardstun i Tolga kommune i Østerdalen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:07:38+01:00"
     },
     "6657b3de2e69": {
       "versjon": 1,
@@ -426,14 +386,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:41+01:00"
     },
-    "70e0705c9492": {
-      "versjon": 1,
-      "sjekksum": "e154db6393d75ca9",
-      "relevant": true,
-      "hvorfor": "Nye satser for frakttilskudd til kraftfôr kan påvirke fraktkostnadene og økonomien for landbruket i regionen, som har landbruk og skog som næring.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:06:42+01:00"
-    },
     "759cb8d28267": {
       "versjon": 1,
       "sjekksum": "44817c9e62b1a9a9",
@@ -442,14 +394,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:45+01:00"
     },
-    "7936397b92ca": {
-      "versjon": 1,
-      "sjekksum": "90b3281115efb3a1",
-      "relevant": true,
-      "hvorfor": "Nasjonale gebyrer for førerkort, kjøretøy og yrkestransport øker fra 2027 og kan gi høyere kostnader for innbyggere og transportnæringen i regionen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:09:58+01:00"
-    },
     "7bdc37294b5b": {
       "versjon": 1,
       "sjekksum": "8824848f2aa47178",
@@ -457,14 +401,6 @@
       "hvorfor": "Nye saksbehandlingsregler for varslings- og sikringsplaner ved vegarbeid kan gjelde kommunene som vegeiere og entreprenører som utfører arbeid på og ved offentlig veg.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:05:17+01:00"
-    },
-    "7c7e234fbd4e": {
-      "versjon": 1,
-      "sjekksum": "a1c622dd42e8367a",
-      "relevant": true,
-      "hvorfor": "Nasjonale regler om utvidet barnetrygd gjelder hele landet og kan påvirke foreldre og barnefamilier som bor i kommunene i regionen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:04:51+01:00"
     },
     "81abe04a558c": {
       "versjon": 1,
@@ -602,14 +538,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:14:58+01:00"
     },
-    "a1a10035e181": {
-      "versjon": 1,
-      "sjekksum": "9d671b36cf4a366b",
-      "relevant": false,
-      "hvorfor": "Gjelder meldte organers prosedyrer og tidsfrister overfor produsenter av medisinsk utstyr.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:06:51+01:00"
-    },
     "a3d2a3efe7bb": {
       "versjon": 1,
       "sjekksum": "f6912f4bedfe4cca",
@@ -698,14 +626,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:15:00+01:00"
     },
-    "b2b1f962e64b": {
-      "versjon": 1,
-      "sjekksum": "11124c2a9bdb538a",
-      "relevant": true,
-      "hvorfor": "Nasjonale trafikkregler om hest i trafikken gjelder alle veier, og kan berøre hestebrukere og bilister på veiene i kommunene.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:05:35+01:00"
-    },
     "b2c43c21458e": {
       "versjon": 1,
       "sjekksum": "6ec33c00e50c0137",
@@ -762,14 +682,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:07:25+01:00"
     },
-    "ba7b7b67492e": {
-      "versjon": 1,
-      "sjekksum": "f100bfc8853a088f",
-      "relevant": true,
-      "hvorfor": "Nasjonale krav til offentlige og private ladepunkter for elbil og hydrogen, med datakrav og kontrollrutiner, kan berøre kommuner som ladeeiere, innbyggere og næringsliv.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:03:00+01:00"
-    },
     "c391122dd550": {
       "versjon": 1,
       "sjekksum": "77d81b9b821e8389",
@@ -802,13 +714,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:02:43+01:00"
     },
-    "ce8e3ec22955": {
+    "cfcb45afbaf0": {
       "versjon": 1,
-      "sjekksum": "c424c45f745c07db",
+      "sjekksum": "e168e73827a8bb6d",
       "relevant": false,
-      "hvorfor": "Gjelder bare ny omregningstabell for IB-karakterer ved opptak til høyere utdanning, en smal teknisk endring.",
+      "hvorfor": "Gjelder returordning for personer uten lovlig opphold i utlendingsloven, en smal statlig oppgave uten merkbar virkning for kommunene.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:03:02+01:00"
+      "laget": "2026-12-14T16:57:25+01:00"
     },
     "d0e47ac26539": {
       "versjon": 1,
@@ -842,29 +754,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:18+01:00"
     },
-    "db984834479b": {
+    "da9fd39151b3": {
       "versjon": 1,
-      "sjekksum": "6904c1acc41f078a",
+      "sjekksum": "4f1d9fb345b80512",
       "relevant": true,
-      "hvorfor": "Nasjonal lov- og forskriftsendring om selvmordskartlegging kan på sikt utvides til kommunal helse- og omsorgstjeneste, og kommunene står på høringslisten.",
+      "hvorfor": "Ny familievernforskrift og endringer i familievernkontorloven gjelder meklingsordningen og familievernets tilbud, som berører innbyggerne i regionen og kommunenes samarbeid med familievernet.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:05:00+01:00"
-    },
-    "de1f796bb02e": {
-      "versjon": 1,
-      "sjekksum": "7bfb0a2b722436ff",
-      "relevant": true,
-      "hvorfor": "Endringer i KI-forordningen gjelder nasjonale regler for hele landet og kan påvirke kommuner som bruker KI i tjenester, samt teknologibedrifter i regionen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:02:58+01:00"
-    },
-    "e005f25a4377": {
-      "versjon": 1,
-      "sjekksum": "4883ccefe7198b82",
-      "relevant": false,
-      "hvorfor": "Gjelder bare utslipp fra båtvask ved Son Marina til Garderbekken, som renner ut i Oslofjorden.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-09T20:30:21+01:00"
+      "laget": "2026-12-14T16:57:23+01:00"
     },
     "e0e07178a985": {
       "versjon": 1,
@@ -873,6 +769,14 @@
       "hvorfor": "Gjelder utslippstillatelsen for én papirfabrikk i Trøndelag, uten kobling til regionen.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-23T21:54:14+01:00"
+    },
+    "e1dc089d01a2": {
+      "versjon": 1,
+      "sjekksum": "cca003138058e5c1",
+      "relevant": true,
+      "hvorfor": "Endrer opptakskrav til høyere utdanning og berører videregående opplæring, søkere og institusjoner som NTNU i Gjøvik og Universitetet i Innlandet; fylkeskommunen er høringsinstans.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-14T16:57:20+01:00"
     },
     "e4f7f112e5d1": {
       "versjon": 1,
@@ -897,6 +801,14 @@
       "hvorfor": "Gjelder bare arkivplikt for Norges Bank, og påvirker ikke kommunenes oppgaver eller regelverk.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:15:24+01:00"
+    },
+    "e92779fe0699": {
+      "versjon": 1,
+      "sjekksum": "0114aba4557a344c",
+      "relevant": false,
+      "hvorfor": "Gjelder EUs grense- og kystvakt Frontex, yttergrensekontroll og retur, uten merkbar virkning for kommunene eller regionen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-14T16:57:26+01:00"
     },
     "e9a14bdd7b62": {
       "versjon": 1,
@@ -985,14 +897,6 @@
       "hvorfor": "Nasjonal endring i byggteknisk forskrift (TEK17) om utbygging i skredfarlige områder, som påvirker kommunenes byggesaksbehandling, arealplanlegging og beredskapskrav.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-23T21:54:30+01:00"
-    },
-    "fc3deb246645": {
-      "versjon": 1,
-      "sjekksum": "7bb35d24528d79c7",
-      "relevant": true,
-      "hvorfor": "Nasjonale endringer i prisregulering av fjernvarme, med regler om fastprisavtaler og sikring av leveranse ved konkurs, kan berøre kommuner, innbyggere og næringsliv som bruker fjernvarme.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:04:02+01:00"
     },
     "fc4f94afee75": {
       "versjon": 1,

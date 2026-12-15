@@ -1,5 +1,5 @@
 {
-  "generert": "2026-12-14T16:57:27+01:00",
+  "generert": "2026-12-15T07:05:57+01:00",
   "modell": "claude-sonnet-5-5",
   "relevans": {
     "00fe173a1b01": {
@@ -41,6 +41,14 @@
       "hvorfor": "Gjelder organisering av samiske spesialisthelsetjenester, med vekt på samiske områder i nord og midt i landet.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:27+01:00"
+    },
+    "11c0b8820cde": {
+      "versjon": 1,
+      "sjekksum": "ac2e1e2e24cd4c3a",
+      "relevant": false,
+      "hvorfor": "Teknisk forskrift om salg og tilbakekjøp av CBAM-sertifikater for importører, med små anslåtte konsekvenser.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:49+01:00"
     },
     "1201a6580a53": {
       "versjon": 1,
@@ -154,14 +162,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-23T21:54:12+01:00"
     },
-    "2f947152205b": {
-      "versjon": 1,
-      "sjekksum": "6b14def5daa8ca5d",
-      "relevant": true,
-      "hvorfor": "Permanente beredskapshjemler i integrerings-, barnehage-, opplærings-, plan- og bygnings- og husleieloven gir kommunene nye regler og oppgaver ved høye ankomster av asylsøkere.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:04:30+01:00"
-    },
     "31cf4071e6d1": {
       "versjon": 1,
       "sjekksum": "583fa88f5f0b6897",
@@ -169,6 +169,14 @@
       "hvorfor": "Nytt automatiseringstilbud med både fagbrev og studiekompetanse ved Raufoss vgs. gir elever og teknologi- og industribedrifter i regionen nye muligheter for kompetanse og rekruttering.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:47+01:00"
+    },
+    "36f603a45c8b": {
+      "versjon": 1,
+      "sjekksum": "6f48d539ff13b573",
+      "relevant": true,
+      "hvorfor": "Gjelder flomsikring og restaurering av et elvedelta i Innlandet, som naturtiltak knyttet til ny E6 gjennom Lågendeltaet naturreservat.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:46+01:00"
     },
     "387a95279af5": {
       "versjon": 1,
@@ -226,13 +234,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:15:20+01:00"
     },
-    "47ba366df44c": {
+    "47d14e255c6a": {
       "versjon": 1,
-      "sjekksum": "8aa83c33df1f8ff3",
+      "sjekksum": "8ef6f9fbdd8310ff",
       "relevant": true,
-      "hvorfor": "Forbud mot bly i søkker, sluker og annet fiskeutstyr gjelder hele landet og kan redusere blyutslipp til innsjøer og vassdrag.",
+      "hvorfor": "Endringer i reglene om konsesjonskraftpris for vassdragsregulering kan påvirke kommunenes kraftinntekter og kraftforsyning, og vassdragsregulering er et område som alltid er relevant.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:06:24+01:00"
+      "laget": "2026-12-15T07:05:36+01:00"
     },
     "4c64dc523918": {
       "versjon": 1,
@@ -282,14 +290,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:04:16+01:00"
     },
-    "56eee0abfa19": {
-      "versjon": 1,
-      "sjekksum": "999ec54ef7325f0f",
-      "relevant": true,
-      "hvorfor": "Nye RÅK-tilskuddssatser og endret vareomfang kan påvirke næringsmiddelindustrien som bruker norske jordbruksråvarer, og dermed landbruket og arbeidsplasser i regionen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-12-07T00:15:11+01:00"
-    },
     "59cb986fcb84": {
       "versjon": 1,
       "sjekksum": "871bdd31459a27b6",
@@ -313,6 +313,14 @@
       "hvorfor": "Gjelder bare bøtesatser og praktiske endringer i forskrift om forenklet forelegg i vegtrafikksaker, uten merkbar virkning for kommunene.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:14:42+01:00"
+    },
+    "5bb6ce9968e1": {
+      "versjon": 1,
+      "sjekksum": "f6008450b1043d00",
+      "relevant": false,
+      "hvorfor": "Gjelder bare omfordeling av faglige oppgaver mellom EU-kommisjonen og Echa i RoHS-regelverket, uten merkbar virkning for kommuner eller næringsliv.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:50+01:00"
     },
     "5d1498fe43bd": {
       "versjon": 1,
@@ -394,6 +402,22 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:45+01:00"
     },
+    "78e08ca893ae": {
+      "versjon": 1,
+      "sjekksum": "639f70ce7e895c8c",
+      "relevant": false,
+      "hvorfor": "Gjelder bare verdensarven Røros bergstad og Circumferensen, med planområde i Røros, Holtålen, Os, Tolga og Engerdal.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:56+01:00"
+    },
+    "7ab85aa4a0a6": {
+      "versjon": 1,
+      "sjekksum": "6d7f97259cb9e945",
+      "relevant": true,
+      "hvorfor": "Forbud mot fossile brensler til indirekte fyring kan ramme industribedrifter i regionen, som må bytte energikilde, og Innlandet er oppgitt som berørt område.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:53+01:00"
+    },
     "7bdc37294b5b": {
       "versjon": 1,
       "sjekksum": "8824848f2aa47178",
@@ -473,6 +497,14 @@
       "hvorfor": "Nasjonal strategi for pensjonsinformasjon gjelder alle innbyggere, også brukere med svake digitale eller norskspråklige ferdigheter, og kan berøre kommunene som arbeidsgivere og tjenesteytere.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:05+01:00"
+    },
+    "91b9e0beced2": {
+      "versjon": 1,
+      "sjekksum": "6bba4dd746ec7bf1",
+      "relevant": false,
+      "hvorfor": "Gjelder frihetsberøvelse av utlendinger i saker om grunnleggende nasjonale interesser, uten merkbar betydning for kommunene.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:43+01:00"
     },
     "9659d443a8c3": {
       "versjon": 1,
@@ -594,6 +626,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:15:40+01:00"
     },
+    "ac49d3c162c9": {
+      "versjon": 1,
+      "sjekksum": "5ff5d4a830dd18f3",
+      "relevant": true,
+      "hvorfor": "Stortingsmelding om likestillingspolitikk for gutar og menn gjelder hele landet og kan påvirke kommunale tjenester, skole, arbeidsliv og kommunenes likestillingsarbeid.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:38+01:00"
+    },
     "adcd2ffade61": {
       "versjon": 1,
       "sjekksum": "441d55078e4781be",
@@ -682,6 +722,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:07:25+01:00"
     },
+    "c2568fbd2d4d": {
+      "versjon": 1,
+      "sjekksum": "84473234f5e5e43f",
+      "relevant": false,
+      "hvorfor": "Gjelder importkontroll av meieri- og fiskeriprodukter fra tredjeland, en teknisk EØS-oppdatering som ikke berører kommunene.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:54+01:00"
+    },
     "c391122dd550": {
       "versjon": 1,
       "sjekksum": "77d81b9b821e8389",
@@ -754,6 +802,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:18+01:00"
     },
+    "d9b73efb153e": {
+      "versjon": 1,
+      "sjekksum": "10ecc9ca4d677057",
+      "relevant": false,
+      "hvorfor": "Gjelder bare leteboring etter petroleum i Norskehavet, langt fra regionen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:48+01:00"
+    },
     "da9fd39151b3": {
       "versjon": 1,
       "sjekksum": "4f1d9fb345b80512",
@@ -817,14 +873,6 @@
       "hvorfor": "Nasjonal datasenterstrategi kan påvirke kraftforsyning, arealplanlegging og næringsutvikling i kommunene, og regionen har teknologibedrifter og arbeider med energi og næringsutvikling.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T22:05:57+01:00"
-    },
-    "e9e2c299ec51": {
-      "versjon": 1,
-      "sjekksum": "6e8179262fda8b52",
-      "relevant": true,
-      "hvorfor": "",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:05:30+01:00"
     },
     "f10c43ef3fc5": {
       "versjon": 1,

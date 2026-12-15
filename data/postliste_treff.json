@@ -1,6 +1,54 @@
 {
-  "generert": "2026-12-14T16:57:27+01:00",
+  "generert": "2026-12-15T07:05:57+01:00",
   "journalposter": [
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021594579!ldA5f0",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/94058",
+      "dato": "2026-12-09",
+      "tittel": "Oversendt innspill vedrørende praksis i annen kommune - sluttutbetaling SMIL",
+      "avsender": "",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021036650!8oJC39/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021594579!ldA5f0",
+      "hoering_id": "",
+      "poeng": 48.9,
+      "niva": ""
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021601389!NQrQal",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/100868",
+      "dato": "2026-12-07",
+      "tittel": "179/58 - NVEs tilbakemelding på høring av søknad om dispensasjon",
+      "avsender": "Norges Vassdrags- Og Energidirektorat (nve)",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021071653!dnrCz5/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021601389!NQrQal",
+      "hoering_id": "",
+      "poeng": 33.0,
+      "niva": ""
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021601040!EELvua",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/100519",
+      "dato": "2026-12-07",
+      "tittel": "Høring - Forslag til ny forskrift om overtredelsesgebyr",
+      "avsender": "Miljødirektoratet",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2017010154!rTZAWt/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021601040!EELvua",
+      "hoering_id": "852abe9e32fc",
+      "poeng": 95.0,
+      "niva": "sikker"
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021600246!RlDYFD",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/99725",
+      "dato": "2026-12-03",
+      "tittel": "Høringsbrev - Forslag til endringer i gjødselbrukforskriften - Fosforbalansegjødsling",
+      "avsender": "Landbruks- Og Matdepartementet",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021041947!l4EE8Q/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021600246!RlDYFD",
+      "hoering_id": "862c6abcda1e",
+      "poeng": 100.0,
+      "niva": "sikker"
+    },
     {
       "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021599775!E1K0e6",
       "kommune": "Gjøvik",

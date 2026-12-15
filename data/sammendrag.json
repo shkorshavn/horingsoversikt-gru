@@ -1,5 +1,5 @@
 {
-  "generert": "2026-12-14T16:57:18+01:00",
+  "generert": "2026-12-15T07:05:35+01:00",
   "modell": "claude-sonnet-5-5",
   "sammendrag": {
     "00fe173a1b01": {
@@ -36,6 +36,13 @@
       "tekst": "Rapporten fra ekspertutvalget vurderer om statens forpliktelser overfor den samiske befolkningen blir ivaretatt i spesialisthelsetjenesten. Den anbefaler en nasjonal struktur med nasjonal enhet for samisk helse, samiske helseteam og samiske sykehusprogram.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:27:46+01:00"
+    },
+    "11c0b8820cde": {
+      "versjon": 3,
+      "sjekksum": "d8d084eda2782228",
+      "tekst": "Ny bestemmelse i CBAM-forskriften som gjennomfører EUs regler om salg og tilbakekjøp av CBAM-sertifikater. Autoriserte CBAM-deklaranter skal kunne kjøpe sertifikater på en felles salgsplattform via CBAM-registeret, og be om tilbakekjøp av overskytende sertifikater når vilkårene er oppfylt.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:24+01:00"
     },
     "1201a6580a53": {
       "versjon": 3,
@@ -149,13 +156,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-23T21:53:44+01:00"
     },
-    "2f947152205b": {
-      "versjon": 3,
-      "sjekksum": "e6bf0c8cb96dfa2f",
-      "tekst": "Forslag om permanente beredskapshjemler i integreringsloven, barnehageloven, opplæringsloven, plan- og bygningsloven og husleieloven, til bruk ved en eventuell fremtidig situasjon med høye ankomster av asylsøkere. Forslagene bygger i hovedsak på dagens midlertidige hjemler og regler.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:28:45+01:00"
-    },
     "31cf4071e6d1": {
       "versjon": 3,
       "sjekksum": "3322ca109c4d3fb7",
@@ -169,6 +169,13 @@
       "tekst": "Representantforslag om å bygge 30 000 boliger for førstegangsetablerere.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T23:29:30+01:00"
+    },
+    "36f603a45c8b": {
+      "versjon": 3,
+      "sjekksum": "0094d29d16029e38",
+      "tekst": "Ulike tiltak for restaurering og flomsikring av Gausadeltaet ved Lillehammer vurderes. Restaurering er et av naturtiltakene regjeringen har bedt om å få vurdert som følge av ny E6 gjennom Lågendeltaet naturreservat.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:21+01:00"
     },
     "387a95279af5": {
       "versjon": 3,
@@ -219,12 +226,12 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:14:20+01:00"
     },
-    "47ba366df44c": {
+    "47d14e255c6a": {
       "versjon": 3,
-      "sjekksum": "c6d06b114f5be7da",
-      "tekst": "Endring i Reach-forskriften som forbyr omsetning og bruk av fiskeutstyr med blyinnhold på 1 % eller mer: søkker under 1 kg, sluker, «drop-in sinkers» og «fishing wire». Bakgrunnen er et tilsvarende forslag fra EU.",
+      "sjekksum": "eb5f3c24cd5486ac",
+      "tekst": "Forslag om endringer i vassdragsreguleringsloven og vannfallrettighetsloven som gjelder felles konsesjonskraftpris.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-02T20:08:44+01:00"
+      "laget": "2026-12-15T07:04:47+01:00"
     },
     "4c64dc523918": {
       "versjon": 3,
@@ -268,13 +275,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:28:31+01:00"
     },
-    "56eee0abfa19": {
-      "versjon": 3,
-      "sjekksum": "b11874ba957b6e2f",
-      "tekst": "Forslag til endringer i forskriften om råvareprisutjevning for bearbeidede jordbruksvarer: nye tilskuddssatser for alle råvarer i RÅK-ordningen fra 1. januar 2027, og at tre ferdigvarer tas ut av ordningens vareomfang fra 1. juli 2027.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-12-07T00:14:15+01:00"
-    },
     "588965601ea6": {
       "versjon": 3,
       "sjekksum": "8192ecb770c2732e",
@@ -303,6 +303,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:13:48+01:00"
     },
+    "5bb6ce9968e1": {
+      "versjon": 3,
+      "sjekksum": "6d5288be4945f884",
+      "tekst": "Endringer i produktforskriften kapittel 2A foreslås, slik at det europeiske kjemikaliebyrået Echa overtar vitenskapelige og tekniske oppgaver fra EU-kommisjonen etter endringene i RoHS-direktivet om farlige stoffer i elektroniske produkter. Målet er mer effektive, koordinerte og åpne prosesser og bedre kvalitet på kjemikalievurderingene.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:26+01:00"
+    },
     "5d1498fe43bd": {
       "versjon": 3,
       "sjekksum": "0c0f87be000204c2",
@@ -316,6 +323,13 @@
       "tekst": "Det foreslås offentlig oppnevnt advokat for avdøde barn ved dødsfall når en med foreldreansvar eller enkelte andre nærstående er eller har vært mistenkt for å ha forårsaket dødsfallet. Det drøftes advokat i andre saker med mulig straffbart forhold, og endring i straffeloven § 267.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-14T16:57:10+01:00"
+    },
+    "641860bca66e": {
+      "versjon": 3,
+      "sjekksum": "809c1ccafc23f254",
+      "tekst": "Representantforslag om å bekjempe vold og trusler i norsk skole.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:10+01:00"
     },
     "657d50d25f90": {
       "versjon": 3,
@@ -380,12 +394,33 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:03+01:00"
     },
+    "78e08ca893ae": {
+      "versjon": 3,
+      "sjekksum": "e7dec522e96dc395",
+      "tekst": "Forslag til planprogram for ny regional plan for verdensarven Røros bergstad og Circumferensen fram mot 2040. Planen skal sikre verdensarvverdiene og se på verdensarven som ressurs for samfunnsutvikling, og samisk historie og nasjonale minoriteter skal synliggjøres bedre.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:35+01:00"
+    },
+    "7ab85aa4a0a6": {
+      "versjon": 3,
+      "sjekksum": "69966851c8bb4b23",
+      "tekst": "Forbudet mot fossile brensler til indirekte fyring foreslås utvidet til også å gjelde kvotepliktig industri fra 1. januar 2033. Det bes også om syn på innføring fra 2030. Det foreslås dessuten enkelte endringer for ikke-kvotepliktig industri og krav til alternative brensler.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:28+01:00"
+    },
     "7bdc37294b5b": {
       "versjon": 3,
       "sjekksum": "62354b6f87429d3e",
       "tekst": "Forslag om å gjøre unntak fra forvaltningsloven og gi egne saksbehandlingsregler for varslings- og sikringsplaner ved arbeid på og ved offentlig veg. Det er en tilføyelse til den tidligere foreslåtte § 7 a i vegtrafikkloven.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-02T20:08:24+01:00"
+    },
+    "7f103fee3257": {
+      "versjon": 3,
+      "sjekksum": "3a0bf26b3cf0cd70",
+      "tekst": "",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:14+01:00"
     },
     "81abe04a558c": {
       "versjon": 3,
@@ -449,6 +484,13 @@
       "tekst": "Utkast til en helhetlig strategi for pensjonsinformasjon, som skal gjøre det enklere å forstå økonomiske konsekvenser av valg som uttakstidspunkt, bidra til tillit til pensjonssystemet og sikre oppslutning om pensjonsreformen. Utkastet tar også for seg brukere som ikke er fortrolige med digitale verktøy, og brukere med begrensede norskkunnskaper.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-02T20:13:35+01:00"
+    },
+    "91b9e0beced2": {
+      "versjon": 3,
+      "sjekksum": "71c6d7103730725c",
+      "tekst": "Endringer i utlendingsloven som skal gi utvidet adgang til frihetsberøvelse med mer i saker som berører grunnleggende nasjonale interesser.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:04+01:00"
     },
     "922068c3201e": {
       "versjon": 3,
@@ -520,6 +562,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:14:03+01:00"
     },
+    "a2e8e5df29a1": {
+      "versjon": 3,
+      "sjekksum": "2fc0c178d6295fa3",
+      "tekst": "",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:04:51+01:00"
+    },
     "a359572c3cea": {
       "versjon": 3,
       "sjekksum": "731910ce7be51e95",
@@ -569,12 +618,26 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:29:04+01:00"
     },
+    "ab5801614ac2": {
+      "versjon": 3,
+      "sjekksum": "bdcd1f0949e4fff6",
+      "tekst": "",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:04:54+01:00"
+    },
     "ab8848957a28": {
       "versjon": 3,
       "sjekksum": "02150ef236b48ea3",
       "tekst": "Endringer i energiloven, plan- og bygningsloven, vannressursloven, vassdragsreguleringsloven og havenergilova foreslås. De gjelder vindkraft på land, innsigelsesordningen for energi- og vassdragstiltak, batterier i kraftsystemet og hjemmel til forskrift om frister for søknadsbehandling.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:15:25+01:00"
+    },
+    "ac49d3c162c9": {
+      "versjon": 3,
+      "sjekksum": "48959cd3e3d56934",
+      "tekst": "",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:01+01:00"
     },
     "adcd2ffade61": {
       "versjon": 3,
@@ -667,6 +730,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:31:23+01:00"
     },
+    "c2568fbd2d4d": {
+      "versjon": 3,
+      "sjekksum": "901c55c007dd9899",
+      "tekst": "Forskrift om offentlig kontroll med krav til import foreslås oppdatert for å gjennomføre EU-forordning 2026/1304, som endrer innførselskrav for enkelte meieriprodukter, fiskeriprodukter og toskallede bløtdyr, pigghuder, sekkdyr og sjøsnegler. Forskriften endres bare ved oppdatering av EØS-henvisninger og hjelpetekst.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:33+01:00"
+    },
     "c391122dd550": {
       "versjon": 3,
       "sjekksum": "ff5da7d351831aaf",
@@ -680,6 +750,13 @@
       "tekst": "Forslag om en ny bestemmelse i energiloven § 4-12 som gir hjemmel for en sektoravgift til Reguleringsmyndigheten for energi. Avgiften skal dekke kostnader til digital infrastruktur, digitalisering av rapporteringsløsninger og deling av data, og foreslås lagt på omsetningskonsesjonærer.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:14:29+01:00"
+    },
+    "c5741ee9df09": {
+      "versjon": 3,
+      "sjekksum": "546a9f2a6f9327bf",
+      "tekst": "Representantforslag om å sikre pendlerparkering ved nye Moss stasjon og ved jernbanestasjoner i hele landet.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:04:57+01:00"
     },
     "ca983dee207f": {
       "versjon": 3,
@@ -729,6 +806,13 @@
       "tekst": "Forslag om å oppheve retten til å klage på standpunktvurderinger i grunnskolen, videregående opplæring og opplæring for voksne. Det foreslås også endringer i reglene om permisjon fra grunnskoleopplæringen og regulering av automatiserte vedtak om inntak til videregående opplæring.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:27:38+01:00"
+    },
+    "d9b73efb153e": {
+      "versjon": 3,
+      "sjekksum": "d0ce79e2cd911fb0",
+      "tekst": "Equinor Energy søker om tillatelse til å bore de to letebrønnene Asterix South og Lillefix i Norskehavet, sør for IRPA-feltet. Boringen er planlagt fra mars 2027 og vil vare i om lag 84 døgn totalt, inkludert permanent plugging.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:23+01:00"
     },
     "da794dfc23c7": {
       "versjon": 3,
@@ -793,13 +877,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:26:03+01:00"
     },
-    "e9e2c299ec51": {
-      "versjon": 3,
-      "sjekksum": "11fcb6ad56225f62",
-      "tekst": "Det foreslås endringer i bilforskriften med flere nye tekniske krav til typegodkjenning av bil.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-02T20:08:28+01:00"
-    },
     "ec537fe501b2": {
       "versjon": 3,
       "sjekksum": "ccd1ade21917697a",
@@ -834,6 +911,13 @@
       "tekst": "Forslag til endringer i jernbaneloven, jernbaneundersøkelsesloven og COTIF-loven for å styrke det forebyggende sikkerhetsarbeidet på jernbanen. Det gjelder blant annet oppdatert begrepsbruk, nye forskriftshjemler, regler om tilsyn og sanksjoner, og tydeligere uavhengighet for Statens havarikommisjon.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:13:58+01:00"
+    },
+    "f7956d9e90f2": {
+      "versjon": 3,
+      "sjekksum": "167c53fa5a1d2874",
+      "tekst": "",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-15T07:05:15+01:00"
     },
     "f80136314e9f": {
       "versjon": 3,

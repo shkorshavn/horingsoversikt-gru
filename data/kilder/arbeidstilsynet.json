@@ -1,9 +1,9 @@
 {
   "kilde": "Arbeidstilsynet",
   "status": "ok",
-  "hentet": "2026-12-07T23:28:00+01:00",
+  "hentet": "2026-12-15T07:03:29+01:00",
   "antall": 2,
-  "sekunder": 3.5,
+  "sekunder": 2.2,
   "horinger": [
     {
       "kilde": "Arbeidstilsynet",
@@ -17,7 +17,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "",
-      "hentet": "2026-12-07T23:28:00+01:00",
+      "hentet": "2026-12-15T07:03:29+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Åpen for alle",
@@ -39,7 +39,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "",
-      "hentet": "2026-12-07T23:28:00+01:00",
+      "hentet": "2026-12-15T07:03:29+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Åpen for alle",
@@ -50,5 +50,5 @@
       "id": "16001cccdbe5"
     }
   ],
-  "sist_ok": "2026-12-07T23:28:00+01:00"
+  "sist_ok": "2026-12-15T07:03:29+01:00"
 }

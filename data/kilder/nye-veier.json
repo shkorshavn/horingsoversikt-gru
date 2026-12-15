@@ -1,10 +1,32 @@
 {
   "kilde": "Nye Veier",
   "status": "ok",
-  "hentet": "2026-12-07T23:25:19+01:00",
-  "antall": 2,
-  "sekunder": 4.6,
+  "hentet": "2026-12-15T07:00:40+01:00",
+  "antall": 3,
+  "sekunder": 7.7,
   "horinger": [
+    {
+      "kilde": "Nye Veier",
+      "kategori": "Transport, samferdsel og infrastruktur",
+      "prioritet": 1,
+      "instans": "Nye Veier, E6 Roterud – Storhove",
+      "tittel": "Presenterte mulige tiltak for restaurering og flomsikring av Gausadeltaet",
+      "lenke": "https://www.nyeveier.no/strekninger/innlandet/oppdateringer-fra-innlandet/presenterte-mulige-tiltak-for-restaurering-og-flomsikring-av-gausadeltaet/",
+      "frist": "2027-03-01",
+      "frist_tekst": "Frist for innspill 15. januar Det er fortsatt mulig å komme med innspill til arbeidet",
+      "frist_maned": "",
+      "publisert": "2026-12-11",
+      "ingress": "11.12.2026 | Onsdag 9. desember inviterte Nye Veier til åpen kontordag og informasjonsmøte på Lillehammer om mulig restaurering og flomsikring av Gausadeltaet. Her ble ulike løsninger presentert og diskutert, og det kom flere innspill til det videre arbeidet.",
+      "hentet": "2026-12-15T07:00:40+01:00",
+      "niva": "Direktorater og etater",
+      "horingsparter": [],
+      "horingsparter_merknad": "Ikke oppgitt",
+      "horingsparter_lenke": "",
+      "saksfelt": [],
+      "detalj_versjon": 4,
+      "detaljtekst": "Gå til hovedinnhold Forside ... Oppdateringer fra Innlandet Presenterte mulige tiltak for restaurering og flomsikring av Gausadeltaet Presenterte mulige tiltak for restaurering og flomsikring av Gausadeltaet Onsdag 9. desember inviterte Nye Veier til åpen kontordag og informasjonsmøte på Lillehammer om mulig restaurering og flomsikring av Gausadeltaet. Her ble ulike løsninger presentert og diskutert, og det kom flere innspill til det videre arbeidet. E6 Roterud – Storhove Innlandet Sist oppdatert: 11. desember 2026 kl. 14.48 Et elvedelta med viktige naturverdier Gausadeltaet ligger ved utløpet av elva Gausa, der den renner ut i Lågendeltaet ved Lillehammer. Området har tidligere hatt større områder med flommarksskog og et fungerende sideløp av Gausa, kalt Vesle-Gausa. Gjennom ulike inngrep er naturverdier i deltaet gått tapt eller blitt forringet. Gausadeltaet har en nær økologisk sammenheng med Lågendeltaet naturreservat. Mulig restaurering av området er ett av naturtiltakene regjeringen har bedt om å få vurdert som følge av byggingen av ny E6 gjennom naturreservatet. Presenterte mulige løsninger På den åpne kontordagen kunne besøkende stille spørsmål og diskutere mulige løsninger med representanter fra Nye Veier og Norconsult. Under informasjonsmøtet senere på dagen orienterte planprosjektleder Håkon Lohne fra Nye Veier og Torgeir Isdahl fra Norconsult om utredningen. De presenterte ulike tiltak som vurderes for restaurering og flomsikring av Gausadeltaet. Deltakerne stilte spørsmål og kom med innspill til løsningene. Innspillene fra møtene blir en del av grunnlaget for den videre utredningen. Videre arbeid Nye Veier skal oversende et beslutningsgrunnlag til Samferdselsdepartementet innen 1. mars 2027. Planen skal blant annet belyse nytte, risiko og kostnader ved aktuelle tiltak. Det er foreløpig ikke besluttet om restaureringstiltak skal gjennomføres. Regjeringen skal ta stilling til dette på bakgrunn av beslutningsgrunnlaget. Frist for innspill 15. januar Det er fortsatt mulig å komme med innspill til arbeidet. Fristen er 15. januar 2027. Innspill sendes til planprosjektleder Håkon Lohne på haakon.lohne@nyeveier.no . Her kan du laste ned presentasjonen fra møtet.",
+      "id": "36f603a45c8b"
+    },
     {
       "kilde": "Nye Veier",
       "kategori": "Transport, samferdsel og infrastruktur",
@@ -17,7 +39,7 @@
       "frist_maned": "",
       "publisert": "2026-11-23",
       "ingress": "23.11.2026 | Forslaget til detaljregulering for ny gang- og sykkelløsning langs fv. 2538 mellom Kalrasten og Furuodden er nå lagt ut til offentlig ettersyn. Høringsfristen er 20. januar 2027.",
-      "hentet": "2026-12-07T23:25:19+01:00",
+      "hentet": "2026-12-15T07:00:40+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -39,7 +61,7 @@
       "frist_maned": "",
       "publisert": "2026-10-27",
       "ingress": "27.10.2026 | Nye Veier har utarbeidet forslag til detaljregulering med konsekvensutredning for E6 mellom Sjoa, Bredevangen og Solhjem, samt rundkjøring i krysset mellom E6 og rv.15 på Otta. Planforslaget er nå lagt ut til høring og offentlig ettersyn. Fristen for å komme med innspill er 4. januar 2027.",
-      "hentet": "2026-12-07T23:25:19+01:00",
+      "hentet": "2026-12-15T07:00:40+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -50,5 +72,5 @@
       "id": "9c040c5439f5"
     }
   ],
-  "sist_ok": "2026-12-07T23:25:19+01:00"
+  "sist_ok": "2026-12-15T07:00:40+01:00"
 }

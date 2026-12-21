@@ -1,9 +1,32 @@
 {
   "kilde": "Statsforvalteren i Innlandet",
   "status": "ok",
-  "hentet": "2026-12-15T07:04:09+01:00",
-  "antall": 0,
-  "sekunder": 2.7,
-  "horinger": [],
-  "sist_ok": "2026-12-15T07:04:09+01:00"
+  "hentet": "2026-12-21T19:36:27+01:00",
+  "antall": 1,
+  "sekunder": 3.3,
+  "horinger": [
+    {
+      "kilde": "Statsforvalteren i Innlandet",
+      "kategori": "Regionale ledd",
+      "prioritet": 1,
+      "instans": "Statsforvalteren i Innlandet",
+      "tittel": "Oppstart av verneprosess - Frivillig vern av skog - Fem områder",
+      "lenke": "https://www.statsforvalteren.no/nb/innlandet/horinger/2027/02/oppstart-av-verneprosess---frivillig-vern-av-skog---fem-omrader/",
+      "frist": "2027-02-05",
+      "frist_tekst": "Høringsfrist: 5. februar 2027 kl. 23:59",
+      "frist_maned": "",
+      "publisert": null,
+      "ingress": "Områdene ligger i Sel, Sør-Fron, Lillehammer og Våler kommuner.",
+      "hentet": "2026-12-21T19:36:27+01:00",
+      "niva": "Statsforvalteren",
+      "horingsparter": [],
+      "horingsparter_merknad": "Ikke oppgitt",
+      "horingsparter_lenke": "",
+      "saksfelt": [],
+      "detalj_versjon": 4,
+      "detaljtekst": "Høring Landbruk for kommunen Natur og friluftsliv Natur og miljø ... Oppstart av verneprosess - Frivillig vern av skog - Fem områder Publisert i dag kl. 10:54 Områdene ligger i Sel, Sør-Fron, Lillehammer og Våler kommuner. Praktlav og elfenbenslav fra utvidelsen av Koloberget naturreservat. Foto: Alexandra Abrahamson Høringsfrist 5. februar 2027 kl. 23:59 Send innspill I samsvar med naturmangfoldloven § 42 varsler Statsforvalteren oppstart av verneprosess for områder som er tilbudt gjennom ordningen for frivillig vern av skog. Oppstarten gjelder følgende: Utvidelse av Koloberget naturreservat i Sel kommune, ca. 865 dekar Steberglykkjeberget og Forråbakkan i Sør-Fron kommune, ca. 119 dekar (utvidelse av areal meldt til oppstart tidligere i år) Rukkjølen og Turtdalshøgda i Lillehammer kommune, ca. 1502 dekar Fliflet i Lillehammer kommune, ca. 95 dekar Gjerdtjerna i Våler kommune, ca. 995 dekar Dette utgjør totalt ca. 3576 dekar nytt verneareal. Hensikten med oppstartsmeldingen er å innhente synspunkter før det lages et konkret verneforslag som sendes på høring senere. Innspill sendes med e-post til sfinpost@statsforvalteren.no, eller med brev til Statsforvalteren i Innlandet, Postboks 987, 2604 Lillehammer. Oppstarten vil også bli kunngjort i lokalpressen. Frist for å avgi uttalelse er 5. februar 2027. Kontakt oss Kontakt oss gjerne for mer informasjon. Alexandra Abrahamson seniorrådgiver, Statsforvalteren i Innlandet 61 26 60 63 Harald Klæbo seniorrådgiver, Statsforvalteren i Innlandet 61 26 60 56 Thomas Olstad seniorrådgiver, Statsforvalteren i Innlandet 62 55 11 81 Innhold på siden Dokumenter Brev om oppstart desember 2026.pdf Koloberget_utv_A4_S_oppstart.pdf Steberglykkjeberget_og_Forråbakkan_A4_L_oppstart_utv..pdf Rukkjølen_og_Turtdalshøgda_A4_S_oppstart.pdf Fliflet_A4_S_oppstart.pdf Gjerdtjerna_A4_S_oppstart.pdf",
+      "id": "6b9673694292"
+    }
+  ],
+  "sist_ok": "2026-12-21T19:36:27+01:00"
 }

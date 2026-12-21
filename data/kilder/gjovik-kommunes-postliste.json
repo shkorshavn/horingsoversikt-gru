@@ -1,10 +1,64 @@
 {
   "kilde": "Gjøvik kommunes postliste",
   "status": "ok",
-  "hentet": "2026-12-15T07:04:12+01:00",
-  "antall": 5,
-  "sekunder": 13.4,
+  "hentet": "2026-12-21T19:36:30+01:00",
+  "antall": 9,
+  "sekunder": 12.3,
   "journalposter": [
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021603973!Ekl8ls",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/103452",
+      "dato": "2026-12-16",
+      "tittel": "Høring av Nasjonal faglig retningslinje for forebygging, utredning og behandling av overvekt og fedme hos barn og unge",
+      "avsender": "Helsedirektoratet",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2020004714!6yrmUX/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021603973!Ekl8ls"
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021603311!QnsMWi",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/102790",
+      "dato": "2026-12-15",
+      "tittel": "Høring av forslag om endringer i integreringsloven mv. - regulering av sekundærflytting",
+      "avsender": "Arbeids- Og Inkluderingsdepartementet",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2019005498!iVa86v/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021603311!QnsMWi"
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021603298!jpgfmf",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/102777",
+      "dato": "2026-12-15",
+      "tittel": "Høring av forslag til endring av forskrift om justering av karbonpris ved innføring av varer til EØS (CBAM-forskriften)",
+      "avsender": "Miljødirektoratet",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021067890!BbAx2h/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021603298!jpgfmf"
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021602245!IBNyEx",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/101724",
+      "dato": "2026-12-10",
+      "tittel": "Høring – Forslag til endringer i straffeprosessloven og straffeloven mv. (styrking av avdøde barns rettssikkerhet)",
+      "avsender": "Justis- Og Beredskapsdepartementet",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021066477!9WaMUc/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021602245!IBNyEx"
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021602186!99ovPD",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/101665",
+      "dato": "2026-12-10",
+      "tittel": "Ber om innspill til overvåking av vann og vassdrag i Innlandet fylke 2027",
+      "avsender": "Statsforvalteren I Innlandet",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021050457!DC9sR2/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021602186!99ovPD"
+    },
+    {
+      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021602157!OSHYg1",
+      "kommune": "Gjøvik",
+      "dokument_id": "2026/101636",
+      "dato": "2026-12-10",
+      "tittel": "Østby Terrasse - Høring av vegnavn",
+      "avsender": "Gjøvik kommune",
+      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021078925!mlB2fQ/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021602157!OSHYg1"
+    },
     {
       "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021594579!ldA5f0",
       "kommune": "Gjøvik",
@@ -31,25 +85,7 @@
       "tittel": "Høring - Forslag til ny forskrift om overtredelsesgebyr",
       "avsender": "Miljødirektoratet",
       "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2017010154!rTZAWt/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021601040!EELvua"
-    },
-    {
-      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021600246!RlDYFD",
-      "kommune": "Gjøvik",
-      "dokument_id": "2026/99725",
-      "dato": "2026-12-03",
-      "tittel": "Høringsbrev - Forslag til endringer i gjødselbrukforskriften - Fosforbalansegjødsling",
-      "avsender": "Landbruks- Og Matdepartementet",
-      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021041947!l4EE8Q/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021600246!RlDYFD"
-    },
-    {
-      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021599775!E1K0e6",
-      "kommune": "Gjøvik",
-      "dokument_id": "2026/99254",
-      "dato": "2026-12-02",
-      "tittel": "Endring i offentlig høring – indeksregulering av kontrollsanksjoner, parkeringsforskriften § 36",
-      "avsender": "Statens vegvesen",
-      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2017009930!canK4i/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021599775!E1K0e6"
     }
   ],
-  "sist_ok": "2026-12-15T07:04:12+01:00"
+  "sist_ok": "2026-12-21T19:36:30+01:00"
 }

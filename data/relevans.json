@@ -1,23 +1,7 @@
 {
-  "generert": "2026-12-15T07:05:57+01:00",
+  "generert": "2026-12-21T19:39:02+01:00",
   "modell": "claude-sonnet-5-5",
   "relevans": {
-    "00fe173a1b01": {
-      "versjon": 1,
-      "sjekksum": "87cdc5fa18773e10",
-      "relevant": false,
-      "hvorfor": "Gjelder bare 10 prosent høyere gebyrer for Norsk akkrediterings tjenester, en smal teknisk sak.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:02:47+01:00"
-    },
-    "048a957ae914": {
-      "versjon": 1,
-      "sjekksum": "079ae9a312d7bf70",
-      "relevant": false,
-      "hvorfor": "Gjelder bare regulering av sølv i pulverform i kosmetikk, en smal teknisk produktregel.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-08T22:18:36+01:00"
-    },
     "065cebabc1f5": {
       "versjon": 1,
       "sjekksum": "e5ea61839525643d",
@@ -50,6 +34,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-15T07:05:49+01:00"
     },
+    "11f981e9e768": {
+      "versjon": 1,
+      "sjekksum": "ca6dc24d83b9dfd5",
+      "relevant": true,
+      "hvorfor": "Endringer i byggteknisk forskrift om ventilasjon, lys og utsyn gjelder alle kommuner og kan påvirke byggesaksbehandling, boligbygging og byggenæringen i regionen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:38:55+01:00"
+    },
     "1201a6580a53": {
       "versjon": 1,
       "sjekksum": "209e9787d59a1e74",
@@ -57,14 +49,6 @@
       "hvorfor": "Nasjonale regler for samordning av offentlig tjenestepensjon med folketrygdens etterlatteytelser kan berøre offentlig ansatte og pensjonister, også i kommunene.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:15:07+01:00"
-    },
-    "146a716873d9": {
-      "versjon": 1,
-      "sjekksum": "1bce9946bcab866a",
-      "relevant": false,
-      "hvorfor": "Gjelder bare regionale ruteflyginger (FOT-ruter) i Nord-Norge.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:04:55+01:00"
     },
     "16001cccdbe5": {
       "versjon": 1,
@@ -106,13 +90,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:15:38+01:00"
     },
-    "1ff7317cae1d": {
+    "2082efdf787d": {
       "versjon": 1,
-      "sjekksum": "fb80c922435db666",
+      "sjekksum": "d0ebd4c6f7e2f45e",
       "relevant": true,
-      "hvorfor": "Nasjonale endringer i bruksforskriften om fornyelse av personlige kjennemerker gjelder alle kjøretøyeiere, også innbyggere og bedrifter i regionen, når de første rettighetene utløper i juni 2027.",
+      "hvorfor": "Nasjonale regler om begrensning av langkjedete perfluorkarboksylsyrer i produkter gjelder alle kommuner og næringsliv, men Miljødirektoratet venter ikke vesentlige konsekvenser.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:05:26+01:00"
+      "laget": "2026-12-21T19:38:44+01:00"
     },
     "23273b49f6e3": {
       "versjon": 1,
@@ -124,11 +108,11 @@
     },
     "26201343322c": {
       "versjon": 1,
-      "sjekksum": "462777afe2c10379",
+      "sjekksum": "e10c7f31238319ff",
       "relevant": false,
-      "hvorfor": "Gjelder bare to småkraftverk og vannuttak i Lurøy kommune i Nordland.",
+      "hvorfor": "Gjelder bare en lokal konsesjonssøknad om småkraft og vannuttak i Lurøy kommune i Nordland.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-16T20:17:34+01:00"
+      "laget": "2026-12-21T19:38:49+01:00"
     },
     "2914c81e932e": {
       "versjon": 1,
@@ -137,14 +121,6 @@
       "hvorfor": "Gjelder evaluering av etterretningstjenesteloven, som ikke berører kommunene, innbyggerne eller næringslivet i regionen merkbart.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:04:37+01:00"
-    },
-    "2bf569067edd": {
-      "versjon": 1,
-      "sjekksum": "14abf51e7f761889",
-      "relevant": false,
-      "hvorfor": "Gjelder tilskudd til sysselsetting av sjøfolk, en maritim næring som knapt finnes i regionen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-08T22:15:46+01:00"
     },
     "2c7946d2ac46": {
       "versjon": 1,
@@ -161,14 +137,6 @@
       "hvorfor": "Detaljregulering av gang- og sykkelveg langs fv. 2538 mellom Kalrasten i Biri og Furuodden på Biristrand, i Gjøvik kommune, med innspillsfrist 20. januar 2027.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-23T21:54:12+01:00"
-    },
-    "31cf4071e6d1": {
-      "versjon": 1,
-      "sjekksum": "583fa88f5f0b6897",
-      "relevant": true,
-      "hvorfor": "Nytt automatiseringstilbud med både fagbrev og studiekompetanse ved Raufoss vgs. gir elever og teknologi- og industribedrifter i regionen nye muligheter for kompetanse og rekruttering.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-16T20:17:47+01:00"
     },
     "36f603a45c8b": {
       "versjon": 1,
@@ -234,6 +202,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:15:20+01:00"
     },
+    "46bd5181827b": {
+      "versjon": 1,
+      "sjekksum": "b71517a09e18e470",
+      "relevant": false,
+      "hvorfor": "Gjelder bare privatimport av e-sigaretter som legemidler, uten merkbar betydning for kommunene eller næringslivet.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:38:52+01:00"
+    },
     "47d14e255c6a": {
       "versjon": 1,
       "sjekksum": "8ef6f9fbdd8310ff",
@@ -265,6 +241,14 @@
       "hvorfor": "Gjelder bare et planlagt kjernekraftverk i Helsinki, Finland, uten omtalt påvirkning på Norge.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:33+01:00"
+    },
+    "543a3976c2fe": {
+      "versjon": 1,
+      "sjekksum": "4d2838fe249e7ec4",
+      "relevant": false,
+      "hvorfor": "Gjelder lokal kryssløsning på rv. 7 ved Nesbyen i Buskerud, utenfor Gjøvikregionen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:38:32+01:00"
     },
     "54abb171e5c1": {
       "versjon": 1,
@@ -378,6 +362,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:14:51+01:00"
     },
+    "6b9673694292": {
+      "versjon": 1,
+      "sjekksum": "f1546675e9735b50",
+      "relevant": false,
+      "hvorfor": "Gjelder verneprosess for skogområder i Sel, Sør-Fron, Lillehammer og Våler, ikke regionens kommuner.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:39:01+01:00"
+    },
     "6c1755983b2a": {
       "versjon": 1,
       "sjekksum": "8a08c4d11a2ae409",
@@ -394,6 +386,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:41+01:00"
     },
+    "712a89c8ad7a": {
+      "versjon": 1,
+      "sjekksum": "3102640bbf20bb73",
+      "relevant": true,
+      "hvorfor": "Nasjonalt unntak i helligdagsfreden for kinoforestillinger, som kan påvirke kinodrift og kulturtilbud for innbyggerne i kommunene.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:38:30+01:00"
+    },
     "759cb8d28267": {
       "versjon": 1,
       "sjekksum": "44817c9e62b1a9a9",
@@ -401,6 +401,14 @@
       "hvorfor": "Endrer listen over aktive stoffer i plantevernmidler, noe som kan påvirke landbruket i regionen og vannforvaltning, drikkevann og avrenning til vassdrag.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:45+01:00"
+    },
+    "78dc98a1a2bf": {
+      "versjon": 1,
+      "sjekksum": "b74fb8f8723643ea",
+      "relevant": true,
+      "hvorfor": "Endringer i byggteknisk forskrift om dokumentasjon av krav berører kommunenes byggesaksbehandling og byggeprosjekter i regionen, og skal gjøre boligbygging raskere og rimeligere.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:38:54+01:00"
     },
     "78e08ca893ae": {
       "versjon": 1,
@@ -530,14 +538,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:05:14+01:00"
     },
-    "9a943b850df9": {
-      "versjon": 1,
-      "sjekksum": "f84f175cec5ca308",
-      "relevant": true,
-      "hvorfor": "Endrer behandlingsansvaret i arbeids- og velferdsforvaltningen, noe som kan påvirke kommunenes ansvar og oppgaver knyttet til de lokale NAV-kontorene.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-12-07T23:30:21+01:00"
-    },
     "9c040c5439f5": {
       "versjon": 1,
       "sjekksum": "879ead46a16b454a",
@@ -570,6 +570,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:14:58+01:00"
     },
+    "a12afe624b65": {
+      "versjon": 1,
+      "sjekksum": "2432033565905cd2",
+      "relevant": false,
+      "hvorfor": "Gjelder bare utbedring av fv. 2222 mellom Telneset og Tolga stasjon i Tynset og Tolga.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:38:57+01:00"
+    },
     "a3d2a3efe7bb": {
       "versjon": 1,
       "sjekksum": "f6912f4bedfe4cca",
@@ -585,14 +593,6 @@
       "hvorfor": "Legespesialiseringen skal innrettes mot behov i kommunal helse- og omsorgstjeneste, noe som kan påvirke legetilgang og kompetanse i kommunene, særlig for eldre pasienter.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:06:47+01:00"
-    },
-    "a9dfa91fa88a": {
-      "versjon": 1,
-      "sjekksum": "465b4ed7b0b70655",
-      "relevant": true,
-      "hvorfor": "Nasjonale regler for landtransport av farlig gods gjelder hele landet og kan påvirke transportnæringen og industribedrifter i regionen, samt kommunale brann- og beredskapsoppgaver.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:06:38+01:00"
     },
     "aa54e1fd6f5a": {
       "versjon": 1,
@@ -746,6 +746,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:15:30+01:00"
     },
+    "c91dd271b759": {
+      "versjon": 1,
+      "sjekksum": "c5066dad6e6cda26",
+      "relevant": true,
+      "hvorfor": "Retningslinjen om utredning og behandling av overvekt hos barn og unge angår kommunenes helsestasjons- og skolehelsetjeneste, og alle landets kommuner er direkte invitert til å svare.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:38:51+01:00"
+    },
     "ca983dee207f": {
       "versjon": 1,
       "sjekksum": "6e81596ef2194cb2",
@@ -777,6 +785,14 @@
       "hvorfor": "Gjelder én søknad om skipsgjenvinning ved et anlegg i Rogaland, med utslipp til sjø.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T23:30:32+01:00"
+    },
+    "d2f1142199b3": {
+      "versjon": 1,
+      "sjekksum": "05e81640f3ea647c",
+      "relevant": true,
+      "hvorfor": "Nasjonale kjemikalieregler om MCCP, med grenseverdi og unntak, kan berøre industribedrifter som produserer eller bruker produkter med stoffet.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:38:37+01:00"
     },
     "d330731bf81b": {
       "versjon": 1,
@@ -817,14 +833,6 @@
       "hvorfor": "Ny familievernforskrift og endringer i familievernkontorloven gjelder meklingsordningen og familievernets tilbud, som berører innbyggerne i regionen og kommunenes samarbeid med familievernet.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-14T16:57:23+01:00"
-    },
-    "e0e07178a985": {
-      "versjon": 1,
-      "sjekksum": "fdbd2d3c3381024f",
-      "relevant": false,
-      "hvorfor": "Gjelder utslippstillatelsen for én papirfabrikk i Trøndelag, uten kobling til regionen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-23T21:54:14+01:00"
     },
     "e1dc089d01a2": {
       "versjon": 1,
@@ -873,6 +881,14 @@
       "hvorfor": "Nasjonal datasenterstrategi kan påvirke kraftforsyning, arealplanlegging og næringsutvikling i kommunene, og regionen har teknologibedrifter og arbeider med energi og næringsutvikling.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T22:05:57+01:00"
+    },
+    "ef1e20d8e42f": {
+      "versjon": 1,
+      "sjekksum": "2e0ae46a665aa586",
+      "relevant": false,
+      "hvorfor": "Gjelder en svensk anleggsplan for kjernekraftverk i Studsvik, Nyköping, uten omtalte virkninger for Innlandet.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:38:45+01:00"
     },
     "f10c43ef3fc5": {
       "versjon": 1,
@@ -945,14 +961,6 @@
       "hvorfor": "Nasjonal endring i byggteknisk forskrift (TEK17) om utbygging i skredfarlige områder, som påvirker kommunenes byggesaksbehandling, arealplanlegging og beredskapskrav.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-23T21:54:30+01:00"
-    },
-    "fc4f94afee75": {
-      "versjon": 1,
-      "sjekksum": "ca1713fa0d45c90d",
-      "relevant": false,
-      "hvorfor": "Gjelder bare beboerrabatt på flyruter i Lofoten og Vesterålen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-08T22:15:42+01:00"
     }
   }
 }

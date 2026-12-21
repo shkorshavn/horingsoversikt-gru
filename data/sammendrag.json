@@ -1,21 +1,7 @@
 {
-  "generert": "2026-12-15T07:05:35+01:00",
+  "generert": "2026-12-21T19:38:27+01:00",
   "modell": "claude-sonnet-5-5",
   "sammendrag": {
-    "00fe173a1b01": {
-      "versjon": 3,
-      "sjekksum": "023e48e847deed5b",
-      "tekst": "Forslag om å øke alle gebyrsatsene i forskriften om gebyrer for Norsk akkrediterings tjenester med 10 prosent fra dagens nivå. Endringen skal gjøre akkrediteringstjenestene mer selvfinansierende gjennom gebyrer.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-02T20:13:25+01:00"
-    },
-    "048a957ae914": {
-      "versjon": 3,
-      "sjekksum": "460e6053bcebbcae",
-      "tekst": "Det foreslås endringer i kosmetikkforskriften om reguleringen av sølv i pulverform til bruk i kosmetikk og kroppspleieprodukter.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-08T22:18:18+01:00"
-    },
     "065cebabc1f5": {
       "versjon": 3,
       "sjekksum": "205919fcfd25b0c5",
@@ -44,19 +30,19 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-15T07:05:24+01:00"
     },
+    "11f981e9e768": {
+      "versjon": 3,
+      "sjekksum": "d44247ecf170edb5",
+      "tekst": "Forslag om endringer og presiseringer i byggteknisk forskrift kapittel 13 om inneklima og helse, nærmere bestemt kravene til ventilasjon i boligbygning (§ 13-2), lys (§ 13-7) og utsyn (§ 13-8). Forslaget innebærer forenklinger og lempelser for å gjøre boligbygging mer fleksibel, raskere og rimeligere.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:38:23+01:00"
+    },
     "1201a6580a53": {
       "versjon": 3,
       "sjekksum": "fa15e3f381c40cd6",
       "tekst": "Forslag om å fullføre tilpasningene i samordningsregelverket etter etterlattereformen i folketrygden. Det gjelder samordning av offentlig tjenestepensjon med alderspensjon med gjenlevendefordel eller -tillegg, og med omstillingsstønad, og endringer i lovene for enkelte pensjonsordninger.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:14:11+01:00"
-    },
-    "146a716873d9": {
-      "versjon": 3,
-      "sjekksum": "04f3effa475ee218",
-      "tekst": "En transportfaglig utredning om FOT-rutene i Nord-Norge vurderer ruteføring, kapasitet, frekvens, korrespondanser og andre krav til flytilbudet. Den skal sammen med innspillene danne grunnlag for konkurransen om rutene i avtaleperioden fra 1. november 2028.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:29:16+01:00"
     },
     "16001cccdbe5": {
       "versjon": 3,
@@ -79,13 +65,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:07+01:00"
     },
-    "1dc97a2c20ed": {
-      "versjon": 3,
-      "sjekksum": "c8717441bf39341d",
-      "tekst": "Forslag om at Norge skal bli det sjette landet i Europas nye retursamarbeid.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-12-07T23:29:35+01:00"
-    },
     "1fadc79e7d84": {
       "versjon": 3,
       "sjekksum": "3e77b18e15adf0db",
@@ -100,12 +79,19 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-08T22:15:23+01:00"
     },
-    "1ff7317cae1d": {
+    "2082efdf787d": {
       "versjon": 3,
-      "sjekksum": "aa68d89b577c0df6",
-      "tekst": "Det foreslås endringer i forskrift om bruk av kjøretøy (bruksforskriften) for å håndtere at mange vil fornye rettigheter til personlige kjennemerker. Rettighetene gjelder i ti år, og de første utløper i juni 2027.",
+      "sjekksum": "8b03295c565208be",
+      "tekst": "Gjennomføring av EU-forordning 2026/1972 i produktforskriften kapittel 4: langkjedete perfluorkarboksylsyrer (C9–C21 PFCA), deres salter og beslektede forbindelser skal oppføres i vedlegg I til POPs-forordningen. Forslaget fastsetter grenseverdier for utilsiktede sporforurensninger og enkelte særskilte unntak.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:30:09+01:00"
+      "laget": "2026-12-21T19:38:04+01:00"
+    },
+    "212804ac50ba": {
+      "versjon": 3,
+      "sjekksum": "61be7018681e5887",
+      "tekst": "Representantforslag om å redde Amandaprisen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:37:39+01:00"
     },
     "23273b49f6e3": {
       "versjon": 3,
@@ -116,10 +102,10 @@
     },
     "26201343322c": {
       "versjon": 3,
-      "sjekksum": "4c5e757a9d55437b",
-      "tekst": "Stokkvågen Utvikling AS søker om å bygge Stordalen og Hundåga kraftverk i Lurøy, med regulering av Stordalsvatnet og Hundågsvatnet. Det søkes også om vannuttak til settefiskanlegg og drikkevann, og om tilhørende nett og vannledning.",
+      "sjekksum": "84cc3b9a0a04ea69",
+      "tekst": "Søknad om å bygge og drive Stordalselva og Hundåga kraftverk i Lurøy, med regulering av to vann og overføring av vann mellom dem. Det søkes også om vannuttak til settefiskanlegg og drikkevann, samt nettilknytning.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-16T20:16:54+01:00"
+      "laget": "2026-12-21T19:38:08+01:00"
     },
     "2914c81e932e": {
       "versjon": 3,
@@ -135,13 +121,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:25:28+01:00"
     },
-    "2bf569067edd": {
-      "versjon": 3,
-      "sjekksum": "9f65c586a34fbe00",
-      "tekst": "",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-08T22:15:33+01:00"
-    },
     "2c7946d2ac46": {
       "versjon": 3,
       "sjekksum": "3bdce2001e9a40ec",
@@ -155,20 +134,6 @@
       "tekst": "Forslag til detaljregulering for gang- og sykkelløsning langs fv. 2538 mellom Kalrasten og Furuodden. Sørlige strekning (ca. 6 km, til Rogne) foreslås som gruset turveg, nordlige (700 m, Fegring–Furuodden) som standard gang- og sykkelveg.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-23T21:53:44+01:00"
-    },
-    "31cf4071e6d1": {
-      "versjon": 3,
-      "sjekksum": "3322ca109c4d3fb7",
-      "tekst": "Lokal forskrift om fleksibilitet i fag- og timefordelingen for et nytt automatiseringstilbud ved Raufoss videregående skole, som gir både yrkes- og studiekompetanse. Opplæringen varer 4,5 år, med 3 år i skole og 1,5 år i bedrift, og gir fagbrev.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-16T20:17:04+01:00"
-    },
-    "32119efa860b": {
-      "versjon": 3,
-      "sjekksum": "a7b16dc06c568570",
-      "tekst": "Representantforslag om å bygge 30 000 boliger for førstegangsetablerere.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-12-07T23:29:30+01:00"
     },
     "36f603a45c8b": {
       "versjon": 3,
@@ -198,6 +163,20 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:16:49+01:00"
     },
+    "39bf2e719488": {
+      "versjon": 3,
+      "sjekksum": "1415a37cd3c26a63",
+      "tekst": "",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:37:58+01:00"
+    },
+    "3a8c80317a32": {
+      "versjon": 3,
+      "sjekksum": "07e6b98554e82c9d",
+      "tekst": "To representantforslag i Stortinget går ut på at staten skal bidra i et spleiselag med kommunene for å sikre nitrogenrensing av norsk avløpsvann. Forslagene skal også redusere husholdningenes gebyrer ved investeringer i nye renseanlegg.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:37:45+01:00"
+    },
     "3eb64f285a16": {
       "versjon": 3,
       "sjekksum": "f8864bc584dc0a68",
@@ -226,6 +205,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:14:20+01:00"
     },
+    "46bd5181827b": {
+      "versjon": 3,
+      "sjekksum": "e80e1ee00cc4e42c",
+      "tekst": "Forslag om å oppheve unntaket i legemiddelregelverket som gjør det mulig å privatimportere e-sigaretter som legemidler uten norsk markedsføringstillatelse. E-sigaretter vil da følge de samme reglene for privatimport som andre legemidler.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:38:19+01:00"
+    },
     "47d14e255c6a": {
       "versjon": 3,
       "sjekksum": "eb5f3c24cd5486ac",
@@ -247,12 +233,26 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-09T20:30:15+01:00"
     },
+    "539a1a8e319e": {
+      "versjon": 3,
+      "sjekksum": "feb33a3bf7a9aea5",
+      "tekst": "Forslag om å oppheve aldersgrensen for kjøreseddel. Det er et representantforslag til Stortinget.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:37:12+01:00"
+    },
     "53e69422fe56": {
       "versjon": 3,
       "sjekksum": "bbfc9053d2564a57",
       "tekst": "Innspill til utredningsprogrammet for konsekvensutredningen av et planlagt SMR-basert kjernekraftverk i Helsinki, Finland, som skal dekke framtidige behov for fjernvarme og eventuelt elektrisitet. Tre alternative lokaliseringer vurderes, og anlegget får minst 60 års levetid.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:16:52+01:00"
+    },
+    "543a3976c2fe": {
+      "versjon": 3,
+      "sjekksum": "b00b4649bb2408b5",
+      "tekst": "Forslag til detaljreguleringsplan flytter krysset mellom rv. 7 og fv. 2910 (Rukkedalsvegen) om lag 150 meter sørover, med nytt T-kryss og ny veiforbindelse til Stasjonsvegen (fv. 2908). Dagens kryss fjernes, og omleggingen trengs for flomsikringen på Nesflata.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:38:00+01:00"
     },
     "54abb171e5c1": {
       "versjon": 3,
@@ -274,6 +274,13 @@
       "tekst": "Utvidet virkeområde for §10-forskriften, slik at reglene erstatter individuell saksbehandling for flere typer transaksjoner. Det foreslås også endringer i reglene om vilkårsbundet betaling, effektiv dato og samtykkeår, og klarere plikter til å gi opplysninger og sende inn dokumentasjon ved overdragelser.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:28:31+01:00"
+    },
+    "56fc3d605047": {
+      "versjon": 3,
+      "sjekksum": "75c6a285f4c39506",
+      "tekst": "To representantforslag tar opp strengere regulering av kosmetiske inngrep og injeksjoner, og bedre kontroll og regulering av kosmetiske klinikker.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:37:31+01:00"
     },
     "588965601ea6": {
       "versjon": 3,
@@ -326,10 +333,10 @@
     },
     "641860bca66e": {
       "versjon": 3,
-      "sjekksum": "809c1ccafc23f254",
-      "tekst": "Representantforslag om å bekjempe vold og trusler i norsk skole.",
+      "sjekksum": "8e7a33534dccc184",
+      "tekst": "",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-12-15T07:05:10+01:00"
+      "laget": "2026-12-21T19:37:09+01:00"
     },
     "657d50d25f90": {
       "versjon": 3,
@@ -373,6 +380,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:13:56+01:00"
     },
+    "6b9673694292": {
+      "versjon": 3,
+      "sjekksum": "c85294ff7c7d9cfe",
+      "tekst": "Oppstart av verneprosess for fem skogområder i Sel, Sør-Fron, Lillehammer og Våler, som grunneiere har tilbudt til frivillig vern. Til sammen gjelder det ca. 3576 dekar nytt verneareal, og innspill skal brukes før et konkret verneforslag lages.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:38:27+01:00"
+    },
     "6c1755983b2a": {
       "versjon": 3,
       "sjekksum": "25e241b6066c27e7",
@@ -387,12 +401,26 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:27:57+01:00"
     },
+    "712a89c8ad7a": {
+      "versjon": 3,
+      "sjekksum": "10a3cf8b7db6bcd3",
+      "tekst": "Endringer i lov om helligdager og helligdagsfred som gjelder unntak for kinoforestillinger.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:37:42+01:00"
+    },
     "759cb8d28267": {
       "versjon": 3,
       "sjekksum": "1484f6b51f65937f",
       "tekst": "Forslag om å innlemme tre forordninger i forskrift om plantevernmidler, blant annet ved å oppdatere listen over godkjente aktive stoffer etter avgjørelser om regodkjenning og administrative forlengelser. Høringen gjelder også utvidet bruk av et basisstoff.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:03+01:00"
+    },
+    "78dc98a1a2bf": {
+      "versjon": 3,
+      "sjekksum": "2d5f8b995b0c6a95",
+      "tekst": "Forslag om mindre endringer og presiseringer i byggteknisk forskrift kapittel 2 om dokumentasjon for oppfyllelse av krav (§§ 2-1, 2-2 og 2-3), og en ny definisjon i § 1-3. Forslaget skal gi tydeligere struktur og synliggjøre muligheten for dokumentasjon ved analyse, uten nye krav.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:38:21+01:00"
     },
     "78e08ca893ae": {
       "versjon": 3,
@@ -520,13 +548,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:29:56+01:00"
     },
-    "9a943b850df9": {
-      "versjon": 3,
-      "sjekksum": "03d787c1e5ae3bd4",
-      "tekst": "",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-12-07T23:29:39+01:00"
-    },
     "9af8b4616600": {
       "versjon": 3,
       "sjekksum": "3336afa061ffa724",
@@ -562,19 +583,19 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:14:03+01:00"
     },
+    "a12afe624b65": {
+      "versjon": 3,
+      "sjekksum": "86119822a2777c80",
+      "tekst": "Reguleringsplanen legger til rette for utbedring, forsterkning og breddeutvidelse av deler av fv. 2222 mellom Telneset og Tolga stasjon. Den åpner også for gang- og sykkelveg fra Storbekken til Tolga stasjon og senere utskifting av brua over Vesle-Tela.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:38:25+01:00"
+    },
     "a2e8e5df29a1": {
       "versjon": 3,
       "sjekksum": "2fc0c178d6295fa3",
       "tekst": "",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-15T07:04:51+01:00"
-    },
-    "a359572c3cea": {
-      "versjon": 3,
-      "sjekksum": "731910ce7be51e95",
-      "tekst": "To representantforslag om at staten skal bidra i et spleiselag med kommunene. Det første skal sikre nitrogenrensing av norsk avløpsvann, det andre skal redusere husholdningenes gebyrer ved investeringer i nye renseanlegg.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-30T22:58:56+01:00"
     },
     "a3d2a3efe7bb": {
       "versjon": 3,
@@ -590,12 +611,12 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:30:53+01:00"
     },
-    "a9dfa91fa88a": {
+    "a844aefc8fad": {
       "versjon": 3,
-      "sjekksum": "6f91bcfa97efbcf4",
-      "tekst": "Endringene som skal inngå i 2027-utgavene av ADR og RID, og endringer i §§ 2 og 3 i landtransportforskriften. Den dynamiske henvisningen til ADR og RID foreslås erstattet med en statisk henvisning til 2027-utgavene, for å gjøre det tydelig hvilken utgave som gjelder.",
+      "sjekksum": "54ae5707bb322701",
+      "tekst": "Representantforslag om å sikre at integrering fører til arbeid, og ikke til stønadsavhengighet.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-02T20:08:47+01:00"
+      "laget": "2026-12-21T19:37:51+01:00"
     },
     "aa54e1fd6f5a": {
       "versjon": 3,
@@ -666,6 +687,13 @@
       "tekst": "Ny forskrift om opprinnelsesgarantier skal erstatte dagens forskrift og utvide ordningen, slik at det også kan utstedes garantier for biogass, fornybar gass av ikke-biologisk opprinnelse, og fornybar varme og kjøling, i tillegg til elektrisitet.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:01:59+01:00"
+    },
+    "b00019094607": {
+      "versjon": 3,
+      "sjekksum": "b6dba70cbc4bbe6e",
+      "tekst": "Representantforslag om et nasjonalt tilsyn av eldreomsorgen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:37:25+01:00"
     },
     "b0a4420c3c1f": {
       "versjon": 3,
@@ -758,6 +786,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-15T07:04:57+01:00"
     },
+    "c91dd271b759": {
+      "versjon": 3,
+      "sjekksum": "900a804f1b88d51c",
+      "tekst": "Utkast til revidert nasjonal faglig retningslinje for utredning og behandling av overvekt og fedme hos barn og unge er til vurdering. Innspill gjelder blant annet om anbefalingene er klare og faglig begrunnet, og tiltak for å innføre dem. Kapittelet om forebygging er ikke med.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:38:17+01:00"
+    },
     "ca983dee207f": {
       "versjon": 3,
       "sjekksum": "e1de34431dcc1b44",
@@ -786,12 +821,26 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T23:29:58+01:00"
     },
+    "d2f1142199b3": {
+      "versjon": 3,
+      "sjekksum": "ab27d9f5b28f4246",
+      "tekst": "Forslag om å gjennomføre EU-forordning 2026/2035 i produktforskriften kapittel 4. Mellomkjedete klorparafiner (MCCP) føres opp i vedlegg I til POPs-forordningen, med grenseverdi for utilsiktede sporforurensninger, tidsbegrensede unntak for bestemte bruksområder og informasjonsplikter.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:38:02+01:00"
+    },
     "d330731bf81b": {
       "versjon": 3,
       "sjekksum": "6c2a63d0ac00e49d",
       "tekst": "Forslag om å innføre generalforsamling i AS Vinmonopolet og avvikle bedriftsforsamlingen og kontrollkomiteen. Pensjonsbestemmelsen for de ansatte endres, og utdaterte bestemmelser og henvisninger i vinmonopolloven oppdateres fordi staten er eneeier.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:14:13+01:00"
+    },
+    "d4473cc9ee71": {
+      "versjon": 3,
+      "sjekksum": "c4bca116586d9e78",
+      "tekst": "",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:37:26+01:00"
     },
     "d65eb5a42ca5": {
       "versjon": 3,
@@ -828,19 +877,19 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-14T16:57:12+01:00"
     },
-    "e0e07178a985": {
-      "versjon": 3,
-      "sjekksum": "8f58fa27b2315023",
-      "tekst": "Ranheim Paper & Board søker om å utsette fristen for nye og strengere utslippsgrenser til vann fra 1. april 2027 til 1. april 2031, og om høyere utslippsgrenser for suspendert stoff. Søknaden gjelder også midlertidig unntak fra kravet i forurensingsforskriften kapittel 36 om at grensene skal følge beste tilgjengelige teknikker.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-23T21:53:45+01:00"
-    },
     "e1dc089d01a2": {
       "versjon": 3,
       "sjekksum": "b13348a709cd1bee",
       "tekst": "Departementet foreslår at de nye videregående fagene statistikk og matematikk for økonomi blir en del av de spesielle opptakskravene til veterinærmedisin og til visse studier innen økonomi og administrasjon i opptaksforskriften.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-14T16:56:59+01:00"
+    },
+    "e3f355eef699": {
+      "versjon": 3,
+      "sjekksum": "d0b6cbcd9ae32d90",
+      "tekst": "Representantforslag om å lovfeste rett til barnehageplass for barn som er født i desember.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:37:15+01:00"
     },
     "e4f7f112e5d1": {
       "versjon": 3,
@@ -877,12 +926,26 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:26:03+01:00"
     },
-    "ec537fe501b2": {
+    "ebd4247aa1df": {
       "versjon": 3,
-      "sjekksum": "ccd1ade21917697a",
-      "tekst": "",
+      "sjekksum": "1a827086b085771d",
+      "tekst": "Forslag om å styrke de praktisk-estetiske fagene, slik at flere elever kan oppleve mestring.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-12-07T23:29:32+01:00"
+      "laget": "2026-12-21T19:37:19+01:00"
+    },
+    "ef1e20d8e42f": {
+      "versjon": 3,
+      "sjekksum": "4da94a6ecefcf046",
+      "tekst": "Forslag til svensk anleggsplan for et nytt kjernekraftverk i Studsvik i Nyköping kommune, som skal gi føringer for bruken av land- og vannområder. Godkjent plan gir ikke tillatelse til å bygge eller drive anlegget.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:38:06+01:00"
+    },
+    "efcedc55912e": {
+      "versjon": 3,
+      "sjekksum": "93e67b8bf42af2c5",
+      "tekst": "Representantforslag om å sikre togpendlerne tog fremfor buss for tog.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-21T19:37:56+01:00"
     },
     "f10c43ef3fc5": {
       "versjon": 3,
@@ -953,13 +1016,6 @@
       "tekst": "Forslag til endringer i TEK17 § 7-4 om utbygging i områder med fare fra overvåkede fjellpartier: kravet om ny arealplan fjernes, beredskapskravet om varslings- og evakueringstider forenkles, og bestemmelsen utvides til områder utsatt for andre sekundærvirkninger enn flodbølger.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-23T21:53:59+01:00"
-    },
-    "fc4f94afee75": {
-      "versjon": 3,
-      "sjekksum": "6ddfc7f23cd81527",
-      "tekst": "Utredning av en pilotordning for beboerrabatt på FOT-ruter i Lofoten og Vesterålen, som kan innføres fra 1. november 2028. Det skal vurderes om ordningen er et egnet tiltak og hvordan den best kan innrettes for å bedre tilgjengeligheten for lokalbefolkningen.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-08T22:15:28+01:00"
     }
   }
 }

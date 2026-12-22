@@ -1,5 +1,5 @@
 {
-  "generert": "2026-12-21T19:38:27+01:00",
+  "generert": "2026-12-22T11:10:33+01:00",
   "modell": "claude-sonnet-5-5",
   "sammendrag": {
     "065cebabc1f5": {
@@ -8,6 +8,13 @@
       "tekst": "Forslag om endringer i reglene om regionale verneombud i utvalgte bransjer, i forskriften om organisering, ledelse og medvirkning og forskriften om administrative ordninger. Ordningen gjelder i dag bygg og anlegg samt overnatting, servering og renhold.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T23:30:14+01:00"
+    },
+    "06fbd0055b10": {
+      "versjon": 3,
+      "sjekksum": "f34ad6fa2d4872bd",
+      "tekst": "Utredningen om bostøttens rolle og formål i bolig- og sosialpolitikken tar for seg om det trengs endringer i bostøtteordningen eller andre virkemidler for lavinntektshusholdninger med belastende boutgifter. Den vurderer også samspillet med inntektssikringssystemet og virkningen på arbeidsinsentiver.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:21+01:00"
     },
     "0b3daa3c732e": {
       "versjon": 3,
@@ -22,6 +29,13 @@
       "tekst": "Rapporten fra ekspertutvalget vurderer om statens forpliktelser overfor den samiske befolkningen blir ivaretatt i spesialisthelsetjenesten. Den anbefaler en nasjonal struktur med nasjonal enhet for samisk helse, samiske helseteam og samiske sykehusprogram.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:27:46+01:00"
+    },
+    "107c9bee8f9c": {
+      "versjon": 3,
+      "sjekksum": "2c9a199cbc52fbc6",
+      "tekst": "Ekspertpanelets rapport med 54 anbefalinger om hvordan behandlingstilbudet i spesialisthelsetjenesten og institusjonsbarnevernet kan videreutvikles for barn med problematisk forhold til rusmidler. Anbefalingene omfatter også samarbeid mellom sektorene og endringer i regelverket.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:09:40+01:00"
     },
     "11c0b8820cde": {
       "versjon": 3,
@@ -109,10 +123,10 @@
     },
     "2914c81e932e": {
       "versjon": 3,
-      "sjekksum": "a2588e053b435628",
-      "tekst": "Rapporten fra utvalget som har evaluert hvordan lov om Etterretningstjenesten fungerer, sendes på høring. Utvalget ble oppnevnt i mars 2025 som oppfølging av et anmodningsvedtak fra Stortinget.",
+      "sjekksum": "05137063add15208",
+      "tekst": "Rapport fra utvalget som har evaluert lov om Etterretningstjenesten, sendes på høring. Utvalget ble oppnevnt i mars 2025 som oppfølging av et anmodningsvedtak i Stortinget og la fram rapporten 15. september 2026.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:28:55+01:00"
+      "laget": "2026-12-22T11:10:32+01:00"
     },
     "2bcea3dfa851": {
       "versjon": 3,
@@ -127,6 +141,20 @@
       "tekst": "Svenske myndigheter foreslår vannforvaltningsplan for Västerhavets vanndistrikt for 2028–2033, med tilhørende tiltaksplan og konsekvensutredning. Distriktet ligger langs store deler av Sveriges sørvestlige kyst og innover i landet.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-30T22:59:08+01:00"
+    },
+    "2cfb23bee0fd": {
+      "versjon": 3,
+      "sjekksum": "cea9f4fcb9b15d3f",
+      "tekst": "Forslag til nye og reviderte nivåbeskrivelser for nivå 5 til 8 i Nasjonalt kvalifikasjonsrammeverk for livslang læring (NKR). Det spørres blant annet om progresjon mellom nivåene, tilpasning til ulike fagområder, overgangsperiode og konsekvenser.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:27+01:00"
+    },
+    "2dd44a8ba059": {
+      "versjon": 3,
+      "sjekksum": "aa715b603e2a8e53",
+      "tekst": "Departementet foreslår to nesten likelydende forskrifter om tilskudd fra Fondet for forskningsavgift på landbruksprodukter og fra FoU-midler over jordbruksavtalen. De regelfester i hovedsak dagens praksis, men innfører en grense for utsettelse av prosjekter og begrenser klageretten.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:09:56+01:00"
     },
     "2f097809139b": {
       "versjon": 3,
@@ -226,6 +254,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:14:34+01:00"
     },
+    "4d25fc124382": {
+      "versjon": 3,
+      "sjekksum": "d99dc1b34a2cba6d",
+      "tekst": "Foreslår endringer i valutaregisterloven slik at Utlendingsdirektoratet og Utlendingsnemnda får egen elektronisk tilgang til valutaregisteret for å kontrollere opplysninger i saker etter utlendingsloven og statsborgerloven. Utlendingsforvaltningen i politiet foreslås å få direktesøk i registeret.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:09:59+01:00"
+    },
     "5088a78cf15d": {
       "versjon": 3,
       "sjekksum": "08517a66906ba993",
@@ -253,6 +288,13 @@
       "tekst": "Forslag til detaljreguleringsplan flytter krysset mellom rv. 7 og fv. 2910 (Rukkedalsvegen) om lag 150 meter sørover, med nytt T-kryss og ny veiforbindelse til Stasjonsvegen (fv. 2908). Dagens kryss fjernes, og omleggingen trengs for flomsikringen på Nesflata.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-21T19:38:00+01:00"
+    },
+    "546cc3296708": {
+      "versjon": 3,
+      "sjekksum": "bd1af2a7d8ed9358",
+      "tekst": "Forslag til ny forskrift som gir rammer for måling og fakturering av varme, kjøling og varmt tappevann. Den stiller krav til energimåling og innfører regler om fakturering og tilgjengeliggjøring av forbruksdata. Forslaget er foreslått å tre i kraft 1. juli 2027.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:09:41+01:00"
     },
     "54abb171e5c1": {
       "versjon": 3,
@@ -324,6 +366,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:28:05+01:00"
     },
+    "5ec29136d9b1": {
+      "versjon": 3,
+      "sjekksum": "b0dd9aa18d47ed2f",
+      "tekst": "Endringer i integreringsloven som skal regulere flytting mellom kommuner (sekundærflytting) for personer med flyktningbakgrunn. To alternative løsninger begrenser adgangen til å flytte så lenge den enkelte ikke er selvforsørget.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:28+01:00"
+    },
     "5f0d1b70b593": {
       "versjon": 3,
       "sjekksum": "c43b513dd1db25c9",
@@ -337,6 +386,13 @@
       "tekst": "",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-21T19:37:09+01:00"
+    },
+    "64b3b9946e9b": {
+      "versjon": 3,
+      "sjekksum": "305546705cb114a4",
+      "tekst": "Endringer i grenseloven, grenseforskriften og politiregisterforskriften for å gjennomføre avtalen med EU om utveksling av passasjeropplysninger (PNR). Det foreslås blant annet nye krav til behandling av PNR-opplysninger i politiregisterforskriften kapittel 60.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:09:38+01:00"
     },
     "657d50d25f90": {
       "versjon": 3,
@@ -373,6 +429,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-30T22:59:10+01:00"
     },
+    "694c3fd18a74": {
+      "versjon": 3,
+      "sjekksum": "9240521e0a1ce629",
+      "tekst": "Nye bestemmelser i havenergilova om kraftforsyningssikkerhet og -beredskap, og krav om kraftrasjonering til havs. Myndighetene får hjemmel til å gi nærmere regler i forskrift, og kapittel 10 om direkte gjennomføring, overtredelsesgebyr og straff endres tilsvarende.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:25+01:00"
+    },
     "6b6af8c378af": {
       "versjon": 3,
       "sjekksum": "870ac7fa6a6a4d81",
@@ -401,12 +464,26 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:27:57+01:00"
     },
+    "6e49d27d3f44": {
+      "versjon": 3,
+      "sjekksum": "dedae1dd7158011d",
+      "tekst": "Endringer i domstolloven, straffeprosessloven og tvisteloven, blant annet forlenget frist i forliksrådet fra tre til seks måneder, hvem som kan samtykke til bevisføring over taushetsbelagte opplysninger, og rettspsykiatrisk sakkyndiges tilgang til helseopplysninger.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:09:47+01:00"
+    },
     "712a89c8ad7a": {
       "versjon": 3,
       "sjekksum": "10a3cf8b7db6bcd3",
       "tekst": "Endringer i lov om helligdager og helligdagsfred som gjelder unntak for kinoforestillinger.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-21T19:37:42+01:00"
+    },
+    "723bc3ee9059": {
+      "versjon": 3,
+      "sjekksum": "033e81b2b85b7025",
+      "tekst": "Forslag til forskrift om nasjonal sikkerhet etter mineralloven. Forskriften skal utfylle § 1-9 i den nye mineralloven, som trådte i kraft 1. juli 2026.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:09:54+01:00"
     },
     "759cb8d28267": {
       "versjon": 3,
@@ -450,6 +527,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-15T07:05:14+01:00"
     },
+    "813b11b395de": {
+      "versjon": 3,
+      "sjekksum": "7d74923cf6df16d4",
+      "tekst": "Endringer i hvilke jurisdiksjoner som er oppført i forskriften om ikke-samarbeidsvillige jurisdiksjoner for skatteformål. Panama og Vietnam flyttes fra vedlegg I til vedlegg II. Grønland, Jordan, Montenegro og Marokko legges til i vedlegg II, og Belize fjernes.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:05+01:00"
+    },
     "81abe04a558c": {
       "versjon": 3,
       "sjekksum": "8fafeb211bf9e95c",
@@ -470,6 +554,13 @@
       "tekst": "Miljødirektoratet foreslås å kunne ilegge overtredelsesgebyr etter faste satser for brudd på flere bestemmelser i motorferdselloven som regnes som mindre alvorlige. Det foreslås tre gebyrsatser.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T23:29:56+01:00"
+    },
+    "852dfbe3513c": {
+      "versjon": 3,
+      "sjekksum": "635f6f315e591fe0",
+      "tekst": "Forslag til ny lov som skal gi norske myndigheter mulighet til å kontrollere utenlandske investeringer i norske foretak og gripe inn når det er nødvendig av hensyn til sikkerhet eller offentlig orden.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:16+01:00"
     },
     "862c6abcda1e": {
       "versjon": 3,
@@ -498,6 +589,13 @@
       "tekst": "Forslag om endringer i utlendingsforskriften kapittel 6 for å motvirke misbruk av arbeidsinnvandringsregelverket og gi raskere saksbehandling. Blant annet skal oppholdstillatelse som faglært og som selvstendig næringsdrivende bli «kan-bestemmelser», og tilbud om arbeid skal bekreftes digitalt.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-02T20:13:37+01:00"
+    },
+    "8c9441882a34": {
+      "versjon": 3,
+      "sjekksum": "218269b3a42ccc8d",
+      "tekst": "Forslag til ny lov om Frivillighetsregisteret og nye forskrifter: til loven, om lovens anvendelse på Svalbard og om grasrotandelen. Forslagene skal forenkle og samordne regelverket for frivillig sektor og tilpasse reglene til ny enhetsregisterlov.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:09:50+01:00"
     },
     "8d5dcd0258a5": {
       "versjon": 3,
@@ -632,13 +730,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-09T20:30:17+01:00"
     },
-    "ab01fdcf2eec": {
-      "versjon": 3,
-      "sjekksum": "fc994331ead63949",
-      "tekst": "Et utvalg foreslår flere tiltak for å rustes fellesskolen for framtiden, slik at den beholder god kvalitet og ivaretar det brede samfunnsoppdraget. Tiltakene skal gi alle elever likeverdige muligheter, uavhengig av kjønn og bakgrunn.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:29:04+01:00"
-    },
     "ab5801614ac2": {
       "versjon": 3,
       "sjekksum": "bdcd1f0949e4fff6",
@@ -673,6 +764,13 @@
       "tekst": "Utvalgets vurderinger og forslag til endringer i det etiske rammeverket for Statens pensjonsfond utland, medregnet relevante deler av den ansvarlige forvaltningen. Utredningen foreslår også endringer i sentralbankloven om unntak fra innsyn etter offentleglova for visse saksdokumenter.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:28:03+01:00"
+    },
+    "ae907c9b385b": {
+      "versjon": 3,
+      "sjekksum": "c73aa087311be36d",
+      "tekst": "Forslag om en uttrykkelig hjemmel for å avkorte eller frafalle godtgjørelsen ved karantene når den nye stillingen, vervet eller næringsvirksomheten er av begrenset omfang. Fristen for ny vurdering av karantenevedtak foreslås utvidet fra fem til åtte dager, og enkelte regler om godtgjørelse presiseres.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:13+01:00"
     },
     "af2e157b59ab": {
       "versjon": 3,
@@ -758,6 +856,20 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-10-27T18:31:23+01:00"
     },
+    "be32510cd0f5": {
+      "versjon": 3,
+      "sjekksum": "18f75925f18c9e5f",
+      "tekst": "Forslag om endringer i over 200 lover, i hovedsak tekniske tilpasninger av henvisninger, for at den nye forvaltningsloven skal kunne settes i kraft. Det foreslås også enkelte justeringer i selve loven, blant annet to nye forskriftshjemler og en endring i omgjøringsreglene.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:03+01:00"
+    },
+    "c106498667ea": {
+      "versjon": 3,
+      "sjekksum": "93c17d6f635671c5",
+      "tekst": "Forslag om å avvikle EØS-registreringsordningen, slik at EØS-borgere som oppholder seg i Norge i mer enn tre måneder ikke lenger skal eller kan registrere seg og få registreringsbevis. Meldeplikten hos utlendingsmyndighetene for arbeidssøkende EØS-borgere og deres familiemedlemmer foreslås også avviklet.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:09:49+01:00"
+    },
     "c2568fbd2d4d": {
       "versjon": 3,
       "sjekksum": "901c55c007dd9899",
@@ -813,6 +925,13 @@
       "tekst": "Forslag om å inkorporere de første artiklene i EUs returforordning i utlendingsloven, oppheve § 90 annet og tredje ledd og utvide § 88 slik at aldersvurdering også kan gjøres når en utlending pålegges utreiseplikt.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-14T16:57:13+01:00"
+    },
+    "d0550be1b012": {
+      "versjon": 3,
+      "sjekksum": "356e33d253174129",
+      "tekst": "Forslaget er at vindkraftverk, med tårn og bakkefundament, skal unntas fra naturskadeforsikringsordningen, slik at naturskader må dekkes av ordinær forsikring. Det foreslås også presiseringer i naturskadeerstatningsloven og i unntaket for antenner.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:01+01:00"
     },
     "d0e47ac26539": {
       "versjon": 3,
@@ -891,6 +1010,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-21T19:37:15+01:00"
     },
+    "e3f4f07702c5": {
+      "versjon": 3,
+      "sjekksum": "194e5888620d0409",
+      "tekst": "Utredningen av operapensjonsordningen for ballettdansere, sangsolister og korsangere ved Den Norske Opera & Ballett vurderer om dagens ordning er hensiktsmessig etter pensjonsreformen, og om den kan erstattes av en ytelse til omstilling. Den anbefaler blant annet nettoordning for alderspensjon fra 67 år.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:11+01:00"
+    },
     "e4f7f112e5d1": {
       "versjon": 3,
       "sjekksum": "99033e49380f2310",
@@ -904,6 +1030,20 @@
       "tekst": "Forslag til pilegrimsstrategi for 2027–2031 skal gi langsiktig retning for fylkeskommunens arbeid med pilegrimsledene i Innlandet og klargjøre ansvar og roller. Strategien har åtte strategiske områder, blant annet infrastruktur, kulturhistorie og reiseliv.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:09+01:00"
+    },
+    "e55faa1766d9": {
+      "versjon": 3,
+      "sjekksum": "c18747bf366fffd1",
+      "tekst": "Utvidelse av hvilke lovbrudd som skal anmerkes på barneomsorgsattester og på politiattester for dem som utfører kommunale helse- og omsorgstjenester. Det foreslås også krav om barneomsorgsattest i spesialisthelsetjenesten og tannhelsetjenesten, og flere lovbrudd som utelukker fra arbeid i barnevernet.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:23+01:00"
+    },
+    "e5ab9ac9e38c": {
+      "versjon": 3,
+      "sjekksum": "fcce24e20de7dc15",
+      "tekst": "Forslag til ny forskrift om tilskudd til fellesanlegg for innfrysing av bær til industri.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:09:34+01:00"
     },
     "e79c78b126fb": {
       "versjon": 3,
@@ -968,6 +1108,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-02T20:08:53+01:00"
     },
+    "f5d2078b06fc": {
+      "versjon": 3,
+      "sjekksum": "c8c529ef2f7c53c9",
+      "tekst": "Forslag om å endre forskriftene om sikring av havner og havneanlegg, slik at det stilles krav om uttømmende og utvidet politiattest for personer som utfører oppgaver av betydning for sikringen av havner og havneanlegg.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:15+01:00"
+    },
     "f66d93413b01": {
       "versjon": 3,
       "sjekksum": "5b27aa9786b77ea4",
@@ -1009,6 +1156,13 @@
       "tekst": "Oppstart av arbeid med detaljreguleringsplan for rv. 22 på Ise, med tiltak for bedre kollektivtrafikk, gang- og sykkelforbindelser og trafikksikkerhet. Planlagt er blant annet oppgraderte bussholdeplasser, ny gangkryssing, innfartsparkering og venstresvingefelt i krysset med fv. 1206.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-30T22:59:04+01:00"
+    },
+    "f95b6091fa12": {
+      "versjon": 3,
+      "sjekksum": "ee3303e6b70ccf1b",
+      "tekst": "Forslag om å gjøre regelverket for sammenslutnings- og registerretten, og regelverket for regnskap, bokføring og revisjon, gjeldende på Svalbard.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:09:36+01:00"
     },
     "fc234aae9df6": {
       "versjon": 3,

@@ -1,6 +1,6 @@
 {
-  "generert": "2026-12-21T19:39:02+01:00",
-  "kjoretid_sekunder": 215.6,
+  "generert": "2026-12-22T11:11:25+01:00",
+  "kjoretid_sekunder": 264.9,
   "kilder": [
     {
       "kilde": "Stortinget",
@@ -15,10 +15,10 @@
       "kilde": "Regjeringen.no",
       "kjoring": "pc",
       "status": "ok",
-      "hentet": "2026-12-14T16:56:05+01:00",
-      "sist_ok": "2026-12-14T16:56:05+01:00",
-      "antall": 52,
-      "sekunder": 18.2
+      "hentet": "2026-12-22T11:07:40+01:00",
+      "sist_ok": "2026-12-22T11:07:40+01:00",
+      "antall": 74,
+      "sekunder": 67.5
     },
     {
       "kilde": "Statens vegvesen",

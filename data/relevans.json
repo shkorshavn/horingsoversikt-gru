@@ -1,5 +1,5 @@
 {
-  "generert": "2026-12-21T19:39:02+01:00",
+  "generert": "2026-12-22T11:11:24+01:00",
   "modell": "claude-sonnet-5-5",
   "relevans": {
     "065cebabc1f5": {
@@ -9,6 +9,14 @@
       "hvorfor": "Endrer reglene for regionale verneombud i bygg- og anlegg og i hotell-, restaurant- og renholdsbransjen, som berører arbeidsmiljøet og virksomheter i regionens næringsliv.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T23:30:44+01:00"
+    },
+    "06fbd0055b10": {
+      "versjon": 1,
+      "sjekksum": "3aa5c5db3ebcee90",
+      "relevant": true,
+      "hvorfor": "Bostøtten og andre boligsosiale virkemidler for lavinntektshusholdninger angår kommunenes boligsosiale arbeid og innbyggere med høye boutgifter; kommuner er også høringsinstanser.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:11:15+01:00"
     },
     "0b3daa3c732e": {
       "versjon": 1,
@@ -25,6 +33,14 @@
       "hvorfor": "Gjelder organisering av samiske spesialisthelsetjenester, med vekt på samiske områder i nord og midt i landet.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:27+01:00"
+    },
+    "107c9bee8f9c": {
+      "versjon": 1,
+      "sjekksum": "a68e32469c286b20",
+      "relevant": true,
+      "hvorfor": "Rapporten foreslår endringer i behandlingstilbud, institusjonsbarnevern, samarbeid mellom sektorer og regelverk, som berører kommunenes tjenester til barn og unge med rusproblemer.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:41+01:00"
     },
     "11c0b8820cde": {
       "versjon": 1,
@@ -116,11 +132,11 @@
     },
     "2914c81e932e": {
       "versjon": 1,
-      "sjekksum": "e31819c07ea4af8e",
+      "sjekksum": "b7e94a6b6c4787c2",
       "relevant": false,
-      "hvorfor": "Gjelder evaluering av etterretningstjenesteloven, som ikke berører kommunene, innbyggerne eller næringslivet i regionen merkbart.",
+      "hvorfor": "Gjelder evaluering av etterretningstjenesteloven, som regulerer Etterretningstjenesten og ikke kommunenes oppgaver, innbyggerne eller næringslivet.",
       "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:04:37+01:00"
+      "laget": "2026-12-22T11:11:24+01:00"
     },
     "2c7946d2ac46": {
       "versjon": 1,
@@ -129,6 +145,22 @@
       "hvorfor": "Gjelder svensk vannforvaltningsplan for Västerhavets vanndistrikt langs Sveriges sørvestkyst.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-30T22:59:26+01:00"
+    },
+    "2cfb23bee0fd": {
+      "versjon": 1,
+      "sjekksum": "2c2e643956a78207",
+      "relevant": true,
+      "hvorfor": "Nye nivåbeskrivelser for nivå 5–8 i kvalifikasjonsrammeverket påvirker læringsutbyttebeskrivelser og studieplaner ved fagskoler og universiteter, og dermed utdanningstilbud og kompetanse for arbeidslivet i regionen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:11:21+01:00"
+    },
+    "2dd44a8ba059": {
+      "versjon": 1,
+      "sjekksum": "4fa646edbebec49d",
+      "relevant": true,
+      "hvorfor": "Nye forskrifter for forsknings- og utviklingsmidler til landbruket kan påvirke landbruksnæringen og forsknings- og kompetansemiljøer i regionen, blant annet gjennom regler om utsettelse og begrenset klagerett.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:54+01:00"
     },
     "2f097809139b": {
       "versjon": 1,
@@ -226,6 +258,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:15:35+01:00"
     },
+    "4d25fc124382": {
+      "versjon": 1,
+      "sjekksum": "c22d2cab22d2392a",
+      "relevant": false,
+      "hvorfor": "Gjelder utlendingsmyndighetenes og politiets tilgang til valutaregisteret, uten merkbar betydning for kommuner, innbyggere eller næringsliv i regionen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:56+01:00"
+    },
     "5088a78cf15d": {
       "versjon": 1,
       "sjekksum": "f9e2b808aeb9ea10",
@@ -249,6 +289,14 @@
       "hvorfor": "Gjelder lokal kryssløsning på rv. 7 ved Nesbyen i Buskerud, utenfor Gjøvikregionen.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-21T19:38:32+01:00"
+    },
+    "546cc3296708": {
+      "versjon": 1,
+      "sjekksum": "46a5d890803a6def",
+      "relevant": true,
+      "hvorfor": "Nasjonal forskrift om måling og fakturering av varme, kjøling og varmt tappevann kan gi krav til fjernvarme, borettslag, utleiere og kommunale bygg.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:43+01:00"
     },
     "54abb171e5c1": {
       "versjon": 1,
@@ -314,6 +362,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:45+01:00"
     },
+    "5ec29136d9b1": {
+      "versjon": 1,
+      "sjekksum": "54711cac7fa8e612",
+      "relevant": true,
+      "hvorfor": "Forslaget begrenser flytting mellom kommuner for flyktninger som ikke er selvforsørget, og gjelder alle kommuner, med følger for bosetting, tjenester og kommunal kapasitet.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:11:22+01:00"
+    },
     "5f0d1b70b593": {
       "versjon": 1,
       "sjekksum": "33f2ef95ffd1f252",
@@ -321,6 +377,14 @@
       "hvorfor": "Nasjonale endringer i straffeprosessloven og straffeloven gjelder hele landet og kan berøre kommunenes barnevern og helsetjenester som melder og følger opp barnedødsfall.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-14T16:57:21+01:00"
+    },
+    "64b3b9946e9b": {
+      "versjon": 1,
+      "sjekksum": "58d0418ac53eac75",
+      "relevant": false,
+      "hvorfor": "Gjelder politiets behandling av flypassasjeropplysninger (PNR) og utveksling med EU, uten merkbar betydning for kommunene.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:39+01:00"
     },
     "657d50d25f90": {
       "versjon": 1,
@@ -354,6 +418,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-30T22:59:28+01:00"
     },
+    "694c3fd18a74": {
+      "versjon": 1,
+      "sjekksum": "b09174919e8fa11e",
+      "relevant": false,
+      "hvorfor": "Gjelder bare kraftforsyningssikkerhet og beredskap for energianlegg til havs etter havenergilova.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:11:19+01:00"
+    },
     "6b6af8c378af": {
       "versjon": 1,
       "sjekksum": "2a5bfa5378b2be6a",
@@ -386,6 +458,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:41+01:00"
     },
+    "6e49d27d3f44": {
+      "versjon": 1,
+      "sjekksum": "1c4a9e55379be7ef",
+      "relevant": true,
+      "hvorfor": "Nasjonale endringer i tvisteloven og straffeprosessloven, blant annet forliksrådets frist (tre til seks måneder), kan gi kommunene nye krav til forliksrådet og til taushetsbelagte opplysninger fra skole, barnevern og Nav.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:45+01:00"
+    },
     "712a89c8ad7a": {
       "versjon": 1,
       "sjekksum": "3102640bbf20bb73",
@@ -393,6 +473,14 @@
       "hvorfor": "Nasjonalt unntak i helligdagsfreden for kinoforestillinger, som kan påvirke kinodrift og kulturtilbud for innbyggerne i kommunene.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-21T19:38:30+01:00"
+    },
+    "723bc3ee9059": {
+      "versjon": 1,
+      "sjekksum": "a33351aff2004d7a",
+      "relevant": true,
+      "hvorfor": "Nasjonal forskrift til mineralloven om nasjonal sikkerhet kan gi regler som gjelder alle kommuner og kan berøre mineralvirksomhet og planlegging i regionen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:51+01:00"
     },
     "759cb8d28267": {
       "versjon": 1,
@@ -434,6 +522,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:05:17+01:00"
     },
+    "813b11b395de": {
+      "versjon": 1,
+      "sjekksum": "ba1be32aafff5533",
+      "relevant": false,
+      "hvorfor": "Gjelder bare hvilke land som står på listene over ikke-samarbeidsvillige jurisdiksjoner for skatteformål.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:11:04+01:00"
+    },
     "81abe04a558c": {
       "versjon": 1,
       "sjekksum": "babbd148c47b3808",
@@ -457,6 +553,14 @@
       "hvorfor": "Nasjonale gebyrsatser for mindre brudd på ny motorferdsellov gjelder alle kommuner og kan ramme innbyggere og virksomheter i regionen.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T23:30:30+01:00"
+    },
+    "852dfbe3513c": {
+      "versjon": 1,
+      "sjekksum": "be2fff8fb47fc7a3",
+      "relevant": true,
+      "hvorfor": "Ny nasjonal lov om kontroll med utenlandske investeringer i norske foretak kan gjelde teknologi- og industribedriftene i regionen og eventuelle utenlandske eiere eller investorer.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:11:13+01:00"
     },
     "862c6abcda1e": {
       "versjon": 1,
@@ -489,6 +593,14 @@
       "hvorfor": "Endrede regler for arbeidsinnvandring og oppholdstillatelse for faglærte og selvstendig næringsdrivende kan påvirke bedrifter i regionen som rekrutterer utenlandsk arbeidskraft, og NTNU i Gjøvik gjennom doktorgradsstipendiater og nyutdannede.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:07+01:00"
+    },
+    "8c9441882a34": {
+      "versjon": 1,
+      "sjekksum": "f37ab54d5bd639d8",
+      "relevant": true,
+      "hvorfor": "Ny lov om Frivillighetsregisteret gjelder hele landet og kan endre registrering og tilskuddsordninger for frivillige lag og foreninger i kommunene; kommuner er også høringsinstans.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:49+01:00"
     },
     "8d5dcd0258a5": {
       "versjon": 1,
@@ -610,14 +722,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-09T20:30:28+01:00"
     },
-    "ab01fdcf2eec": {
-      "versjon": 1,
-      "sjekksum": "8b9a7c755ea54c89",
-      "relevant": true,
-      "hvorfor": "Utvalgets forslag om fellesskolen kan påvirke kommunenes ansvar for grunnskolen, skoletjenestene og økonomien, og kommunene kan sende felles høringsuttalelse.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:04:45+01:00"
-    },
     "ab8848957a28": {
       "versjon": 1,
       "sjekksum": "55dec0db716ffb2b",
@@ -649,6 +753,14 @@
       "hvorfor": "Gjelder det etiske rammeverket for Statens pensjonsfond utland, ikke kommunene eller regionen.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:43+01:00"
+    },
+    "ae907c9b385b": {
+      "versjon": 1,
+      "sjekksum": "ab844a1ca2c7cf45",
+      "relevant": false,
+      "hvorfor": "Gjelder karantenereglene for statlige politikere og statsansatte, ikke kommunene, og berører ikke regionen merkbart.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:11:07+01:00"
     },
     "afa07904cb23": {
       "versjon": 1,
@@ -722,6 +834,22 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:07:25+01:00"
     },
+    "be32510cd0f5": {
+      "versjon": 1,
+      "sjekksum": "476d5b3dc844f210",
+      "relevant": true,
+      "hvorfor": "Ny forvaltningslov og endringer i over 200 lover gjelder kommunal saksbehandling, taushetsplikt, klage og statlig omgjøring av kommunale vedtak, blant annet etter plan- og bygningsloven.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:11:00+01:00"
+    },
+    "c106498667ea": {
+      "versjon": 1,
+      "sjekksum": "da97c281736038c7",
+      "relevant": true,
+      "hvorfor": "Nasjonalt regelverk om EØS-borgere som oppholder seg og søker arbeid i Norge, kan påvirke arbeidsinnvandring, næringslivet og kommunene, som står på høringslisten.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:46+01:00"
+    },
     "c2568fbd2d4d": {
       "versjon": 1,
       "sjekksum": "84473234f5e5e43f",
@@ -777,6 +905,14 @@
       "hvorfor": "Gjelder returordning for personer uten lovlig opphold i utlendingsloven, en smal statlig oppgave uten merkbar virkning for kommunene.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-14T16:57:25+01:00"
+    },
+    "d0550be1b012": {
+      "versjon": 1,
+      "sjekksum": "1b94d89733ce5aff",
+      "relevant": true,
+      "hvorfor": "Nasjonale endringer i naturskadeforsikringen kan påvirke eiere og utbyggere av vindkraftverk og forsikringsvilkårene for energiprosjekter i Innlandet.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:58+01:00"
     },
     "d0e47ac26539": {
       "versjon": 1,
@@ -842,6 +978,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-14T16:57:20+01:00"
     },
+    "e3f4f07702c5": {
+      "versjon": 1,
+      "sjekksum": "3e8dbcfa6a646c70",
+      "relevant": false,
+      "hvorfor": "Gjelder bare pensjonsordningen for kunstnerisk ansatte ved Den Norske Opera & Ballett i Oslo.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:11:05+01:00"
+    },
     "e4f7f112e5d1": {
       "versjon": 1,
       "sjekksum": "17566cc2f67a4a6c",
@@ -857,6 +1001,22 @@
       "hvorfor": "Strategien for pilegrimsledene i Innlandet, blant dem Gudbrandsdalsleden på begge sider av Mjøsa, berører kommunenes planlegging, infrastruktur, friluftsliv og reiseliv.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:52+01:00"
+    },
+    "e55faa1766d9": {
+      "versjon": 1,
+      "sjekksum": "d34159c411916720",
+      "relevant": true,
+      "hvorfor": "Kommunene må kreve utvidede politiattester for ansatte i helse- og omsorgstjenester, skoler og barnevern, noe som påvirker rutiner, rekruttering og saksbehandling.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:11:17+01:00"
+    },
+    "e5ab9ac9e38c": {
+      "versjon": 1,
+      "sjekksum": "eb2ddfd7f622bda0",
+      "relevant": true,
+      "hvorfor": "Nasjonal tilskuddsordning for fellesanlegg for innfrysing av bær kan gi bærdyrkere og landbruksnæringen i regionen mulighet til felles investeringer.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:35+01:00"
     },
     "e79c78b126fb": {
       "versjon": 1,
@@ -914,6 +1074,14 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:07:17+01:00"
     },
+    "f5d2078b06fc": {
+      "versjon": 1,
+      "sjekksum": "41a1d27c9eb3dc9e",
+      "relevant": false,
+      "hvorfor": "Gjelder politiattest for personer med sikringsoppgaver i havner og havneanlegg, et smalt og teknisk regelverk.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:11:11+01:00"
+    },
     "f66d93413b01": {
       "versjon": 1,
       "sjekksum": "b3548a6440a07870",
@@ -953,6 +1121,14 @@
       "hvorfor": "Gjelder lokal reguleringsplan for rv. 22 på Ise i Sarpsborg, Østfold.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-30T22:59:17+01:00"
+    },
+    "f95b6091fa12": {
+      "versjon": 1,
+      "sjekksum": "37dc46cfb1dbd240",
+      "relevant": false,
+      "hvorfor": "Gjelder bare at regelverk for selskaps-, register- og regnskapsrett skal gjelde på Svalbard.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-22T11:10:37+01:00"
     },
     "fc234aae9df6": {
       "versjon": 1,

@@ -1,9 +1,9 @@
 {
   "kilde": "Helsedirektoratet",
   "status": "ok",
-  "hentet": "2026-12-21T19:35:32+01:00",
+  "hentet": "2026-12-28T18:44:45+01:00",
   "antall": 5,
-  "sekunder": 3.8,
+  "sekunder": 1.7,
   "horinger": [
     {
       "kilde": "Helsedirektoratet",
@@ -17,7 +17,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "",
-      "hentet": "2026-12-21T19:35:32+01:00",
+      "hentet": "2026-12-28T18:44:45+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [
         "Alle regionale helseforetak",
@@ -52,7 +52,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "",
-      "hentet": "2026-12-21T19:35:32+01:00",
+      "hentet": "2026-12-28T18:44:45+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [
         "Aktivitetsalliansen",
@@ -141,7 +141,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "",
-      "hentet": "2026-12-21T19:35:32+01:00",
+      "hentet": "2026-12-28T18:44:45+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [
         "Alle landets kommuner",
@@ -183,7 +183,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "",
-      "hentet": "2026-12-21T19:35:32+01:00",
+      "hentet": "2026-12-28T18:44:45+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [
         "Offentlig forvaltning / kompetansemiljø",
@@ -270,7 +270,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "",
-      "hentet": "2026-12-21T19:35:32+01:00",
+      "hentet": "2026-12-28T18:44:45+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [
         "Offentlig forvaltning og helsetjenesten",
@@ -362,5 +362,5 @@
       "id": "c91dd271b759"
     }
   ],
-  "sist_ok": "2026-12-21T19:35:32+01:00"
+  "sist_ok": "2026-12-28T18:44:45+01:00"
 }

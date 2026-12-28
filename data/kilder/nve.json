@@ -1,7 +1,7 @@
 {
   "kilde": "NVE",
   "status": "ok",
-  "hentet": "2026-12-21T19:34:08+01:00",
+  "hentet": "2026-12-28T18:43:20+01:00",
   "antall": 4,
   "sekunder": 60.1,
   "horinger": [
@@ -17,7 +17,7 @@
       "frist_maned": "2026-12",
       "publisert": "2026-10-05",
       "ingress": "På vegne av Energidepartementet (ED) og Klima- og miljødepartementet (KLD) sender Norges vassdrags- og energidirektorat (NVE) med dette på høring forslag til endringer i forskrift av 23.2.2011 nr. 190 om miljøvennlig utforming av produkter (økodesignforskriften). NVE foreslår også endringer i forskrift av 27. mai 2013 nr. 534 om energimerking av energirelaterte produkter (energimerkeforskriften…",
-      "hentet": "2026-12-21T19:34:08+01:00",
+      "hentet": "2026-12-28T18:43:20+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -39,7 +39,7 @@
       "frist_maned": "",
       "publisert": "2026-11-18",
       "ingress": "Konsesjonssøknad i Ringsaker kommune, EIDSIVA BIOENERGI AS.",
-      "hentet": "2026-12-21T19:34:08+01:00",
+      "hentet": "2026-12-28T18:43:20+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -61,7 +61,7 @@
       "frist_maned": "",
       "publisert": "2026-11-06",
       "ingress": "Konsesjonssøknad i Nordre Land, Sør-Aurdal, Etnedal, Nord-Aurdal kommune, ELVIA AS.",
-      "hentet": "2026-12-21T19:34:08+01:00",
+      "hentet": "2026-12-28T18:43:20+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -83,7 +83,7 @@
       "frist_maned": "",
       "publisert": "2026-11-13",
       "ingress": "Konsesjonssøknad i Lurøy kommune.",
-      "hentet": "2026-12-21T19:34:08+01:00",
+      "hentet": "2026-12-28T18:43:20+01:00",
       "niva": "Direktorater og etater",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -94,5 +94,5 @@
       "id": "26201343322c"
     }
   ],
-  "sist_ok": "2026-12-21T19:34:08+01:00"
+  "sist_ok": "2026-12-28T18:43:20+01:00"
 }

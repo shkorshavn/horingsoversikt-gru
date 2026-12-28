@@ -1,13 +1,13 @@
 {
-  "generert": "2026-12-28T19:03:21+01:00",
-  "kjoretid_sekunder": 189.7,
+  "generert": "2026-12-28T19:07:09+01:00",
+  "kjoretid_sekunder": 183.9,
   "kilder": [
     {
       "kilde": "Stortinget",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:42:43+01:00",
-      "sist_ok": "2026-12-28T18:42:43+01:00",
+      "hentet": "2026-12-28T19:03:30+01:00",
+      "sist_ok": "2026-12-28T19:03:30+01:00",
       "antall": 30,
       "sekunder": 7.7
     },
@@ -24,8 +24,8 @@
       "kilde": "Statens vegvesen",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:42:51+01:00",
-      "sist_ok": "2026-12-28T18:42:51+01:00",
+      "hentet": "2026-12-28T19:03:38+01:00",
+      "sist_ok": "2026-12-28T19:03:38+01:00",
       "antall": 8,
       "sekunder": 9.2
     },
@@ -33,26 +33,26 @@
       "kilde": "Nye Veier",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:43:00+01:00",
-      "sist_ok": "2026-12-28T18:43:00+01:00",
+      "hentet": "2026-12-28T19:03:47+01:00",
+      "sist_ok": "2026-12-28T19:03:47+01:00",
       "antall": 3,
-      "sekunder": 6.1
+      "sekunder": 6.2
     },
     {
       "kilde": "Jernbanedirektoratet",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:43:06+01:00",
-      "sist_ok": "2026-12-28T18:43:06+01:00",
+      "hentet": "2026-12-28T19:03:53+01:00",
+      "sist_ok": "2026-12-28T19:03:53+01:00",
       "antall": 0,
-      "sekunder": 2.1
+      "sekunder": 2.4
     },
     {
       "kilde": "Bane NOR",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:43:08+01:00",
-      "sist_ok": "2026-12-28T18:43:08+01:00",
+      "hentet": "2026-12-28T19:03:56+01:00",
+      "sist_ok": "2026-12-28T19:03:56+01:00",
       "antall": 0,
       "sekunder": 7.8
     },
@@ -60,46 +60,46 @@
       "kilde": "Nkom",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:43:16+01:00",
-      "sist_ok": "2026-12-28T18:43:16+01:00",
+      "hentet": "2026-12-28T19:04:04+01:00",
+      "sist_ok": "2026-12-28T19:04:04+01:00",
       "antall": 0,
-      "sekunder": 2.1
+      "sekunder": 2.3
     },
     {
       "kilde": "Miljødirektoratet",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:43:18+01:00",
-      "sist_ok": "2026-12-28T18:43:18+01:00",
+      "hentet": "2026-12-28T19:04:06+01:00",
+      "sist_ok": "2026-12-28T19:04:06+01:00",
       "antall": 16,
-      "sekunder": 2.3
+      "sekunder": 1.7
     },
     {
       "kilde": "NVE",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:43:20+01:00",
-      "sist_ok": "2026-12-28T18:43:20+01:00",
+      "hentet": "2026-12-28T19:04:08+01:00",
+      "sist_ok": "2026-12-28T19:04:08+01:00",
       "antall": 4,
-      "sekunder": 60.1
+      "sekunder": 60.2
     },
     {
       "kilde": "DSB",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:44:20+01:00",
-      "sist_ok": "2026-12-28T18:44:20+01:00",
+      "hentet": "2026-12-28T19:05:08+01:00",
+      "sist_ok": "2026-12-28T19:05:08+01:00",
       "antall": 1,
-      "sekunder": 7.0
+      "sekunder": 7.2
     },
     {
       "kilde": "Landbruksdirektoratet",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:44:27+01:00",
-      "sist_ok": "2026-12-28T18:44:27+01:00",
+      "hentet": "2026-12-28T19:05:15+01:00",
+      "sist_ok": "2026-12-28T19:05:15+01:00",
       "antall": 1,
-      "sekunder": 6.5
+      "sekunder": 6.6
     },
     {
       "kilde": "DSA",
@@ -123,10 +123,10 @@
       "kilde": "Bufdir",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:44:34+01:00",
-      "sist_ok": "2026-12-28T18:44:34+01:00",
+      "hentet": "2026-12-28T19:05:22+01:00",
+      "sist_ok": "2026-12-28T19:05:22+01:00",
       "antall": 0,
-      "sekunder": 1.8
+      "sekunder": 1.9
     },
     {
       "kilde": "Kulturdirektoratet",
@@ -138,26 +138,26 @@
       "kilde": "Riksantikvaren",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:44:36+01:00",
-      "sist_ok": "2026-12-28T18:44:36+01:00",
+      "hentet": "2026-12-28T19:05:23+01:00",
+      "sist_ok": "2026-12-28T19:05:23+01:00",
       "antall": 1,
-      "sekunder": 2.7
+      "sekunder": 2.8
     },
     {
       "kilde": "Nasjonalarkivet",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:44:38+01:00",
-      "sist_ok": "2026-12-28T18:44:38+01:00",
+      "hentet": "2026-12-28T19:05:26+01:00",
+      "sist_ok": "2026-12-28T19:05:26+01:00",
       "antall": 0,
-      "sekunder": 6.6
+      "sekunder": 6.7
     },
     {
       "kilde": "Helsedirektoratet",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:44:45+01:00",
-      "sist_ok": "2026-12-28T18:44:45+01:00",
+      "hentet": "2026-12-28T19:05:33+01:00",
+      "sist_ok": "2026-12-28T19:05:33+01:00",
       "antall": 5,
       "sekunder": 1.7
     },
@@ -171,8 +171,8 @@
       "kilde": "Direktoratet for medisinske produkter",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:44:47+01:00",
-      "sist_ok": "2026-12-28T18:44:47+01:00",
+      "hentet": "2026-12-28T19:05:35+01:00",
+      "sist_ok": "2026-12-28T19:05:35+01:00",
       "antall": 1,
       "sekunder": 7.4
     },
@@ -186,19 +186,19 @@
       "kilde": "Mattilsynet",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:44:54+01:00",
-      "sist_ok": "2026-12-28T18:44:54+01:00",
+      "hentet": "2026-12-28T19:05:42+01:00",
+      "sist_ok": "2026-12-28T19:05:42+01:00",
       "antall": 3,
-      "sekunder": 3.8
+      "sekunder": 3.9
     },
     {
       "kilde": "Arbeidstilsynet",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:44:58+01:00",
-      "sist_ok": "2026-12-28T18:44:58+01:00",
+      "hentet": "2026-12-28T19:05:46+01:00",
+      "sist_ok": "2026-12-28T19:05:46+01:00",
       "antall": 2,
-      "sekunder": 2.3
+      "sekunder": 2.1
     },
     {
       "kilde": "Statens helsetilsyn",
@@ -210,10 +210,10 @@
       "kilde": "Digdir",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:45:00+01:00",
-      "sist_ok": "2026-12-28T18:45:00+01:00",
+      "hentet": "2026-12-28T19:05:48+01:00",
+      "sist_ok": "2026-12-28T19:05:48+01:00",
       "antall": 0,
-      "sekunder": 6.4
+      "sekunder": 6.3
     },
     {
       "kilde": "DFØ",
@@ -225,8 +225,8 @@
       "kilde": "DiBK",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:45:07+01:00",
-      "sist_ok": "2026-12-28T18:45:07+01:00",
+      "hentet": "2026-12-28T19:05:54+01:00",
+      "sist_ok": "2026-12-28T19:05:54+01:00",
       "antall": 3,
       "sekunder": 1.7
     },
@@ -246,28 +246,28 @@
       "kilde": "Politidirektoratet",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:45:08+01:00",
-      "sist_ok": "2026-12-28T18:45:08+01:00",
+      "hentet": "2026-12-28T19:05:56+01:00",
+      "sist_ok": "2026-12-28T19:05:56+01:00",
       "antall": 0,
-      "sekunder": 7.0
+      "sekunder": 2.5
     },
     {
       "kilde": "Innlandet politidistrikt",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:45:15+01:00",
-      "sist_ok": "2026-12-28T18:45:15+01:00",
+      "hentet": "2026-12-28T19:05:59+01:00",
+      "sist_ok": "2026-12-28T19:05:59+01:00",
       "antall": 0,
-      "sekunder": 0.8
+      "sekunder": 1.4
     },
     {
       "kilde": "Skatteetaten",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:45:16+01:00",
-      "sist_ok": "2026-12-28T18:45:16+01:00",
+      "hentet": "2026-12-28T19:06:00+01:00",
+      "sist_ok": "2026-12-28T19:06:00+01:00",
       "antall": 2,
-      "sekunder": 8.2
+      "sekunder": 8.5
     },
     {
       "kilde": "Datatilsynet",
@@ -279,8 +279,8 @@
       "kilde": "SSB",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:45:24+01:00",
-      "sist_ok": "2026-12-28T18:45:24+01:00",
+      "hentet": "2026-12-28T19:06:08+01:00",
+      "sist_ok": "2026-12-28T19:06:08+01:00",
       "antall": 0,
       "sekunder": 2.6
     },
@@ -288,10 +288,10 @@
       "kilde": "Konkurransetilsynet",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:45:27+01:00",
-      "sist_ok": "2026-12-28T18:45:27+01:00",
+      "hentet": "2026-12-28T19:06:11+01:00",
+      "sist_ok": "2026-12-28T19:06:11+01:00",
       "antall": 0,
-      "sekunder": 3.4
+      "sekunder": 3.5
     },
     {
       "kilde": "Sivilombudet",
@@ -303,8 +303,8 @@
       "kilde": "Kystverket",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:45:30+01:00",
-      "sist_ok": "2026-12-28T18:45:30+01:00",
+      "hentet": "2026-12-28T19:06:15+01:00",
+      "sist_ok": "2026-12-28T19:06:15+01:00",
       "antall": 0,
       "sekunder": 3.2
     },
@@ -330,29 +330,29 @@
       "kilde": "Innlandet fylkeskommune",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:45:34+01:00",
-      "sist_ok": "2026-12-28T18:45:34+01:00",
+      "hentet": "2026-12-28T19:06:18+01:00",
+      "sist_ok": "2026-12-28T19:06:18+01:00",
       "antall": 5,
-      "sekunder": 1.9
+      "sekunder": 2.0
     },
     {
       "kilde": "Statsforvalteren i Innlandet",
       "kjoring": "github",
       "status": "ok",
-      "hentet": "2026-12-28T18:45:35+01:00",
-      "sist_ok": "2026-12-28T18:45:35+01:00",
+      "hentet": "2026-12-28T19:06:20+01:00",
+      "sist_ok": "2026-12-28T19:06:20+01:00",
       "antall": 2,
-      "sekunder": 3.3
+      "sekunder": 2.1
     },
     {
       "kilde": "Gjøvik kommunes postliste",
       "kjoring": "github",
       "type": "postliste",
       "status": "ok",
-      "hentet": "2026-12-28T18:45:39+01:00",
-      "sist_ok": "2026-12-28T18:45:39+01:00",
-      "sekunder": 14.0,
-      "antall": 17
+      "hentet": "2026-12-28T19:06:22+01:00",
+      "sist_ok": "2026-12-28T19:06:22+01:00",
+      "sekunder": 12.3,
+      "antall": 16
     }
   ]
 }

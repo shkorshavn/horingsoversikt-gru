@@ -1,5 +1,5 @@
 {
-  "generert": "2026-12-28T18:46:51+01:00",
+  "generert": "2026-12-28T19:07:08+01:00",
   "modell": "claude-sonnet-5-5",
   "relevans": {
     "065cebabc1f5": {
@@ -33,6 +33,14 @@
       "hvorfor": "Gjelder organisering av samiske spesialisthelsetjenester, med vekt på samiske områder i nord og midt i landet.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-03T21:03:27+01:00"
+    },
+    "0c448d73151c": {
+      "versjon": 1,
+      "sjekksum": "7ba7f4bd5eae62e1",
+      "relevant": true,
+      "hvorfor": "Registreringsordningen kan brukes når kommunene prioriterer ideelle aktører i anskaffelser av velferdstjenester, og kommunene er selv høringsinstanser.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-28T19:07:08+01:00"
     },
     "107c9bee8f9c": {
       "versjon": 1,

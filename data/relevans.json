@@ -1,5 +1,5 @@
 {
-  "generert": "2026-12-22T11:11:24+01:00",
+  "generert": "2026-12-28T18:46:51+01:00",
   "modell": "claude-sonnet-5-5",
   "relevans": {
     "065cebabc1f5": {
@@ -178,14 +178,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-15T07:05:46+01:00"
     },
-    "387a95279af5": {
-      "versjon": 1,
-      "sjekksum": "cdb9d015168875db",
-      "relevant": true,
-      "hvorfor": "Nasjonale forskriftsendringer om hvem som kan rekvirere vaksiner kan påvirke vaksinasjonstilbudet og oppgavefordelingen i kommunehelsetjenesten og apotek, og kommunene er høringsinstanser.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-03T21:04:32+01:00"
-    },
     "388369777aaf": {
       "versjon": 1,
       "sjekksum": "feaa74baa5c6ebab",
@@ -242,14 +234,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-21T19:38:52+01:00"
     },
-    "47d14e255c6a": {
-      "versjon": 1,
-      "sjekksum": "8ef6f9fbdd8310ff",
-      "relevant": true,
-      "hvorfor": "Endringer i reglene om konsesjonskraftpris for vassdragsregulering kan påvirke kommunenes kraftinntekter og kraftforsyning, og vassdragsregulering er et område som alltid er relevant.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-12-15T07:05:36+01:00"
-    },
     "4c64dc523918": {
       "versjon": 1,
       "sjekksum": "43951582a11fd3ee",
@@ -265,14 +249,6 @@
       "hvorfor": "Gjelder utlendingsmyndighetenes og politiets tilgang til valutaregisteret, uten merkbar betydning for kommuner, innbyggere eller næringsliv i regionen.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-22T11:10:56+01:00"
-    },
-    "5088a78cf15d": {
-      "versjon": 1,
-      "sjekksum": "f9e2b808aeb9ea10",
-      "relevant": false,
-      "hvorfor": "Tekniske rettelser i produktkrav til mobiltelefoner og nettbrett, rettet mot produsenter og importører.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-09T20:30:26+01:00"
     },
     "53e69422fe56": {
       "versjon": 1,
@@ -442,14 +418,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-21T19:39:01+01:00"
     },
-    "6c1755983b2a": {
-      "versjon": 1,
-      "sjekksum": "8a08c4d11a2ae409",
-      "relevant": false,
-      "hvorfor": "Gjelder smale unntak fra helsesertifikat for hest i transitt gjennom Sverige og sledehunder til Finland.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-12-07T23:30:42+01:00"
-    },
     "6c8f2baaf38c": {
       "versjon": 1,
       "sjekksum": "f291c46e3833d63d",
@@ -561,6 +529,14 @@
       "hvorfor": "Ny nasjonal lov om kontroll med utenlandske investeringer i norske foretak kan gjelde teknologi- og industribedriftene i regionen og eventuelle utenlandske eiere eller investorer.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-22T11:11:13+01:00"
+    },
+    "853062bff647": {
+      "versjon": 1,
+      "sjekksum": "aca8a0728a2c1e2a",
+      "relevant": false,
+      "hvorfor": "Gjelder bare utvidelse av et naturreservat i Ringebu, uten følger for kommunene i regionen.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-28T18:46:51+01:00"
     },
     "862c6abcda1e": {
       "versjon": 1,
@@ -850,14 +826,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-22T11:10:46+01:00"
     },
-    "c2568fbd2d4d": {
-      "versjon": 1,
-      "sjekksum": "84473234f5e5e43f",
-      "relevant": false,
-      "hvorfor": "Gjelder importkontroll av meieri- og fiskeriprodukter fra tredjeland, en teknisk EØS-oppdatering som ikke berører kommunene.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-12-15T07:05:54+01:00"
-    },
     "c391122dd550": {
       "versjon": 1,
       "sjekksum": "77d81b9b821e8389",
@@ -1113,14 +1081,6 @@
       "hvorfor": "Gjelder bare vilkår for godkjenning av trafikklærere, ikke kommunene eller regionen.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:17:24+01:00"
-    },
-    "f8ff1de72ff0": {
-      "versjon": 1,
-      "sjekksum": "764c8a56ff4a9669",
-      "relevant": false,
-      "hvorfor": "Gjelder lokal reguleringsplan for rv. 22 på Ise i Sarpsborg, Østfold.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-30T22:59:17+01:00"
     },
     "f95b6091fa12": {
       "versjon": 1,

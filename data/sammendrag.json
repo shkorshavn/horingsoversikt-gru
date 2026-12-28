@@ -1,7 +1,14 @@
 {
-  "generert": "2026-12-22T11:10:33+01:00",
+  "generert": "2026-12-28T18:46:48+01:00",
   "modell": "claude-sonnet-5-5",
   "sammendrag": {
+    "0352a482a8e9": {
+      "versjon": 3,
+      "sjekksum": "1b0f6c4da285135b",
+      "tekst": "Representantforslag om forsterket innsats mot menneskehandel, sexkjøp og ufrivillig prostitusjon.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-28T18:46:27+01:00"
+    },
     "065cebabc1f5": {
       "versjon": 3,
       "sjekksum": "205919fcfd25b0c5",
@@ -15,6 +22,13 @@
       "tekst": "Utredningen om bostøttens rolle og formål i bolig- og sosialpolitikken tar for seg om det trengs endringer i bostøtteordningen eller andre virkemidler for lavinntektshusholdninger med belastende boutgifter. Den vurderer også samspillet med inntektssikringssystemet og virkningen på arbeidsinsentiver.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-22T11:10:21+01:00"
+    },
+    "07574c5f0542": {
+      "versjon": 3,
+      "sjekksum": "f9f951702c4bd558",
+      "tekst": "Et representantforslag på Stortinget om å vedta en særlov om Vanvikansaka.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-28T18:46:40+01:00"
     },
     "0b3daa3c732e": {
       "versjon": 3,
@@ -170,13 +184,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-15T07:05:21+01:00"
     },
-    "387a95279af5": {
-      "versjon": 3,
-      "sjekksum": "e4255df8cbfdfc78",
-      "tekst": "Forslag om endringer i sykepleieres og farmasøyters rett til å rekvirere vaksiner, gjennom endringer i forskrift om rekvirering og utlevering av legemidler m.m. og forskrift om legemiddelhåndtering for virksomheter og helsepersonell som yter helsehjelp.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-10-27T18:28:47+01:00"
-    },
     "388369777aaf": {
       "versjon": 3,
       "sjekksum": "628f558036afc456",
@@ -198,12 +205,26 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-21T19:37:58+01:00"
     },
+    "39c0a3e48d92": {
+      "versjon": 3,
+      "sjekksum": "fae3d10ffaea5824",
+      "tekst": "Representantforslag om at budsjetteringen av politiet skal bli mer forutsigbar og åpen, og at den skal bygge på reelle behov.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-28T18:46:33+01:00"
+    },
     "3a8c80317a32": {
       "versjon": 3,
       "sjekksum": "07e6b98554e82c9d",
       "tekst": "To representantforslag i Stortinget går ut på at staten skal bidra i et spleiselag med kommunene for å sikre nitrogenrensing av norsk avløpsvann. Forslagene skal også redusere husholdningenes gebyrer ved investeringer i nye renseanlegg.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-21T19:37:45+01:00"
+    },
+    "3d289cdda1d9": {
+      "versjon": 3,
+      "sjekksum": "01f8a4f202a537a4",
+      "tekst": "",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-28T18:46:42+01:00"
     },
     "3eb64f285a16": {
       "versjon": 3,
@@ -240,13 +261,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-21T19:38:19+01:00"
     },
-    "47d14e255c6a": {
-      "versjon": 3,
-      "sjekksum": "eb5f3c24cd5486ac",
-      "tekst": "Forslag om endringer i vassdragsreguleringsloven og vannfallrettighetsloven som gjelder felles konsesjonskraftpris.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-12-15T07:04:47+01:00"
-    },
     "4c64dc523918": {
       "versjon": 3,
       "sjekksum": "3f9796222a112841",
@@ -260,13 +274,6 @@
       "tekst": "Foreslår endringer i valutaregisterloven slik at Utlendingsdirektoratet og Utlendingsnemnda får egen elektronisk tilgang til valutaregisteret for å kontrollere opplysninger i saker etter utlendingsloven og statsborgerloven. Utlendingsforvaltningen i politiet foreslås å få direktesøk i registeret.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-22T11:09:59+01:00"
-    },
-    "5088a78cf15d": {
-      "versjon": 3,
-      "sjekksum": "08517a66906ba993",
-      "tekst": "Endring av økodesignkravene til mobiltelefoner, trådløse telefoner og nettbrett i økodesignforskriften § 40: justert virkeområde, rettede henvisninger og tekniske korrigeringer i vedleggene, blant annet om leveringstid for reservedeler og bytte av deler.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-09T20:30:15+01:00"
     },
     "539a1a8e319e": {
       "versjon": 3,
@@ -436,6 +443,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-22T11:10:25+01:00"
     },
+    "6ad150a7b2c5": {
+      "versjon": 3,
+      "sjekksum": "22cdf1fb960e4ec1",
+      "tekst": "Representantforslag om å senke terskelen for å fengsle farlige ungdommer.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-28T18:46:36+01:00"
+    },
     "6b6af8c378af": {
       "versjon": 3,
       "sjekksum": "870ac7fa6a6a4d81",
@@ -449,13 +463,6 @@
       "tekst": "Oppstart av verneprosess for fem skogområder i Sel, Sør-Fron, Lillehammer og Våler, som grunneiere har tilbudt til frivillig vern. Til sammen gjelder det ca. 3576 dekar nytt verneareal, og innspill skal brukes før et konkret verneforslag lages.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-21T19:38:27+01:00"
-    },
-    "6c1755983b2a": {
-      "versjon": 3,
-      "sjekksum": "25e241b6066c27e7",
-      "tekst": "Det foreslås nasjonale bestemmelser som gir unntak fra kravet om helsesertifikat når registrerte hestedyr flyttes i transitt gjennom Sverige mellom to anlegg i Norge, og når norske sledehunder midlertidig flyttes mellom definerte grensenære områder i Norge og Finland.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-12-07T23:30:10+01:00"
     },
     "6c8f2baaf38c": {
       "versjon": 3,
@@ -561,6 +568,13 @@
       "tekst": "Forslag til ny lov som skal gi norske myndigheter mulighet til å kontrollere utenlandske investeringer i norske foretak og gripe inn når det er nødvendig av hensyn til sikkerhet eller offentlig orden.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-22T11:10:16+01:00"
+    },
+    "853062bff647": {
+      "versjon": 3,
+      "sjekksum": "8a1d74b4b210c310",
+      "tekst": "Forslag om å utvide naturreservatet Nordåa-Søråa i Ringebu med omtrent 2631 dekar langs Søråas bekkekløft. Området foreslås vernet etter naturmangfoldloven, med forbud mot hogst, fysiske inngrep, motorferdsel og bruk av drone i deler av året.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-28T18:46:47+01:00"
     },
     "862c6abcda1e": {
       "versjon": 3,
@@ -870,13 +884,6 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-22T11:09:49+01:00"
     },
-    "c2568fbd2d4d": {
-      "versjon": 3,
-      "sjekksum": "901c55c007dd9899",
-      "tekst": "Forskrift om offentlig kontroll med krav til import foreslås oppdatert for å gjennomføre EU-forordning 2026/1304, som endrer innførselskrav for enkelte meieriprodukter, fiskeriprodukter og toskallede bløtdyr, pigghuder, sekkdyr og sjøsnegler. Forskriften endres bare ved oppdatering av EØS-henvisninger og hjelpetekst.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-12-15T07:05:33+01:00"
-    },
     "c391122dd550": {
       "versjon": 3,
       "sjekksum": "ff5da7d351831aaf",
@@ -1052,6 +1059,13 @@
       "modell": "claude-sonnet-5-5",
       "laget": "2026-12-07T00:14:28+01:00"
     },
+    "e7d4dd79693f": {
+      "versjon": 3,
+      "sjekksum": "6a3d0e0d533558e9",
+      "tekst": "Representantforslag om at vurderingen av operativ evne (VOE) for Politiets sikkerhetstjeneste (PST) skal legges fram for Stortinget hvert år.",
+      "modell": "claude-sonnet-5-5",
+      "laget": "2026-12-28T18:46:23+01:00"
+    },
     "e92779fe0699": {
       "versjon": 3,
       "sjekksum": "d9763c911f8a0db5",
@@ -1149,13 +1163,6 @@
       "tekst": "Forslag om å fjerne kravet om full førerett i trafikklærerforskriften § 4 andre ledd, slik at førerett begrenset til kjøretøy med automatgir (kode 78) ikke hindrer godkjenning som trafikklærer.",
       "modell": "claude-sonnet-5-5",
       "laget": "2026-11-16T20:16:45+01:00"
-    },
-    "f8ff1de72ff0": {
-      "versjon": 3,
-      "sjekksum": "6e4c9527a7594d82",
-      "tekst": "Oppstart av arbeid med detaljreguleringsplan for rv. 22 på Ise, med tiltak for bedre kollektivtrafikk, gang- og sykkelforbindelser og trafikksikkerhet. Planlagt er blant annet oppgraderte bussholdeplasser, ny gangkryssing, innfartsparkering og venstresvingefelt i krysset med fv. 1206.",
-      "modell": "claude-sonnet-5-5",
-      "laget": "2026-11-30T22:59:04+01:00"
     },
     "f95b6091fa12": {
       "versjon": 3,

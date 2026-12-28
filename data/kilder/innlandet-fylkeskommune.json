@@ -1,9 +1,9 @@
 {
   "kilde": "Innlandet fylkeskommune",
   "status": "ok",
-  "hentet": "2026-12-28T18:45:34+01:00",
+  "hentet": "2026-12-28T19:06:18+01:00",
   "antall": 5,
-  "sekunder": 1.9,
+  "sekunder": 2.0,
   "horinger": [
     {
       "kilde": "Innlandet fylkeskommune",
@@ -17,7 +17,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "Målet med planforslaget er å legge til rette for en utbedring av fv. 2222. Frist for innspill er 8. februar 2027.",
-      "hentet": "2026-12-28T18:45:34+01:00",
+      "hentet": "2026-12-28T19:06:18+01:00",
       "niva": "Fylkeskommunen",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -39,7 +39,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "Forslag til planprogram for ny regional plan for verdensarv Røros bergstad og Circumferensen er nå på høring. Høringsfrist 2. februar 2027.",
-      "hentet": "2026-12-28T18:45:34+01:00",
+      "hentet": "2026-12-28T19:06:18+01:00",
       "niva": "Fylkeskommunen",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -61,7 +61,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "Samferdselsstrategien skal være fylkeskommunens overordnede strategi for utvikling av samferdsel og mobilitet i fylket. Høringsfristen er 1. mars 2027.",
-      "hentet": "2026-12-28T18:45:34+01:00",
+      "hentet": "2026-12-28T19:06:18+01:00",
       "niva": "Fylkeskommunen",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -83,7 +83,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "Tilstanden i vassdrag berører oss alle. De regionale vannforvaltningsplanene er på høring til 30. april 2027.",
-      "hentet": "2026-12-28T18:45:34+01:00",
+      "hentet": "2026-12-28T19:06:18+01:00",
       "niva": "Fylkeskommunen",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -105,7 +105,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "Pilegrimsstrategien er Innlandet fylkeskommunes arbeid med pilegrimsleden. Frist for innspill er 22. januar 2027.",
-      "hentet": "2026-12-28T18:45:34+01:00",
+      "hentet": "2026-12-28T19:06:18+01:00",
       "niva": "Fylkeskommunen",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -116,5 +116,5 @@
       "id": "e5349a487d06"
     }
   ],
-  "sist_ok": "2026-12-28T18:45:34+01:00"
+  "sist_ok": "2026-12-28T19:06:18+01:00"
 }

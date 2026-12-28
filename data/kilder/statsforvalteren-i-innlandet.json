@@ -1,9 +1,9 @@
 {
   "kilde": "Statsforvalteren i Innlandet",
   "status": "ok",
-  "hentet": "2026-12-28T18:45:35+01:00",
+  "hentet": "2026-12-28T19:06:20+01:00",
   "antall": 2,
-  "sekunder": 3.3,
+  "sekunder": 2.1,
   "horinger": [
     {
       "kilde": "Statsforvalteren i Innlandet",
@@ -17,7 +17,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "Områdene ligger i Sel, Sør-Fron, Lillehammer og Våler kommuner.",
-      "hentet": "2026-12-28T18:45:35+01:00",
+      "hentet": "2026-12-28T19:06:20+01:00",
       "niva": "Statsforvalteren",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -39,7 +39,7 @@
       "frist_maned": "",
       "publisert": null,
       "ingress": "Statsforvalteren sender med dette ut forslag om utvidelse av naturreservatet Nordåa-Søråa i Ringebu på høring. Høringsfristen er 28. februar 2027.",
-      "hentet": "2026-12-28T18:45:35+01:00",
+      "hentet": "2026-12-28T19:06:20+01:00",
       "niva": "Statsforvalteren",
       "horingsparter": [],
       "horingsparter_merknad": "Ikke oppgitt",
@@ -50,5 +50,5 @@
       "id": "853062bff647"
     }
   ],
-  "sist_ok": "2026-12-28T18:45:35+01:00"
+  "sist_ok": "2026-12-28T19:06:20+01:00"
 }

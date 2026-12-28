@@ -1,9 +1,9 @@
 {
   "kilde": "Gjøvik kommunes postliste",
   "status": "ok",
-  "hentet": "2026-12-28T18:45:39+01:00",
-  "antall": 17,
-  "sekunder": 14.0,
+  "hentet": "2026-12-28T19:06:22+01:00",
+  "antall": 16,
+  "sekunder": 12.3,
   "journalposter": [
     {
       "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021605074!uOuE7o",
@@ -105,15 +105,6 @@
       "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021018604!BBxAqJ/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021604435!PdGeh3"
     },
     {
-      "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021604093!N57l0n",
-      "kommune": "Gjøvik",
-      "dokument_id": "2026/103572",
-      "dato": "2026-12-17",
-      "tittel": "Høring av NOU 2026: 16 En mer treffsikker bostøtte",
-      "avsender": "Kommunal- Og Distriktsdepartementet",
-      "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2020009176!MO1sUx/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021604093!N57l0n"
-    },
-    {
       "id": "d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021604019!31qwyp",
       "kommune": "Gjøvik",
       "dokument_id": "2026/103498",
@@ -159,5 +150,5 @@
       "lenke": "https://www.gjovik.kommune.no/politikk-planer-og-organisasjon/postliste-dokumenter-og-vedtak/sok-i-postliste/#/details/a-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021067890!BbAx2h/d-ee0f97cc__bfb2__4549__9555__c2dcc5131630-2021603298!jpgfmf"
     }
   ],
-  "sist_ok": "2026-12-28T18:45:39+01:00"
+  "sist_ok": "2026-12-28T19:06:22+01:00"
 }

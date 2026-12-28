@@ -3,13 +3,19 @@
 #
 # GitHub bruker UTC. Arbeidsflyten startes derfor både 08.00 og 09.00 UTC hver mandag, og
 # horinger.tidsjekk slipper bare gjennom den som tilsvarer kl. 10.00 norsk tid.
-# Regjeringen.no hentes ikke her, men på GRUs PC (se regjeringen.yml).
+# Regjeringen.no hentes ikke her. En planlagt oppgave i Claude leser listen mandag morgen og
+# lagrer den i data/kilder/regjeringen-no.json (sprint 13, docs/ukentlig-henting-claude.md).
+# Lagringen starter denne arbeidsflyten, og tidsplanen under er bare reserve. PC-jobben
+# (regjeringen.yml) lagrer med GITHUB_TOKEN, og det starter ikke arbeidsflyten på nytt.
 name: Ukentlig oppdatering
 
 on:
   schedule:
     - cron: "0 8 * * 1"
     - cron: "0 9 * * 1"
+  push:
+    branches: [main]
+    paths: ["data/kilder/regjeringen-no.json"]
   workflow_dispatch:
     inputs:
       simuler_feil:
@@ -46,7 +52,9 @@ jobs:
         env:
           HENDELSE: ${{ github.event_name }}
           TIDSPLAN: ${{ github.event.schedule }}
-        run: python -m horinger.tidsjekk --hendelse "$HENDELSE" --cron "$TIDSPLAN"
+        run: >-
+          python -m horinger.tidsjekk --hendelse "$HENDELSE" --cron "$TIDSPLAN"
+          --kilde-fil data/kilder/stortinget.json --reserve-timer 20
 
       - name: Hent kildene
         if: steps.tid.outputs.kjor == 'true'
@@ -64,3 +72,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python verktoy/start_publisering.py
+
+      # Rød kjøring gir e-post fra GitHub når regjeringen.no ikke er hentet denne uka.
+      - name: Er regjeringen.no hentet denne uka?
+        if: ${{ !cancelled() && steps.tid.outputs.kjor == 'true' && github.event_name != 'workflow_dispatch' }}
+        run: python verktoy/sjekk_alder.py data/kilder/regjeringen-no.json --maks-dager 6

@@ -47,7 +47,7 @@ def _h(id_, tittel="Høring av forskrift om tilfluktssteder", **ekstra):
         "instans": "Justis- og beredskapsdepartementet",
         "tittel": tittel,
         "lenke": f"https://www.regjeringen.no/{id_}",
-        "frist": "2026-12-01",
+        "frist": "2099-12-01",
         "ingress": "Forslag til forskrift.",
         **ekstra,
     }

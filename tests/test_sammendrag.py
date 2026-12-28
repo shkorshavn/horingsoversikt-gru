@@ -33,7 +33,7 @@ class _Klient:
         return SimpleNamespace(content=[SimpleNamespace(type="text", text=self.svar)])
 
 
-def _h(id_, tittel="Høring av forskrift om tilfluktssteder", frist="2026-12-01", **ekstra):
+def _h(id_, tittel="Høring av forskrift om tilfluktssteder", frist="2099-12-01", **ekstra):
     return {
         "id": id_,
         "kilde": "Regjeringen.no",

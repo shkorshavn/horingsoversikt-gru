@@ -6,7 +6,8 @@ GitHub bruker UTC og kjenner ikke sommertid. Arbeidsflytene startes derfor både
 tidsplan som startet kjøringen, ikke klokka, slik at forsinkede kjøringer også fungerer.
 
 For regjeringen.no hoppes ekstraforsøkene tirsdag–fredag over hvis kilden er hentet de siste
-seks dagene.
+seks dagene. «Ukentlig oppdatering» startes vanligvis når Claude har lagret regjeringen.no
+(sprint 13). Tidsplanen er da bare reserve, og hoppes over når kildene alt er hentet.
 
 Bruk (i GitHub Actions):
     python -m horinger.tidsjekk --hendelse schedule --cron "0 8 * * 1"
@@ -34,10 +35,11 @@ def skal_kjore(
     naa: datetime,
     sist_ok: datetime | None = None,
     krev_fersk: bool = False,
+    reserve_timer: int = 0,
 ) -> tuple[bool, str]:
     """Gir (kjør?, grunn)."""
     if hendelse != "schedule":
-        return True, f"startet manuelt ({hendelse})"
+        return True, f"startet av {hendelse}"
     deler = cron.split()
     if len(deler) < 2 or not deler[1].isdigit():
         return False, f"ukjent tidsplan «{cron}»"
@@ -53,6 +55,8 @@ def skal_kjore(
         alder = naa - sist_ok
         if alder < timedelta(days=FERSK_DAGER):
             return False, f"kilden ble hentet for {alder.days} dager siden"
+    if reserve_timer and sist_ok is not None and naa - sist_ok < timedelta(hours=reserve_timer):
+        return False, f"kildene er hentet de siste {reserve_timer} timene"
     return True, "planlagt kjøring kl. 10 norsk tid"
 
 
@@ -63,13 +67,26 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--cron", default="")
     parser.add_argument("--kilde-fil", type=Path)
     parser.add_argument("--krev-fersk", action="store_true")
+    parser.add_argument(
+        "--reserve-timer",
+        type=int,
+        default=0,
+        help="Tidsplanen er bare reserve: hopp over når kilden er hentet de siste N timene",
+    )
     args = parser.parse_args(argv)
 
     sist_ok = None
     if args.kilde_fil and args.kilde_fil.is_file():
         verdi = json.loads(args.kilde_fil.read_text(encoding="utf-8")).get("sist_ok")
         sist_ok = datetime.fromisoformat(verdi) if verdi else None
-    kjor, grunn = skal_kjore(args.hendelse, args.cron, datetime.now(UTC), sist_ok, args.krev_fersk)
+    kjor, grunn = skal_kjore(
+        args.hendelse,
+        args.cron,
+        datetime.now(UTC),
+        sist_ok,
+        args.krev_fersk,
+        args.reserve_timer,
+    )
     print(f"{'Kjører' if kjor else 'Hopper over'}: {grunn}")
     utfil = os.environ.get("GITHUB_OUTPUT")
     if utfil:

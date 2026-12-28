@@ -16,7 +16,7 @@ Sprint 1: Grunnmur og fem kjernekilder.
 | Statens vegvesen (regelverk og vegprosjekter) | Virker |
 | Innlandet fylkeskommune | Virker |
 | Statsforvalteren i Innlandet | Virker |
-| Regjeringen.no | Hentes fra GRUs PC, fordi regjeringen.no avviser GitHub Actions (robotsjekk) |
+| Regjeringen.no | Leses av en planlagt oppgave i Claude (sprint 13), fordi regjeringen.no avviser GitHub Actions. GRUs PC er reserve i en overgangsperiode |
 
 Sprint 2: nettsiden er bygget.
 Sprint 3: ukentlig kjøring mandag kl. 10, publisering på
@@ -202,17 +202,23 @@ krever informasjonskapslene derfra.
 ## Slik oppdateres oversikten
 
 ```
-Mandag kl. 10 (norsk tid)
-├─ «Ukentlig oppdatering» (GitHub)  henter Stortinget, Vegvesenet, fylkeskommunen,
-│                                   Statsforvalteren og direktoratene → data/kilder/
-├─ «Regjeringen.no (GRUs PC)»       henter regjeringen.no → data/kilder/
-│                                   (nye forsøk tirsdag–fredag hvis PC-en var av)
-└─ «Publiser» (startes av begge)    bygger data/horinger.json, status.json og arkiv.json,
+Mandag morgen
+├─ Planlagt oppgave i Claude        leser regjeringen.no, kontrollerer → data/kilder/
+│                                   (docs/ukentlig-henting-claude.md)
+├─ «Ukentlig oppdatering» (GitHub)  startes av lagringen over. Henter Stortinget, Vegvesenet,
+│                                   fylkeskommunen, Statsforvalteren og direktoratene
+│                                   (reserve: tidsplan kl. 10 norsk tid)
+├─ «Regjeringen.no (GRUs PC)»       reserve til den slås av, kl. 10 mandag
+└─ «Publiser» (startes av de to)    bygger data/horinger.json, status.json og arkiv.json,
                                     og publiserer nettsiden på GitHub Pages
 ```
 
 - Hver kilde har sin egen fil i `data/kilder/`. Feiler en kilde, beholdes høringene fra
   forrige vellykkede henting, og `sist_ok` viser når det var.
+- `python -m horinger.claude_henting` kontrollerer det Claude leste. Stemmer ikke datoer, lenker
+  eller antall, lagres ingenting, og forrige data blir stående.
+- «Ukentlig oppdatering» blir rød når regjeringen.no ikke er hentet de siste seks dagene. Da
+  sender GitHub e-post.
 - `data/historikk.json` husker når hver høring ble sett første gang. Høringer som er sett
   første gang de siste sju dagene, merkes «Ny».
 - Høringer med utløpt frist flyttes til `data/arkiv.json`.

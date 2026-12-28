@@ -54,3 +54,13 @@ def test_main_skriver_github_output(tmp_path, monkeypatch, capsys):
     main(["--hendelse", "workflow_dispatch"])
     assert utfil.read_text() == "kjor=true\n"
     assert "Kjører" in capsys.readouterr().out
+
+
+def test_reserve_hopper_over_naar_kildene_er_hentet():
+    # Claude har lagret regjeringen.no og startet hentingen samme morgen (sprint 13).
+    morgen = VINTER_MANDAG - timedelta(hours=1)
+    forrige_uke = VINTER_MANDAG - timedelta(days=7)
+    args = ("schedule", "0 9 * * 1", VINTER_MANDAG)
+    assert not skal_kjore(*args, morgen, reserve_timer=20)[0]
+    assert skal_kjore(*args, forrige_uke, reserve_timer=20)[0]
+    assert skal_kjore("push", "", VINTER_MANDAG, morgen, reserve_timer=20)[0]

@@ -400,7 +400,7 @@
     var liste = el("ul", { klasse: "parter-liste" });
     parter.forEach(function (p) { liste.appendChild(el("li", { tekst: p })); });
     var utvid = el("details", { klasse: "parter" }, [
-      el("summary", { tekst: "Vis alle høringsparter (" + parter.length + ")" }),
+      el("summary", { tekst: (/^Utdrag/.test(merknad) ? "Vis utdrag av høringspartene (" : "Vis alle høringsparter (") + parter.length + ")" }),
       liste,
       listeLenke ? el("p", { klasse: "parter-kilde" }, [lenke(listeLenke, "Høringslisten hos kilden")]) : null
     ]);
